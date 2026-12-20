@@ -1,0 +1,13 @@
+{
+  "name": "awesome-astra-games",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "refresh:stats": "python3 -B scripts/refresh-engagement.py --min-coverage 80 && npm run build",
+    "test": "node --test tests/ranking.test.mjs tests/published.test.mjs",
+    "test:collector": "python3 -B -m unittest discover -s tests -p 'test_*.py' -v",
+    "preview": "python3 -m http.server 5176 --directory docs"
+  }
+}

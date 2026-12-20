@@ -1,0 +1,39 @@
+name: Report a problem
+description: Report a broken game link, an incorrect listing or a problem with the gallery.
+title: "Fix: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. For a credit correction or removal, use [the rights contact](https://awesomeastra.games/contact/#rights).
+  - type: dropdown
+    id: category
+    attributes:
+      label: What went wrong?
+      options:
+        - Broken link or unavailable game
+        - Incorrect game information
+        - Gallery layout or controls
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Game or page
+      description: Include the game title or a public URL.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Describe what happened and what you expected. For a factual correction, link a public source if possible.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Theme, browser and device
+      description: This helps us reproduce display and interaction problems.

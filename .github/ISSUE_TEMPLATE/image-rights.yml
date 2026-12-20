@@ -1,0 +1,42 @@
+name: Image credit or removal
+description: Report a missing credit or ask us to remove or replace an image.
+title: "Image request — "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue will be public. Please leave out personal contact details,
+        private correspondence, identification and confidential documents.
+        For a private request, use [Credits and removal](https://awesomeastra.games/contact/#rights).
+  - type: dropdown
+    id: request
+    attributes:
+      label: Requested change
+      options:
+        - Correct a credit
+        - Remove an image
+        - Replace an image
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game or page
+      description: Include the game title or the name of the page.
+    validations:
+      required: true
+  - type: textarea
+    id: images
+    attributes:
+      label: Affected images
+      description: Keep only the relevant file paths or provide a page URL and a brief description.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Describe the change. If available, include a public source link and the preferred credit.
+    validations:
+      required: true

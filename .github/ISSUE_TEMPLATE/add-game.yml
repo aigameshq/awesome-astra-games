@@ -1,0 +1,52 @@
+name: Add a game
+description: Suggest a browser game from the Astra community.
+title: "Add: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submissions here are public. You can also [submit a game by email](https://awesomeastra.games/contact/#submit).
+  - type: input
+    id: name
+    attributes:
+      label: Game name
+    validations:
+      required: true
+  - type: input
+    id: play
+    attributes:
+      label: Play link
+      description: Link directly to the playable release. Mention any sign-in or device requirements below.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source linking the game to Astra
+      description: The maker's own post, or the game's page on YC's Astra Games gallery.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: Model
+      description: Select a specific version only if the source names it.
+      options:
+        - GPT-6.3 Astra
+        - GPT-6 Astra
+        - Version unverified
+    validations:
+      required: true
+  - type: input
+    id: maker
+    attributes:
+      label: Maker
+      description: Name or handle to credit.
+  - type: textarea
+    id: about
+    attributes:
+      label: What you do in the game
+      description: Describe the goal in one sentence and mention any access requirements.

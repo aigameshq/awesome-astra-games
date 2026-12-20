@@ -1,0 +1,80 @@
+/* Outside the sticky header so the page stays put while the invitation slides. */
+#star-invite {
+  --inset: clamp(16px, 1.8vw, 28px);
+  --invite-right: max(var(--inset), env(safe-area-inset-right, 0px));
+  --accent: var(--gold);
+  --radius: 14px;
+  --button-radius: 8px;
+  position: fixed;
+  z-index: 5;
+  right: var(--invite-right);
+  bottom: max(var(--inset), env(safe-area-inset-bottom, 0px));
+  width: min(376px, 100% - var(--invite-right) - max(var(--inset), env(safe-area-inset-left, 0px)));
+  padding: 14px 16px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--line));
+  border-radius: var(--radius);
+  box-shadow: 0 8px 36px #080b1840, 0 2px 6px #080b181f;
+  font-size: .875rem;
+}
+[data-theme="cinema"] #star-invite { --radius: 9px; --button-radius: 5px; }
+[data-theme="press"] #star-invite {
+  --radius: 0px; --button-radius: 0px; --accent: var(--ink);
+  border-color: var(--ink); box-shadow: 4px 4px 0 var(--ink);
+}
+[data-theme="cloud"] #star-invite { --radius: 22px; --button-radius: 24px; }
+
+.invite-actions, .invite-message, #invite-action { display: flex; align-items: center; }
+.invite-message { gap: 9px; padding-right: 28px; }
+.invite-message .icon {
+  width: 28px; height: 28px; padding: 5px;
+  border-radius: 50%; color: #ffcb4b; fill: currentColor;
+  background: color-mix(in srgb, currentColor 12%, transparent);
+}
+[data-theme="press"] .invite-message .icon { color: var(--hot); }
+[data-theme="cloud"] .invite-message .icon { color: #da8600; }
+#invite-title { font-size: 1rem; letter-spacing: -.025em; line-height: 1.25; }
+#invite-copy { margin: 7px 0 12px; color: color-mix(in srgb, var(--ink) 80%, transparent); }
+.invite-actions { gap: 16px; }
+#invite-action {
+  flex: 1; justify-content: center; gap: 7px;
+  min-height: 40px; padding-inline: 10px;
+  color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 52%, var(--line));
+  border-radius: var(--button-radius);
+  font-size: .86rem; font-weight: 700; white-space: nowrap;
+}
+#invite-action .github-mark { width: 17px; height: 17px; }
+#invite-action .icon { width: 15px; height: 15px; }
+#invite-action:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
+}
+#invite-never, #invite-close {
+  min-height: 40px; flex: none;
+  color: var(--muted); font-size: .8rem; font-weight: 550;
+}
+#invite-never { text-underline-offset: 3px; }
+#invite-never:is(:hover, :focus-visible) { text-decoration: underline; color: var(--ink); }
+#invite-close { position: absolute; top: 8px; right: 5px; width: 40px; }
+#invite-close:hover { color: var(--ink); }
+#star-invite :focus-visible { outline-offset: 2px; }
+
+/* One row when space is limited. */
+#star-invite.compact { --inset: 12px; padding: 7px 48px 7px 7px; }
+.compact .invite-message, .compact:not(.local-info) #invite-copy { display: none; }
+.compact #invite-copy { margin: 4px 0 10px 6px; font-size: .82rem; }
+.compact .invite-actions { gap: 11px; }
+.compact #invite-close { top: 7px; right: 3px; }
+@media (min-width: 701px) {
+  #star-invite.compact { max-width: 336px; }
+}
+@media (max-width: 364px) {
+  #star-invite.compact { --inset: 8px; padding-right: 44px; }
+  .compact .invite-actions { gap: 6px; }
+  #invite-action { padding-inline: 6px; font-size: .8rem; }
+  #invite-action .icon { display: none; }
+  #invite-never { font-size: .76rem; }
+  .compact #invite-close { right: 1px; }
+}

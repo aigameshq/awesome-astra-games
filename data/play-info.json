@@ -1,0 +1,780 @@
+{
+  "voyage-log": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The game screen shows arrow keys to steer and Space to boost."
+  },
+  "skybound": {
+    "inputs": [
+      "Touch",
+      "Keyboard"
+    ],
+    "evidence": "The title screen explicitly lists Touch & Keys."
+  },
+  "agent-of-somebody": {
+    "useReference": true
+  },
+  "dont-open-me": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The title screen lists arrow keys and Space."
+  },
+  "rollaps": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The description specifies a keyboard or a smart trainer."
+  },
+  "four-balloons-one-peak": {
+    "useReference": true
+  },
+  "four-balloons": {
+    "useReference": true
+  },
+  "street3": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The control strip shows movement keys, Space and Shift."
+  },
+  "night-session": {
+    "inputs": [
+      "Touch"
+    ],
+    "evidence": "The description calls this a one-tap tennis game."
+  },
+  "one-feather": {
+    "useReference": true
+  },
+  "what-if-a-founder-game": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The game screen lists WASD to walk."
+  },
+  "bind": {
+    "inputs": [
+      "Touch"
+    ],
+    "evidence": "The description specifies touch controls for rotating ligands."
+  },
+  "warden": {
+    "useReference": true
+  },
+  "tank-battle": {
+    "inputs": [
+      "Keyboard",
+      "Mouse",
+      "Mobile"
+    ],
+    "evidence": "Setup offers phone or tablet play and recommends keyboard and mouse on computer."
+  },
+  "top-heavy": {
+    "inputs": [
+      "Mouse"
+    ],
+    "evidence": "The play screen says to move the mouse to steer."
+  },
+  "san-francisco-parking-simulator": {
+    "useReference": true
+  },
+  "jewel-city": {
+    "inputs": [
+      "Mobile"
+    ],
+    "evidence": "The title screen says the game works on desktop and phone."
+  },
+  "dracarys": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The loading screen lists WASD to move and the right mouse button for free look."
+  },
+  "formula-drip": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The menu lists arrow keys for steering and Space."
+  },
+  "eagles-descent": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The description specifies a keyboard."
+  },
+  "plant-factory": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The play screen lists WASD or arrow keys."
+  },
+  "match-point": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The title screen shows WASD and shot keys."
+  },
+  "alpine-rush": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The title screen shows A/D steering and W/S controls."
+  },
+  "moonwake-the-last-christmas": {
+    "useReference": true
+  },
+  "touge-kirimine-pass": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The preview lists A/D to steer and Space for drifting.",
+    "useReference": true
+  },
+  "destroy-the-death-star": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "Game controls include Shift to boost and Space to fire."
+  },
+  "revracers": {
+    "inputs": [
+      "Keyboard",
+      "Gamepad"
+    ],
+    "evidence": "The description lists keyboard or controller support."
+  },
+  "the-last-shogun": {
+    "useReference": true
+  },
+  "yule-grove": {
+    "inputs": [
+      "Touch"
+    ],
+    "evidence": "The description says to tap to grow and decorate a tree."
+  },
+  "santas-rooftop-rush": {
+    "useReference": true
+  },
+  "aera-orbital-lift": {
+    "useReference": true
+  },
+  "king-of-the-valley": {
+    "useReference": true
+  },
+  "sundive": {
+    "useReference": true
+  },
+  "endcyclist": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "Ride controls show W to sprint and Space to jump.",
+    "useReference": true
+  },
+  "apex-rush": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "Circuit selection lists WASD or arrow keys to drive and Space to boost.",
+    "useReference": true
+  },
+  "apex-palmer-racing-simulator": {
+    "inputs": [
+      "Keyboard",
+      "Gamepad"
+    ],
+    "evidence": "Race setup offers a keyboard, controller or steering wheel."
+  },
+  "crowd-crush": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The game screen shows WASD to run and Shift to sprint."
+  },
+  "reverb-hanging-orchard": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The control strip shows WASD to move and J to strike."
+  },
+  "fragbyte": {
+    "useReference": true
+  },
+  "sunset-rush": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The race menu shows arrow keys to steer and Shift for drifting.",
+    "useReference": true
+  },
+  "blackpool-after-dark": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The game screen lists Space to jump and C to talk.",
+    "useReference": true
+  },
+  "skypunk": {
+    "useReference": true
+  },
+  "itih-sa": {
+    "useReference": true
+  },
+  "cat-home-simulator": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The game screen lists WASD to move."
+  },
+  "university-simulator": {
+    "useReference": true
+  },
+  "itachi-shadow-of-the-leaf": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The title screen lists WASD to move and mouse to aim."
+  },
+  "yetirun-the-decoy": {
+    "useReference": true
+  },
+  "petit-goal": {
+    "textOnly": true
+  },
+  "wakefire": {
+    "textOnly": true,
+    "inputs": [
+      "Mouse"
+    ],
+    "evidence": "The loading screen says to click to shoot."
+  },
+  "ash-in-shibuya": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The title screen shows WASD and mouse camera controls.",
+    "useReference": true
+  },
+  "vesper-mechanical-beast-rider": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The game screen lists WASD to move, Shift to sprint and Space to jump.",
+    "useReference": true
+  },
+  "final-boss": {
+    "useReference": true
+  },
+  "until-the-sun-sets-twice": {
+    "useReference": true
+  },
+  "strada-passo-sera": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The driving screen lists W to drive, A/D to steer and S to brake."
+  },
+  "aftershock": {
+    "useReference": true
+  },
+  "whisker-bay": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The game screen shows WASD to move and mouse drag to look."
+  },
+  "black-rain-requiem": {
+    "useReference": true
+  },
+  "sky-circuit": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The game screen shows WASD to move and mouse to look."
+  },
+  "jozi-rush": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The driving screen lists WASD and Space to brake.",
+    "useReference": true
+  },
+  "pixtown": {
+    "useReference": true
+  },
+  "hollow-wake-2-0": {
+    "useReference": true
+  },
+  "shuto-edenfall": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The game screen shows WASD to drive and Space to drift.",
+    "useReference": true
+  },
+  "swing-city": {
+    "inputs": ["Keyboard"],
+    "evidence": "The live game shows WASD movement, Shift to sprint and E to swing.",
+    "useReference": true
+  },
+  "office-printer": {
+    "inputs": ["Keyboard"],
+    "evidence": "Enter started a shift and the first print job prompted Space to feed a page."
+  },
+  "age-of-vibe-coders": {
+    "inputs": ["Mouse", "Keyboard"],
+    "evidence": "The map selection screen explicitly lists Mouse & Keyboard."
+  },
+  "veyra-the-singing-isles": {
+    "inputs": [
+      "Touch",
+      "Keyboard"
+    ],
+    "evidence": "The landing page explicitly lists touch or keyboard controls."
+  },
+  "game": {
+    "inputs": [
+      "Touch"
+    ],
+    "evidence": "The description says to tap to drop cat-shaped ice cream."
+  },
+  "skytide-abyss": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The title screen lists WASD movement and mouse aim."
+  },
+  "shibuya-afterglow": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The game screen lists WASD, Shift and mouse camera controls.",
+    "useReference": true
+  },
+  "baroviastra": {
+    "useReference": true
+  },
+  "mecha-cloud-flight": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The game screen lists W/S for throttle and click to steer."
+  },
+  "gali-gali-market": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The title screen lists WASD to ride and Space for the horn."
+  },
+  "eclipse-tokyo-afterglow": {
+    "useReference": true
+  },
+  "oboro-town": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The description specifies keyboard and mouse controls.",
+    "useReference": true
+  },
+  "riftfall-the-last-beacon": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The control strip shows WASD movement and left click to fire."
+  },
+  "dark-bullets": {
+    "useReference": true
+  },
+  "iron-harbor-city": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The game screen lists WASD to move and Space to leap."
+  },
+  "second-sun": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The mission menu lists mouse aim, click to fire and WASD to move.",
+    "useReference": true
+  },
+  "spider-verse-beat-brawl": {
+    "useReference": true
+  },
+  "dentaku-ninja-gaiden-souei-issen": {
+    "useReference": true
+  },
+  "beautiful-lake": {
+    "useReference": true
+  },
+  "under-one-pane": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The title screen specifies two players on one keyboard."
+  },
+  "rock-bottom": {
+    "inputs": [
+      "Mouse"
+    ],
+    "evidence": "The game screen says to click a boulder to break it."
+  },
+  "kumba-and-the-sun-drum": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The title screen shows arrow keys to move, Space to jump and X to spin."
+  },
+  "kowloon-afterimage": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The title screen lists mouse aim and WASD movement."
+  },
+  "bonjour-high": {
+    "useReference": true
+  },
+  "fastlane-open-world-racing": {
+    "useReference": true
+  },
+  "lazy-man": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "Game controls list Shift to brace and left click to hook."
+  },
+  "rexblade-prism-duel": {
+    "useReference": true
+  },
+  "vesperborn-the-sunken-choir": {
+    "useReference": true
+  },
+  "alpenrush": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The game screen shows WASD movement and mouse drag to look."
+  },
+  "akiba-vacuum": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The control bar shows WASD and a mouse button.",
+    "useReference": true
+  },
+  "halcyon-reach": {
+    "useReference": true
+  },
+  "race-my-city": {
+    "inputs": [
+      "Mobile"
+    ],
+    "evidence": "The title screen offers Play on phone."
+  },
+  "kowloon-1989": {
+    "useReference": true
+  },
+  "ashen-pass": {
+    "inputs": [
+      "Keyboard",
+      "Mouse",
+      "Gamepad"
+    ],
+    "evidence": "The game screen shows WASD movement, left and right click and a DualSense option.",
+    "useReference": true
+  },
+  "paper-snow": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The game screen lists WASD to walk and click to throw."
+  },
+  "game-2": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The game screen shows WASD to steer and mouse wheel controls."
+  },
+  "solstice-lantern-drift": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The game screen shows W/S to row and mouse drag to look."
+  },
+  "back-door": {
+    "useReference": true
+  },
+  "headwind": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The start screen lists A/D to steer and Shift to spread wings.",
+    "useReference": true
+  },
+  "ravenlight-spire": {
+    "useReference": true
+  },
+  "sunbreak-gt": {
+    "useReference": true
+  },
+  "astra63-3d-worlds": {
+    "useReference": true
+  },
+  "the-toy-court": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The description and title screen specify a shared keyboard.",
+    "useReference": true
+  },
+  "ix-1": {
+    "useReference": true
+  },
+  "overslop": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The title screen lists WASD movement and mouse aiming and firing.",
+    "useReference": true
+  },
+  "ridgeline": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The game screen lists W to drop in and C for camera."
+  },
+  "jamsimanyo": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The description says to alternate F and J."
+  },
+  "parkour-with-guns": {
+    "inputs": [
+      "Touch",
+      "Keyboard"
+    ],
+    "evidence": "The description specifies swipe gestures or a keyboard.",
+    "useReference": true
+  },
+  "silk-chrome": {
+    "useReference": true
+  },
+  "tu-barrio-street-racing": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The description specifies keyboard driving."
+  },
+  "quarter-mile": {
+    "useReference": true
+  },
+  "redline-gp": {
+    "inputs": [
+      "Touch",
+      "Keyboard",
+      "Gamepad"
+    ],
+    "evidence": "The launch tutorial has tabs for Keyboard, Controller and Touch."
+  },
+  "slipstream-kestrel-pass": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "Race setup lists WASD to drive and Shift to boost."
+  },
+  "tidebound-the-sunshard-isles": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The game screen lists WASD to move, Space to jump and X to roll."
+  },
+  "pond-tiles": {
+    "inputs": [
+      "Touch"
+    ],
+    "evidence": "The title screen instructs players to tap two identical free tiles."
+  },
+  "pond-link": {
+    "inputs": [
+      "Touch"
+    ],
+    "evidence": "The title screen says to tap two matching tiles."
+  },
+  "pond-flap": {
+    "inputs": [
+      "Touch",
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The title screen lists tap, click or Space to flap."
+  },
+  "el-camino-de-brochero": {
+    "inputs": [
+      "Mobile"
+    ],
+    "evidence": "The description lists PC or phone.",
+    "useReference": true
+  },
+  "tiger-mountain-flight": {
+    "useReference": true
+  },
+  "pocket-mumbai": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The instructions list WASD or arrows to move and the mouse wheel to zoom."
+  },
+  "house-of-the-ninth-bell": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The game screen says WASD to walk and mouse to look."
+  },
+  "nitro-drift-arena-3d": {
+    "inputs": [
+      "Keyboard",
+      "Mobile"
+    ],
+    "evidence": "The description specifies desktop or mobile and the arena menu includes key bindings.",
+    "useReference": true
+  },
+  "baseline-tennis": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The tutorial specifies WASD to move.",
+    "useReference": true
+  },
+  "pond-cross": {
+    "inputs": [
+      "Touch"
+    ],
+    "evidence": "The title screen says to tap a cell to fill in the answer."
+  },
+  "nightline-coast-drive": {
+    "useReference": true
+  },
+  "zombie-fire-lane": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The controls panel lists WASD or arrow keys to move."
+  },
+  "monaco-riviera-time-trial": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The control strip shows arrow keys for acceleration, braking and steering."
+  },
+  "atlas": {
+    "useReference": true
+  },
+  "remnants-07-south-bank-old-town": {
+    "useReference": true
+  },
+  "mil-hojas": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The title screen lists WASD or click to move and mouse to aim."
+  },
+  "ashen-bell-iii": {
+    "useReference": true
+  },
+  "leech-outbreak": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The landing page explicitly lists keyboard and mouse."
+  },
+  "tide-engine": {
+    "useReference": true
+  },
+  "powder-hound": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The control strip lists arrow keys and Space to jump.",
+    "useReference": true
+  },
+  "kestrel-open-skies": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The control panel lists W to run and A/D to steer.",
+    "useReference": true
+  },
+  "pengcheng-floating-immortals": {
+    "inputs": [
+      "Touch"
+    ],
+    "evidence": "The description explicitly mentions touch controls."
+  },
+  "aurora-atelier": {
+    "useReference": true
+  },
+  "snow-castle": {
+    "useReference": true
+  },
+  "school-run": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The loading screen shows arrow keys to steer and Space to shoot.",
+    "useReference": true
+  },
+  "santas-north-pole-adventure": {
+    "useReference": true
+  },
+  "infinite-blade-realm": {
+    "useReference": true
+  },
+  "orbital-duel": {
+    "useReference": true
+  },
+  "runner": {
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The game screen lists A/D to move and Space to jump.",
+    "useReference": true
+  },
+  "zork-the-great-underground-empire": {
+    "useReference": true
+  },
+  "jelly-baby": {
+    "useReference": true
+  },
+  "gogh-strike": {
+    "useReference": true
+  },
+  "bubble-wrap-simulator": {
+    "useReference": true
+  }
+}

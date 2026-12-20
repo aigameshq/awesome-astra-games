@@ -1,0 +1,139 @@
+name: Refresh game rankings
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'docs/**'
+      - 'data/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'package.json'
+      - 'requirements.txt'
+      - 'LICENSE*'
+      - 'THIRD-PARTY-NOTICES.md'
+      - '.github/**'
+  schedule:
+    # 00:17 UTC / 08:17 in Beijing, after the daily Featured rotation.
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Build and test without committing or publishing'
+        type: boolean
+        default: true
+      refresh_counters:
+        description: 'Fetch X and YC counters (uncheck to use the saved snapshot)'
+        type: boolean
+        default: true
+
+permissions: {}
+
+concurrency:
+  group: refresh-game-rankings
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      # Actions sets GITHUB_REPOSITORY for both the build and its tests.
+      # Optional public overrides. Empty values use the official addresses in scripts/contacts.mjs.
+      PUBLIC_HELLO_EMAIL: ${{ vars.PUBLIC_HELLO_EMAIL }}
+      PUBLIC_SUBMIT_EMAIL: ${{ vars.PUBLIC_SUBMIT_EMAIL }}
+      PUBLIC_RIGHTS_EMAIL: ${{ vars.PUBLIC_RIGHTS_EMAIL }}
+      PUBLIC_BUSINESS_EMAIL: ${{ vars.PUBLIC_BUSINESS_EMAIL }}
+      REFRESH_COUNTERS: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_counters) }}
+      PUBLISH: ${{ !github.event.repository.fork && (github.event_name == 'push' || github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.dry_run)) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: env.REFRESH_COUNTERS == 'true'
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Check the collector offline
+        if: env.REFRESH_COUNTERS == 'true'
+        run: |
+          python3 -m pip install -r requirements.txt
+          npm run test:collector
+      - name: Collect X and YC counters and rebuild the gallery
+        if: env.REFRESH_COUNTERS == 'true'
+        run: npm run refresh:stats
+      - name: Rebuild from the saved snapshot
+        if: env.REFRESH_COUNTERS != 'true'
+        run: npm run build
+      - name: Verify rankings, public feed and every theme
+        run: npm test
+      - name: Record verification-only run
+        if: env.PUBLISH != 'true'
+        run: echo 'Fork or dry run. Checks passed. No commit or deployment was requested.' >> "$GITHUB_STEP_SUMMARY"
+      - name: Check Cloudflare Pages configuration before publishing
+        id: cf_mode
+        if: env.PUBLISH == 'true'
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCT: ${{ vars.CLOUDFLARE_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$CF_TOKEN" ] && [ -n "$CF_ACCT" ]; then
+            echo 'mode=direct' >> "$GITHUB_OUTPUT"
+          elif [ -n "$CF_HOOK" ]; then
+            echo 'mode=hook' >> "$GITHUB_OUTPUT"
+          else
+            echo '::error::Set CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID, or configure CLOUDFLARE_DEPLOY_HOOK.'
+            echo 'Deployment blocked. Cloudflare Pages is not configured. No commit was made.' >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+      - name: Save the snapshot and generated rankings
+        id: commit
+        if: env.PUBLISH == 'true' && env.REFRESH_COUNTERS == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- data/engagement.json README.md docs/games.json docs/licenses.html docs/contact \
+            docs/index.html docs/cinema.html docs/cloud.html docs/pixel.html docs/press.html \
+            docs/sitemap.xml docs/robots.txt docs/404.html docs/_headers docs/genre docs/game docs/play \
+            docs/favicon.svg docs/icons/gamepad-{cinema,cloud,press}.svg
+          if git diff --cached --quiet; then
+            echo 'Snapshot and rankings are unchanged.'
+            if [ "$GITHUB_EVENT_NAME" = schedule ]; then
+              echo 'No files changed. Skipped the scheduled deployment.' >> "$GITHUB_STEP_SUMMARY"
+            fi
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh X and YC game rankings for $(date -u +%F)"
+          # Fail on a concurrent upstream edit instead of overwriting it.
+          git -c credential.helper='!gh auth git-credential' push origin "HEAD:$GITHUB_REF"
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+      - name: Deploy tested docs/ to Cloudflare Pages
+        if: steps.cf_mode.outputs.mode == 'direct' && (github.event_name != 'schedule' || steps.commit.outputs.changed == 'true')
+        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ vars.CLOUDFLARE_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy docs --project-name=${{ vars.CLOUDFLARE_PAGES_PROJECT || 'awesome-astra-games' }} --branch=${{ github.ref_name }}
+      - name: Request a Cloudflare Pages build via Deploy Hook
+        if: steps.cf_mode.outputs.mode == 'hook' && (github.event_name != 'schedule' || steps.commit.outputs.changed == 'true')
+        env:
+          CF_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          status=$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' -X POST "$CF_HOOK")
+          if [[ "$status" != 2?? ]]; then
+            echo "::error::Cloudflare Pages rejected the deployment request (HTTP $status)."
+            exit 1
+          fi
+          echo 'Cloudflare accepted the build request. Check the Pages deployment status before announcing the release.' >> "$GITHUB_STEP_SUMMARY"
