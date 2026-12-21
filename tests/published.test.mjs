@@ -105,10 +105,10 @@ function checkContactFooter(html, prefix, label) {
 test('screenshots, replacement previews and Cinema panoramas match the full catalogue', () => {
   const previews = games.filter(usesReference);
   const screenshots = illustrated.filter(game => !usesReference(game));
-  assert.equal(games.length, 335);
-  assert.equal(illustrated.length, 333);
-  assert.equal(screenshots.length, 249);
-  assert.equal(previews.length, 84);
+  assert.ok(games.length >= 335, 'Keep the existing catalogue');
+  assert.equal(illustrated.length, games.length - textOnly.size);
+  assert.equal(screenshots.length, raw.filter(game => game.image).length);
+  assert.equal(previews.length + screenshots.length, illustrated.length);
   assert.ok(previews.every(game => !game.image), 'Do not publish stale screenshots alongside replacement previews');
   const files = dir => readdirSync(file('docs/' + dir)).filter(name => name.endsWith('.webp')).map(name => dir + '/' + name).sort();
   assert.deepEqual(files('shots'), screenshots.map(cardImage).sort());

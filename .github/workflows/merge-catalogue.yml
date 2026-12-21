@@ -1,0 +1,84 @@
+name: Merge catalogue updates
+
+on:
+  workflow_run:
+    workflows: [Check pull request]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  inspect:
+    if: >-
+      github.repository == 'aigameshq/awesome-astra-games' &&
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.workflow_id == 461394710 &&
+      github.event.workflow_run.head_repository.id == 1504125334 &&
+      github.event.workflow_run.actor.id == 371145321
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      number: ${{ steps.policy.outputs.number }}
+    steps:
+      # Only check out trusted main. Never run a PR's code or consume its artifacts.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - id: policy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B .github/catalogue.py
+
+  merge:
+    needs: inspect
+    if: needs.inspect.outputs.number != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: read
+    steps:
+      - name: Recheck the live PR and merge only the verified head
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ needs.inspect.outputs.number }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+          current=$(gh api graphql -F number="$PR" -f query='query($number: Int!) {
+            repository(owner: "aigameshq", name: "awesome-astra-games") {
+              autoMergeAllowed
+              pullRequest(number: $number) {
+                state isDraft isCrossRepository baseRefName baseRefOid headRefOid mergeStateStatus
+                author { ... on User { databaseId } }
+                headRepository { databaseId }
+                reviewRequests(first: 1) { totalCount }
+                reviews(first: 1, states: [CHANGES_REQUESTED]) { totalCount }
+                labels(first: 100) { nodes { name } pageInfo { hasNextPage } }
+              }
+            }
+          }')
+          eligible=$(jq -er '
+            .data.repository | if .autoMergeAllowed and (.pullRequest |
+              .state == "OPEN" and .isDraft == false and .isCrossRepository == false and
+              .headRepository.databaseId == 1504125334 and .author.databaseId == 371145321 and
+              .baseRefName == "main" and .baseRefOid == env.GITHUB_SHA and .headRefOid == env.HEAD_SHA and
+              .mergeStateStatus == "CLEAN" and .reviewRequests.totalCount == 0 and .reviews.totalCount == 0 and
+              .labels.pageInfo.hasNextPage == false and
+              all(.labels.nodes[]; .name | test("^(hold|manual|do-not-merge)$"; "i") | not)
+            ) then "yes" else "no" end' <<< "$current")
+          if [[ "$eligible" != yes ]]; then
+            echo "PR #$PR needs human review or a fresh check." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          repo="repos/aigameshq/awesome-astra-games"
+          result=$(gh api -X PUT "$repo/pulls/$PR/merge" -f sha="$HEAD_SHA" -f merge_method=squash)
+          sha=$(jq -er 'select(.merged == true) | .sha | select(test("^[0-9a-f]{40}$"))' <<< "$result")
+          echo "Merged PR #$PR at $sha." >> "$GITHUB_STEP_SUMMARY"
+          gh api -X POST "$repo/dispatches" -f event_type=catalogue-merged -f "client_payload[sha]=$sha"
