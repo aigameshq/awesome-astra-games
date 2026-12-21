@@ -245,6 +245,13 @@
   "petit-goal": {
     "textOnly": true
   },
+  "speedboard": {
+    "textOnly": true,
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The itch.io controls list W to accelerate, A/D to steer, S to brake, Space plus A/D to skid and P to pause."
+  },
   "wakefire": {
     "textOnly": true,
     "inputs": [

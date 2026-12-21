@@ -22,7 +22,7 @@ const usesReference = game => info[game.slug]?.useReference;
 const cardImage = game => usesReference(game) ? `previews/${game.slug}.webp` : game.image;
 const cardLabel = game => usesReference(game) ? labels[sources[game.slug].kind] : 'Game screenshot';
 const panorama = game => `panoramas/${game.slug}.webp`;
-const textOnly = new Set(['petit-goal', 'wakefire']);
+const textOnly = new Set(['petit-goal', 'speedboard', 'wakefire']);
 const illustrated = games.filter(game => !textOnly.has(game.slug));
 
 test('the README and Pages build preserve code, content and third-party notices', () => {
@@ -105,7 +105,7 @@ function checkContactFooter(html, prefix, label) {
 test('screenshots, replacement previews and Cinema panoramas match the full catalogue', () => {
   const previews = games.filter(usesReference);
   const screenshots = illustrated.filter(game => !usesReference(game));
-  assert.equal(games.length, 334);
+  assert.equal(games.length, 335);
   assert.equal(illustrated.length, 332);
   assert.equal(screenshots.length, 249);
   assert.equal(previews.length, 83);
@@ -367,7 +367,7 @@ for (const page of ['index', 'cinema', 'pixel', 'press', 'cloud']) {
   });
 }
 
-test('SEO assets, JSON-LD, descriptive alts, 404, _headers and 348-URL sitemap are generated', () => {
+test('SEO assets, JSON-LD, descriptive alts, 404, _headers and the complete sitemap are generated', () => {
   const site = `https://${read('docs/CNAME').trim()}/`;
   const id = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const genres = [...new Set(games.map(g => g.genre))];
@@ -546,10 +546,14 @@ test('public labels require evidence for this release, with the original URLs an
     assert.equal(game.schemaType, evidence.listings[entry.slug]?.schemaType || 'VideoGame');
     assert.equal(displayGame({ ...entry, source: 'https://example.org', url: 'https://example.com' }).modelVerified, false);
   }
+  const speedboard = published.get('speedboard');
+  assert.equal(speedboard.url, 'https://ashishgogna.itch.io/speedboard');
+  assert.equal(speedboard.model, 'GPT-6.3 Astra');
+  assert.deepEqual(info.speedboard.inputs, ['Keyboard']);
   assert.equal(published.get('still').launchLabel, 'View download');
   assert.match(published.get('still').accessNote, /Windows/);
   assert.match(published.get('rink-life').accessNote, /account/);
-  assert.doesNotMatch(read('README.md'), /Zero%20Install|334 free|334 playable browser games/i);
+  assert.doesNotMatch(read('README.md'), /Zero%20Install|\d+ (?:free|playable browser games)/i);
   const initial = rankGames(raw, json('data/curation.json'), snapshot);
   for (const key of ['featured', 'popular', 'leaders', 'spotlight']) {
     assert.deepEqual(slugs(ranking[key]), slugs(initial[key]));
