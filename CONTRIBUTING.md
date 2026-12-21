@@ -25,6 +25,7 @@ The build uses a saved [activity snapshot](data/engagement.json). You can leave 
 With Node.js 24 and npm, run the offline build and tests from the repository root. No npm dependencies are required.
 
 ```sh
+export GITHUB_REPOSITORY=aigameshq/awesome-astra-games
 npm run build
 npm test
 ```
@@ -32,3 +33,7 @@ npm test
 For a visual check, run `npm run preview` with Python 3 and open [the local gallery](http://127.0.0.1:5176/). See [local checks](CURATION.md#local-checks) for browser and collector tests.
 
 Review the diff for unrelated changes. In your pull request, explain what changed, link any relevant issue or source, and mention what you tested. The [pull request checks](.github/workflows/check-pull-request.yml) build the gallery from the saved snapshot and run the site and collector tests with read-only repository access.
+
+Commit the generated README and site files with any catalogue edits. CI checks that a fresh build reproduces them. External contributions always go through human review.
+
+The [catalogue workflow](.github/workflows/merge-catalogue.yml) can merge a trusted maintainer’s in-repository PR to `main` after checks pass. It covers new listings, text corrections, WebP artwork and their generated pages. Changes to code, tests, ranking inputs or configuration need manual review. To pause an update, keep it in draft or apply the `hold` label before checks finish. After a pause or a change to `main`, update the branch and rerun the checks.
