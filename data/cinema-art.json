@@ -365,6 +365,11 @@
     "bubble-wrap-simulator": {
       "kind": "game",
       "source": "https://bubble-wrap-simulator.vercel.app/"
+    },
+    "speedboard": {
+      "kind": "gameplay",
+      "source": "https://ashishgogna.itch.io/speedboard",
+      "asset": "https://img.itch.zone/aW1hZ2UvNTY4MzEzMS8zNDM0OTM5OS5qcGc=/original/NtGb6Z.jpg"
     }
   }
 }
