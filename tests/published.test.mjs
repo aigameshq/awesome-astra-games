@@ -22,7 +22,7 @@ const usesReference = game => info[game.slug]?.useReference;
 const cardImage = game => usesReference(game) ? `previews/${game.slug}.webp` : game.image;
 const cardLabel = game => usesReference(game) ? labels[sources[game.slug].kind] : 'Game screenshot';
 const panorama = game => `panoramas/${game.slug}.webp`;
-const textOnly = new Set(['petit-goal', 'speedboard', 'wakefire']);
+const textOnly = new Set(['petit-goal', 'wakefire']);
 const illustrated = games.filter(game => !textOnly.has(game.slug));
 
 test('the README and Pages build preserve code, content and third-party notices', () => {
@@ -106,9 +106,9 @@ test('screenshots, replacement previews and Cinema panoramas match the full cata
   const previews = games.filter(usesReference);
   const screenshots = illustrated.filter(game => !usesReference(game));
   assert.equal(games.length, 335);
-  assert.equal(illustrated.length, 332);
+  assert.equal(illustrated.length, 333);
   assert.equal(screenshots.length, 249);
-  assert.equal(previews.length, 83);
+  assert.equal(previews.length, 84);
   assert.ok(previews.every(game => !game.image), 'Do not publish stale screenshots alongside replacement previews');
   const files = dir => readdirSync(file('docs/' + dir)).filter(name => name.endsWith('.webp')).map(name => dir + '/' + name).sort();
   assert.deepEqual(files('shots'), screenshots.map(cardImage).sort());
@@ -550,6 +550,10 @@ test('public labels require evidence for this release, with the original URLs an
   assert.equal(speedboard.url, 'https://ashishgogna.itch.io/speedboard');
   assert.equal(speedboard.model, 'GPT-6.3 Astra');
   assert.deepEqual(info.speedboard.inputs, ['Keyboard']);
+  assert.equal(speedboard.image, 'previews/speedboard.webp');
+  assert.equal(sources.speedboard.kind, 'gameplay');
+  assert.equal(sources.speedboard.source, speedboard.url);
+  assert.equal(new URL(sources.speedboard.asset).hostname, 'img.itch.zone');
   assert.equal(published.get('still').launchLabel, 'View download');
   assert.match(published.get('still').accessNote, /Windows/);
   assert.match(published.get('rink-life').accessNote, /account/);

@@ -7696,6 +7696,7 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
+  "image": "previews/speedboard.webp",
   "likes": null,
   "views": null,
   "metrics_source": null,

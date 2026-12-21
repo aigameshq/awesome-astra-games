@@ -246,7 +246,7 @@
     "textOnly": true
   },
   "speedboard": {
-    "textOnly": true,
+    "useReference": true,
     "inputs": [
       "Keyboard"
     ],
