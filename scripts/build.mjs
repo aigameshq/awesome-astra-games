@@ -571,14 +571,14 @@ function page(layout, primary = false, genre = null) {
 <meta property="og:title" content="${esc(pageTitle)}">
 <meta property="og:description" content="${esc(pageDescription)}">
 <meta property="og:url" content="${canonical}">
-<meta property="og:image" content="${SITE}og-cover.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="${SITE}og-cover.jpg?v=2">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="Awesome Astra Games – ${games.length} AI browser games and 3D demos">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(pageTitle)}">
 <meta name="twitter:description" content="${esc(pageDescription)}">
-<meta name="twitter:image" content="${SITE}og-cover.jpg">
+<meta name="twitter:image" content="${SITE}og-cover.jpg?v=2">
 <link rel="icon" href="${logos[name]}" type="image/svg+xml">${primary ? `\n<script>(()=>{try{const t=new URLSearchParams(location.search).get('theme')||localStorage.getItem('astra:theme');if(t&&t!=='cinema'&&['pixel','press','cloud'].includes(t)){const root=document.documentElement;root.dataset.pendingTheme=t;setTimeout(()=>delete root.dataset.pendingTheme,600)}}catch{}})();</script>` : ''}
 <link rel="preload" as="font" href="${font}" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${asset('style.css')}">

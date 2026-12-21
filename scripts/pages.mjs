@@ -217,7 +217,7 @@ export function renderGamePage(options) {
   const genreSlug = id(game.genre);
   const preview = previews.get(game.slug);
   const panorama = covers.get(game.slug);
-  const cardImgPath = preview?.src || 'og-cover.jpg';
+  const cardImgPath = preview?.src || 'og-cover.jpg?v=2';
   const canonical = `${SITE}game/${game.slug}/`;
   const ogImage = `${SITE}${cardImgPath}`;
   const playHost = new URL(game.url).hostname;
@@ -366,7 +366,7 @@ export function renderGamePage(options) {
     canonical,
     ogImage,
     ogImageAlt: preview ? `${preview.label} for ${game.title}` : 'Awesome Astra Games',
-    ogDims: preview ? [preview.width, preview.height] : [1200, 630],
+    ogDims: preview ? [preview.width, preview.height] : [1280, 640],
     schema,
     body,
   });
@@ -388,9 +388,9 @@ export function renderContactPage(options) {
     title: 'Contact the team · Awesome Astra Games',
     description: 'Contact Awesome Astra Games to submit a browser game, report a broken link, correct a credit, request removal or discuss a partnership.',
     canonical: `${SITE}contact/`,
-    ogImage: `${SITE}og-cover.jpg`,
+    ogImage: `${SITE}og-cover.jpg?v=2`,
     ogImageAlt: 'Awesome Astra Games',
-    ogDims: [1200, 630],
+    ogDims: [1280, 640],
     body: `  <div class="contact">
     <h1>Contact us</h1>
     <p>Choose a topic to email the Awesome Astra Games team.</p>
@@ -420,9 +420,9 @@ export function renderNotFoundPage(options) {
     rootPrefix: '/',
     title: 'Page not found · Awesome Astra Games',
     description: `Browse all ${totalGames} games and demos in the Awesome Astra Games directory.`,
-    ogImage: `${SITE}og-cover.jpg`,
+    ogImage: `${SITE}og-cover.jpg?v=2`,
     ogImageAlt: 'Awesome Astra Games',
-    ogDims: [1200, 630],
+    ogDims: [1280, 640],
     robots: 'noindex',
     body,
   });

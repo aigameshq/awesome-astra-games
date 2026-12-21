@@ -408,9 +408,10 @@ test('SEO assets, JSON-LD, descriptive alts, 404, _headers and 348-URL sitemap a
   assert.ok(homeMeta.pageTitle.includes(`${games.length} AI Browser Games &amp; 3D Demos (GPT-6.3 &amp; GPT-6 Astra)`));
   assert.ok(homeMeta.pageDesc.includes('vibe-coded') && homeMeta.pageDesc.includes('GPT-6.3 &amp; GPT-6 Astra'));
   assert.ok(home.includes('3D WebGL and Three.js demos') && home.includes('some projects require an account or a download'));
-  assert.ok(home.includes(`content="${site}og-cover.jpg"`));
-  assert.ok(home.includes('<meta property="og:image:width" content="1200">'));
-  assert.ok(home.includes('<meta name="twitter:image"'));
+  assert.ok(home.includes(`content="${site}og-cover.jpg?v=2"`));
+  assert.ok(home.includes('<meta property="og:image:width" content="1280">'));
+  assert.ok(home.includes('<meta property="og:image:height" content="640">'));
+  assert.ok(home.includes(`<meta name="twitter:image" content="${site}og-cover.jpg?v=2"`));
   assert.ok(home.includes('<a class="brand" href="./"'));
   assert.ok(home.includes('data-home data-root="./"'));
   assert.ok(!home.includes('blocking="render"'), 'themes.js must not use blocking="render"');
@@ -487,9 +488,9 @@ test('SEO assets, JSON-LD, descriptive alts, 404, _headers and 348-URL sitemap a
     assert.equal(ld['@graph'][1].name, game.title);
     assert.equal(ld['@graph'][1].sameAs, game.url);
     if (textOnly.has(game.slug)) {
-      assert.ok(gameHtml.includes(`<meta property="og:image" content="${site}og-cover.jpg">`), game.slug);
-      assert.ok(gameHtml.includes(`<meta name="twitter:image" content="${site}og-cover.jpg">`), game.slug);
-      assert.equal(ld['@graph'][1].image, `${site}og-cover.jpg`, game.slug);
+      assert.ok(gameHtml.includes(`<meta property="og:image" content="${site}og-cover.jpg?v=2">`), game.slug);
+      assert.ok(gameHtml.includes(`<meta name="twitter:image" content="${site}og-cover.jpg?v=2">`), game.slug);
+      assert.equal(ld['@graph'][1].image, `${site}og-cover.jpg?v=2`, game.slug);
       assert.doesNotMatch(gameHtml, /<figure class="media-frame/, game.slug);
       assert.ok(gameHtml.includes('<span class="genre-tile"'), game.slug);
     }
