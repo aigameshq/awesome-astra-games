@@ -260,7 +260,7 @@ GitHub issues are public. For private requests, [contact us by email](${SITE}con
 
 ## Sources and maintenance
 
-Links were last checked on **${checked}**. Each entry links to a creator post, a YC listing or the game's own page. Model versions reflect published claims. Entries without a confirmed version are marked “Version unverified”. See [catalogue checks](CURATION.md#catalogue-checks) for what we verified and [artwork credits](ARTWORK.md) for image sources and font licenses.
+The latest link check was on **${checked}**. Each entry links to a creator post, a YC listing or the game's own page. Model versions reflect published claims. Entries without a confirmed version are marked “Version unverified”. See [catalogue checks](CURATION.md#catalogue-checks) for what we verified and [artwork credits](ARTWORK.md) for image sources and font licenses.
 
 ### Local preview & build
 
@@ -371,7 +371,7 @@ const footer = `<footer id="about">
 <div class="wrap">
 <div class="info">
 <div><h2>About the collection</h2>
-<p>Awesome Astra Games is an independent directory of AI-generated browser games, 3D WebGL and Three.js demos, and vibe-coded projects from the Astra community, including playable online games made with OpenAI’s GPT-6.3 Astra and GPT-6 Astra (ChatGPT). Model labels reflect published claims, and some projects require an account or a download. Cinema uses AI to extend screenshots, video frames and promotional artwork; details may differ from gameplay. Favorites and theme preferences stay in this browser. Links checked ${checkedLong}.</p></div>
+<p>Awesome Astra Games is an independent directory of AI-generated browser games, 3D WebGL and Three.js demos, and vibe-coded projects from the Astra community, including playable online games made with OpenAI’s GPT-6.3 Astra and GPT-6 Astra (ChatGPT). Model labels reflect published claims, and some projects require an account or a download. Cinema uses AI to extend screenshots, video frames and promotional artwork; details may differ from gameplay. Favorites and theme preferences stay in this browser. Latest link check on ${checkedLong}.</p></div>
 <div><h3>How games are listed</h3>
 <p>Featured blends our selections with public activity and rotates one game per genre daily. Popular compares X post views and likes or YC listing likes within each platform. Open a preview for the figures and date. These counts measure attention to posts and listings.</p></div>
 <div><h3>Game credits</h3>

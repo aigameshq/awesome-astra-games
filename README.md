@@ -3,13 +3,13 @@
 # <a href="https://awesomeastra.games/"><img src=".github/previews/cinema-banner.jpg" alt="Awesome Astra Games" width="100%"></a>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Games and demos](https://img.shields.io/badge/Games%20and%20demos-334-6366f1?style=flat-square)
+![Games and demos](https://img.shields.io/badge/Games%20and%20demos-335-6366f1?style=flat-square)
 ![Genres](https://img.shields.io/badge/Genres-12-10b981?style=flat-square)
 ![Game previews](https://img.shields.io/badge/Game%20previews-332-f59e0b?style=flat-square)
 [![Code license MIT](https://img.shields.io/badge/Code-MIT-2563eb?style=flat-square)](LICENSE)
 [![Catalogue license CC BY 4.0](https://img.shields.io/badge/Catalogue-CC%20BY%204.0-047857?style=flat-square)](LICENSE-CONTENT.md)
 
-**Explore 334 AI browser games, 3D WebGL demos and vibe-coded projects across 12 genres from the Astra community, including games made with OpenAI’s [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) and [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra).**
+**Explore 335 AI browser games, 3D WebGL demos and vibe-coded projects across 12 genres from the Astra community, including games made with OpenAI’s [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) and [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra).**
 
 Check the game details for platform requirements. Some projects need an account or a download.
 
@@ -64,14 +64,14 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 </table>
 
 - **Discover games.** Cinema opens with a rotating selection from [332 panoramas](ARTWORK.md#cinema-panoramas). Pick a genre or use **Shuffle** to explore your filtered results.
-- **Find a match.** Filter by controls for [91 games with documented inputs](data/play-info.json). Sort by **Popular** to compare [public activity on X and YC](CURATION.md).
+- **Find a match.** Filter by controls for [92 games with documented inputs](data/play-info.json). Sort by **Popular** to compare [public activity on X and YC](CURATION.md).
 - **Keep a shortlist.** Select the heart to save a game in **My Favorites** on this browser. Star this repository on GitHub to find the directory again.
 
 ## Contents
 
 <table>
 <tr>
-<td width="50%"><a href="#racing--driving">Racing &amp; driving</a> · 59</td>
+<td width="50%"><a href="#racing--driving">Racing &amp; driving</a> · 60</td>
 <td width="50%"><a href="#arcade--casual">Arcade &amp; casual</a> · 40</td>
 </tr>
 <tr>
@@ -131,6 +131,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Alpenrush](https://agoeldi.com/alpenrush/) - Explore the old town of St. Gallen, Switzerland, on foot or by car. By [Andreas Goeldi](https://x.com/agoeldi), GPT-6.3 Astra ([maker post](https://x.com/agoeldi/status/2131809366533865654)).
 - [ROLLAPS](https://rollaps.com/) - 3D bike racing game for beating lap times or following training plans, with keyboard or smart trainer. By Boris Fruendt, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/rollaps-iq)).
 - [Aurora Atelier](https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html?v=51) - Drive the Vela R around the coastal region of Costa di Sole in 3D. By [Sad Albert](https://x.com/SadAlbert10), GPT-6.3 Astra ([maker post](https://x.com/SadAlbert10/status/2133264841557324229)).
+- [Speedboard](https://ashishgogna.itch.io/speedboard) - Skate down the 3.5 km Blind Pass course solo or draft behind five rivals as you dodge oncoming traffic. By [Ashish Gogna](https://x.com/gognaa), GPT-6.3 Astra ([maker post](https://x.com/gognaa/status/2134699413385961552)).
 - [Slowlane](https://slowlane-omega.vercel.app/) - Follow the minimap along scenic roads and collect coins from behind the wheel or on a bike. By [Prasad Pilla](https://x.com/prasad_pilla), GPT-6.3 Astra ([maker post](https://x.com/prasad_pilla/status/2131765295484424657)).
 - [Chromaburn](https://www.astrocade.com/games/chromaburn/01M9Y1Z9NQK2FEGM5JZ9BDK5Y3) - Fly through the canyons of Sunspire Wash in a time trial or try the endless mode. By [Astrocade](https://x.com/PlayAstrocade), GPT-6.3 Astra ([maker post](https://x.com/PlayAstrocade/status/2133262721093431310)).
 - [APEX Free Drive](https://apex-drive-pp86.loyalcress64.chatgpt.site/) - Take a Porsche 911 Turbo S for a drive through Sunset City, along the Pacific Coast or over an alpine pass. By Poojak Patel, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/apex-free-drive-bo)).
@@ -516,7 +517,7 @@ GitHub issues are public. For private requests, [contact us by email](https://aw
 
 ## Sources and maintenance
 
-Links were last checked on **2026-12-19**. Each entry links to a creator post, a YC listing or the game's own page. Model versions reflect published claims. Entries without a confirmed version are marked “Version unverified”. See [catalogue checks](CURATION.md#catalogue-checks) for what we verified and [artwork credits](ARTWORK.md) for image sources and font licenses.
+The latest link check was on **2026-12-21**. Each entry links to a creator post, a YC listing or the game's own page. Model versions reflect published claims. Entries without a confirmed version are marked “Version unverified”. See [catalogue checks](CURATION.md#catalogue-checks) for what we verified and [artwork credits](ARTWORK.md) for image sources and font licenses.
 
 ### Local preview & build
 
