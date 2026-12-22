@@ -378,6 +378,11 @@
     "agi-racer": {
       "kind": "gameplay",
       "source": "https://ainthropos.itch.io/agi-racer"
+    },
+    "wakebreak": {
+      "kind": "preview",
+      "source": "https://x.com/exploraX_/status/2135033368773382263",
+      "frame": "Maker post video at 0:14."
     }
   }
 }

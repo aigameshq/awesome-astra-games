@@ -266,6 +266,14 @@
     ],
     "evidence": "The game canvas lists WASD or arrows to drive, Space for the handbrake, Shift to boost, Enter to watch, P to pause, R to restart and M to mute."
   },
+  "wakebreak": {
+    "useReference": true,
+    "inputs": [
+      "Keyboard",
+      "Touch"
+    ],
+    "evidence": "The how-to-play screen lists A/D or arrows to steer, W/S or arrows for throttle and brake, Space to jump, Q/E/Z for tricks, N for day or night, H/P to hide the HUD or pause and R to restart. Touch players get steering arrows, GO and JUMP buttons."
+  },
   "wakefire": {
     "textOnly": true,
     "inputs": [
