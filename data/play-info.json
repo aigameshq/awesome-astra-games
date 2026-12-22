@@ -274,6 +274,26 @@
     ],
     "evidence": "The how-to-play screen lists A/D or arrows to steer, W/S or arrows for throttle and brake, Space to jump, Q/E/Z for tricks, N for day or night, H/P to hide the HUD or pause and R to restart. Touch players get steering arrows, GO and JUMP buttons."
   },
+  "skywake-festival-run": {
+    "useReference": true
+  },
+  "the-submerged-sun": {
+    "useReference": true
+  },
+  "upstream-the-salmon-run": {
+    "useReference": true,
+    "inputs": [
+      "Keyboard",
+      "Touch"
+    ],
+    "evidence": "The in-game hint bar in the maker's video lists A/D to steer, W/S for depth and Space to burst. The page includes an on-screen joystick and a Burst button."
+  },
+  "fathom-atlas": {
+    "useReference": true
+  },
+  "grand-tour-of-anatomy": {
+    "useReference": true
+  },
   "wakefire": {
     "textOnly": true,
     "inputs": [
