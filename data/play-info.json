@@ -252,6 +252,20 @@
     ],
     "evidence": "The itch.io controls list W to accelerate, A/D to steer, S to brake, Space plus A/D to skid and P to pause."
   },
+  "belly-slide": {
+    "useReference": true,
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The title screen lists W/S for speed, A/D to steer, Space to jump, C for the camera and R to restart. Touch devices are told to use a computer."
+  },
+  "agi-racer": {
+    "useReference": true,
+    "inputs": [
+      "Keyboard"
+    ],
+    "evidence": "The game canvas lists WASD or arrows to drive, Space for the handbrake, Shift to boost, Enter to watch, P to pause, R to restart and M to mute."
+  },
   "wakefire": {
     "textOnly": true,
     "inputs": [
