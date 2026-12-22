@@ -1,0 +1,62 @@
+name: Sync repository About
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'data/games.json'
+      - 'README.md'
+      - '.github/workflows/sync-repo-about.yml'
+  # A push made by the merge job's GITHUB_TOKEN does not trigger push workflows.
+  repository_dispatch:
+    types: [catalogue-merged]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-repo-about
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    if: github.repository == 'aigameshq/awesome-astra-games'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Update the About description with the game count
+        shell: bash
+        env:
+          # The default GITHUB_TOKEN cannot edit repository metadata (needs Administration: write).
+          GH_TOKEN: ${{ secrets.REPO_METADATA_TOKEN || github.token }}
+          HAS_PAT: ${{ secrets.REPO_METADATA_TOKEN != '' }}
+        run: |
+          set -euo pipefail
+          count=$(jq -er 'length' data/games.json)
+          want="Curated directory of ${count} AI browser games, 3D WebGL demos & vibe-coded projects from the Astra community, including games made with OpenAI GPT-6.3 Astra and GPT-6 Astra."
+          have=$(gh api "repos/$GITHUB_REPOSITORY" --jq '.description // ""')
+          if [[ "$have" == "$want" ]]; then
+            echo "About already lists ${count} games." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          if ! out=$(gh api -X PATCH "repos/$GITHUB_REPOSITORY" -f description="$want" 2>&1); then
+            echo "$out"
+            if grep -q 'HTTP 403' <<< "$out"; then
+              msg="Cannot update the About description (HTTP 403)."
+              if [[ "$HAS_PAT" != true ]]; then
+                msg+=" Add a fine-grained PAT scoped to $GITHUB_REPOSITORY with 'Administration: Read and write' as the REPO_METADATA_TOKEN repository secret."
+              else
+                msg+=" REPO_METADATA_TOKEN needs 'Administration: Read and write' on $GITHUB_REPOSITORY."
+              fi
+              echo "::error::$msg"
+              echo "$msg" >> "$GITHUB_STEP_SUMMARY"
+            fi
+            exit 1
+          fi
+          echo "About updated to ${count} games." >> "$GITHUB_STEP_SUMMARY"
