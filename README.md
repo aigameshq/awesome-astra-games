@@ -3,13 +3,13 @@
 # <a href="https://awesomeastra.games/"><img src=".github/previews/cinema-banner.jpg" alt="Awesome Astra Games" width="100%"></a>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Games and demos](https://img.shields.io/badge/Games%20and%20demos-337-6366f1?style=flat-square)
+![Games and demos](https://img.shields.io/badge/Games%20and%20demos-338-6366f1?style=flat-square)
 ![Genres](https://img.shields.io/badge/Genres-12-10b981?style=flat-square)
-![Game previews](https://img.shields.io/badge/Game%20previews-335-f59e0b?style=flat-square)
+![Game previews](https://img.shields.io/badge/Game%20previews-336-f59e0b?style=flat-square)
 [![Code license MIT](https://img.shields.io/badge/Code-MIT-2563eb?style=flat-square)](LICENSE)
 [![Catalogue license CC BY 4.0](https://img.shields.io/badge/Catalogue-CC%20BY%204.0-047857?style=flat-square)](LICENSE-CONTENT.md)
 
-**Explore 337 AI browser games, 3D WebGL demos and vibe-coded projects across 12 genres from the Astra community, including games made with OpenAI’s [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) and [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra).**
+**Explore 338 AI browser games, 3D WebGL demos and vibe-coded projects across 12 genres from the Astra community, including games made with OpenAI’s [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) and [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra).**
 
 Check the game details for platform requirements. Some projects need an account or a download.
 
@@ -63,15 +63,15 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 </tr>
 </table>
 
-- **Discover games.** Cinema opens with a rotating selection from [335 panoramas](ARTWORK.md#cinema-panoramas). Pick a genre or use **Shuffle** to explore your filtered results.
-- **Find a match.** Filter by controls for [94 games with documented inputs](data/play-info.json). Sort by **Popular** to compare [public activity on X and YC](CURATION.md).
+- **Discover games.** Cinema opens with a rotating selection from [336 panoramas](ARTWORK.md#cinema-panoramas). Pick a genre or use **Shuffle** to explore your filtered results.
+- **Find a match.** Filter by controls for [95 games with documented inputs](data/play-info.json). Sort by **Popular** to compare [public activity on X and YC](CURATION.md).
 - **Keep a shortlist.** Select the heart to save a game in **My Favorites** on this browser. Star this repository on GitHub to find the directory again.
 
 ## Contents
 
 <table>
 <tr>
-<td width="50%"><a href="#racing--driving">Racing &amp; driving</a> · 61</td>
+<td width="50%"><a href="#racing--driving">Racing &amp; driving</a> · 62</td>
 <td width="50%"><a href="#arcade--casual">Arcade &amp; casual</a> · 41</td>
 </tr>
 <tr>
@@ -133,6 +133,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [ROLLAPS](https://rollaps.com/) - 3D bike racing game for beating lap times or following training plans, with keyboard or smart trainer. By Boris Fruendt, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/rollaps-iq)).
 - [Aurora Atelier](https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html?v=51) - Drive the Vela R around the coastal region of Costa di Sole in 3D. By [Sad Albert](https://x.com/SadAlbert10), GPT-6.3 Astra ([maker post](https://x.com/SadAlbert10/status/2133264841557324229)).
 - [AGI Racer](https://ainthropos.itch.io/agi-racer) - Drive a rally car from the cockpit along a rain-soaked forest road with boost and handbrake, or watch the automatic driver. By [Ainthropos](https://x.com/Ainthropos), GPT-6.3 Astra ([maker post](https://x.com/Ainthropos/status/2135139375780430038)).
+- [Wakebreak · Coral Strait](https://moh4696.github.io/wakebreak/) - Race a jet ski through 18 orange gates on a 1.94 km time trial in Coral Strait, earning boosts for clean passes and jumping over rocks. By [m0h](https://x.com/exploraX_), GPT-6.3 Astra ([maker post](https://x.com/exploraX_/status/2135033368773382263)).
 - [Slowlane](https://slowlane-omega.vercel.app/) - Follow the minimap along scenic roads and collect coins from behind the wheel or on a bike. By [Prasad Pilla](https://x.com/prasad_pilla), GPT-6.3 Astra ([maker post](https://x.com/prasad_pilla/status/2131765295484424657)).
 - [Apex: Palmer Racing Simulator](https://apex.uselessstudio.co/) - Drive a Formula 4 car around Palmer Motorsports Park, replay laps in 3D and compare braking points. By Bill MacEwen, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/apex-palmer-racing-simulator-b7)).
 - [APEX Free Drive](https://apex-drive-pp86.loyalcress64.chatgpt.site/) - Take a Porsche 911 Turbo S for a drive through Sunset City, along the Pacific Coast or over an alpine pass. By Poojak Patel, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/apex-free-drive-bo)).
@@ -519,7 +520,7 @@ GitHub issues are public. For private requests, [contact us by email](https://aw
 
 ## Sources and maintenance
 
-The latest link check was on **2026-12-21**. Each entry links to a creator post, a YC listing or the game's own page. Model versions reflect published claims. Entries without a confirmed version are marked “Version unverified”. See [catalogue checks](CURATION.md#catalogue-checks) for what we verified and [artwork credits](ARTWORK.md) for image sources and font licenses.
+The latest link check was on **2026-12-22**. Each entry links to a creator post, a YC listing or the game's own page. Model versions reflect published claims. Entries without a confirmed version are marked “Version unverified”. See [catalogue checks](CURATION.md#catalogue-checks) for what we verified and [artwork credits](ARTWORK.md) for image sources and font licenses.
 
 ### Local preview & build
 
