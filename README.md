@@ -3,13 +3,13 @@
 # <a href="https://awesomeastra.games/"><img src=".github/previews/cinema-banner.jpg" alt="Awesome Astra Games" width="100%"></a>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Games and demos](https://img.shields.io/badge/Games%20and%20demos-335-6366f1?style=flat-square)
+![Games and demos](https://img.shields.io/badge/Games%20and%20demos-337-6366f1?style=flat-square)
 ![Genres](https://img.shields.io/badge/Genres-12-10b981?style=flat-square)
-![Game previews](https://img.shields.io/badge/Game%20previews-333-f59e0b?style=flat-square)
+![Game previews](https://img.shields.io/badge/Game%20previews-335-f59e0b?style=flat-square)
 [![Code license MIT](https://img.shields.io/badge/Code-MIT-2563eb?style=flat-square)](LICENSE)
 [![Catalogue license CC BY 4.0](https://img.shields.io/badge/Catalogue-CC%20BY%204.0-047857?style=flat-square)](LICENSE-CONTENT.md)
 
-**Explore 335 AI browser games, 3D WebGL demos and vibe-coded projects across 12 genres from the Astra community, including games made with OpenAI’s [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) and [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra).**
+**Explore 337 AI browser games, 3D WebGL demos and vibe-coded projects across 12 genres from the Astra community, including games made with OpenAI’s [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) and [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra).**
 
 Check the game details for platform requirements. Some projects need an account or a download.
 
@@ -63,16 +63,16 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 </tr>
 </table>
 
-- **Discover games.** Cinema opens with a rotating selection from [333 panoramas](ARTWORK.md#cinema-panoramas). Pick a genre or use **Shuffle** to explore your filtered results.
-- **Find a match.** Filter by controls for [92 games with documented inputs](data/play-info.json). Sort by **Popular** to compare [public activity on X and YC](CURATION.md).
+- **Discover games.** Cinema opens with a rotating selection from [335 panoramas](ARTWORK.md#cinema-panoramas). Pick a genre or use **Shuffle** to explore your filtered results.
+- **Find a match.** Filter by controls for [94 games with documented inputs](data/play-info.json). Sort by **Popular** to compare [public activity on X and YC](CURATION.md).
 - **Keep a shortlist.** Select the heart to save a game in **My Favorites** on this browser. Star this repository on GitHub to find the directory again.
 
 ## Contents
 
 <table>
 <tr>
-<td width="50%"><a href="#racing--driving">Racing &amp; driving</a> · 60</td>
-<td width="50%"><a href="#arcade--casual">Arcade &amp; casual</a> · 40</td>
+<td width="50%"><a href="#racing--driving">Racing &amp; driving</a> · 61</td>
+<td width="50%"><a href="#arcade--casual">Arcade &amp; casual</a> · 41</td>
 </tr>
 <tr>
 <td width="50%"><a href="#action">Action</a> · 40</td>
@@ -132,6 +132,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Alpenrush](https://agoeldi.com/alpenrush/) - Explore the old town of St. Gallen, Switzerland, on foot or by car. By [Andreas Goeldi](https://x.com/agoeldi), GPT-6.3 Astra ([maker post](https://x.com/agoeldi/status/2131809366533865654)).
 - [ROLLAPS](https://rollaps.com/) - 3D bike racing game for beating lap times or following training plans, with keyboard or smart trainer. By Boris Fruendt, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/rollaps-iq)).
 - [Aurora Atelier](https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html?v=51) - Drive the Vela R around the coastal region of Costa di Sole in 3D. By [Sad Albert](https://x.com/SadAlbert10), GPT-6.3 Astra ([maker post](https://x.com/SadAlbert10/status/2133264841557324229)).
+- [AGI Racer](https://ainthropos.itch.io/agi-racer) - Drive a rally car from the cockpit along a rain-soaked forest road with boost and handbrake, or watch the automatic driver. By [Ainthropos](https://x.com/Ainthropos), GPT-6.3 Astra ([maker post](https://x.com/Ainthropos/status/2135139375780430038)).
 - [Slowlane](https://slowlane-omega.vercel.app/) - Follow the minimap along scenic roads and collect coins from behind the wheel or on a bike. By [Prasad Pilla](https://x.com/prasad_pilla), GPT-6.3 Astra ([maker post](https://x.com/prasad_pilla/status/2131765295484424657)).
 - [Apex: Palmer Racing Simulator](https://apex.uselessstudio.co/) - Drive a Formula 4 car around Palmer Motorsports Park, replay laps in 3D and compare braking points. By Bill MacEwen, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/apex-palmer-racing-simulator-b7)).
 - [APEX Free Drive](https://apex-drive-pp86.loyalcress64.chatgpt.site/) - Take a Porsche 911 Turbo S for a drive through Sunset City, along the Pacific Coast or over an alpine pass. By Poojak Patel, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/apex-free-drive-bo)).
@@ -183,6 +184,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Pixel Pop](https://pixel-pop.pages.dev/) - Join a red robot in a pixel-art game with a Chinese interface and a portrait layout. By [forecho](https://x.com/forecho), GPT-6.3 Astra ([maker post](https://x.com/forecho/status/2132374972471603281)).
 - [Pelican Run](https://pelicanrun.pages.dev/) - Endless 3D game where a pelican escapes a lab by riding a bicycle. By [曼达洛人](https://x.com/MacArray), GPT-6.3 Astra ([maker post](https://x.com/MacArray/status/2131737379740496167)).
 - [Moonwake: The Last Christmas](https://mangeshraut712.github.io/moonwake/hearth/) - Fly Santa’s sleigh and deliver gifts to light up eight dark streets in the final minute before midnight. By Mangesh Raut, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/moonwake-the-last-christmas-f3)).
+- [Belly Slide](https://belly-slide.vercel.app/) - Belly-slide a penguin down a snowy mountain through a forest, an ice cave and a canyon, collecting 30 golden fish. By [Nyxera](https://x.com/Nyxera0x), GPT-6.3 Astra ([maker post](https://x.com/Nyxera0x/status/2135051742681203135)).
 - [Riff Riot](https://riff-riot-iota.vercel.app/) - Rhythm game with five lanes and three original tracks, played in one-minute sets for the crowd. By [Donsie](https://x.com/The_Donsie), GPT-6.3 Astra ([maker post](https://x.com/The_Donsie/status/2132741053513908643)).
 - [Bubble Wrap Simulator](https://bubble-wrap-simulator.vercel.app/) - First-person bubble wrap playground where you pop, throw and smash things. By [FinkTheArtist](https://x.com/crtvTeknologist), Version unverified ([maker post](https://x.com/crtvTeknologist/status/2096980188126986533)).
 - [Formula Drip](https://katherinebernstein.github.io/formula-drip/) - Race two raindrops down a car window in a tongue-in-cheek commentated cup. By Katherine Bernstein, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/formula-drip-fz)).
