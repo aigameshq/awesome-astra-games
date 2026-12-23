@@ -15,6 +15,7 @@ import { licenses } from './licenses.mjs';
 import { displayGame } from './facts.mjs';
 import { genreMetadata, renderContactPage, renderGamePage, renderNotFoundPage, renderPlayPage } from './pages.mjs';
 import { publicContacts } from './contacts.mjs';
+import { INDEXNOW_KEY, INDEXNOW_KEY_FILE, genreSlug } from './indexnow.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const docs = (file) => path.join(root, 'docs', file);
@@ -75,7 +76,7 @@ const checkedLong = new Date(checked).toLocaleDateString('en-GB', {
   day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
 });
 const esc = (s) => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
-const id = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const id = genreSlug;
 const ghAnchor = (s) => s.toLowerCase().replace(/[^a-z0-9 -]/g, '').replace(/ /g, '-');
 const asset = (file, bytes = readFileSync(docs(file))) => `${file}?v=${createHash('sha256').update(bytes).digest('hex').slice(0, 8)}`;
 const playInfo = JSON.parse(readFileSync(path.join(root, 'data/play-info.json'), 'utf8'));
@@ -716,4 +717,5 @@ const sitemapEntries = [
 ];
 writeFileSync(docs('sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapEntries.join('\n')}\n</urlset>\n`);
 writeFileSync(docs('robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
+writeFileSync(docs(INDEXNOW_KEY_FILE), INDEXNOW_KEY);
 console.log(`${games.length} games · ${genres.length} genres · ${withImage} catalogue screenshots · ${previews.size} previews · ${covers.size} Cinema panoramas · ${sitemapEntries.length} sitemap URLs · latest check ${checked}`);

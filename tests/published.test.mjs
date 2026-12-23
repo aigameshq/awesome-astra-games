@@ -4,6 +4,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { displayGame } from '../scripts/facts.mjs';
 import { publicContacts } from '../scripts/contacts.mjs';
 import { rankGames } from '../scripts/ranking.mjs';
+import { INDEXNOW_KEY } from '../scripts/indexnow.mjs';
 
 const file = path => new URL('../' + path, import.meta.url);
 const read = path => readFileSync(file(path), 'utf8');
@@ -532,6 +533,17 @@ test('SEO assets, JSON-LD, descriptive alts, 404, _headers and the complete site
   assert.equal(locs[0], site);
   assert.equal(locs[1], site + 'contact/');
   assert.ok(locs.every(u => !u.includes('/play/')), 'sitemap.xml must exclude noindex /play/ pages');
+});
+
+test('the IndexNow key file is published and kept by the bot commit', () => {
+  const keyFiles = readdirSync(file('docs')).filter(name => /^[0-9a-f]{32}\.txt$/.test(name));
+  assert.deepEqual(keyFiles, [`${INDEXNOW_KEY}.txt`]);
+  assert.match(INDEXNOW_KEY, /^[0-9a-f]{32}$/);
+  assert.equal(read(`docs/${INDEXNOW_KEY}.txt`), INDEXNOW_KEY);
+  const workflow = read('.github/workflows/refresh-rankings.yml').replaceAll(/\\\n\s*/g, ' ');
+  assert.match(workflow, new RegExp(`git add [^\\n]*docs/${INDEXNOW_KEY}\\.txt\\b`));
+  assert.ok(!read('docs/_headers').includes(INDEXNOW_KEY));
+  assert.ok(!read('docs/sitemap.xml').includes(INDEXNOW_KEY));
 });
 
 test('public labels require evidence for this release, with the original URLs and rankings intact', () => {

@@ -71,7 +71,15 @@ Blank or missing values use the defaults. Supply one plain email address per var
 
 Projects already using Cloudflare Git integration can instead set the repository secret `CLOUDFLARE_DEPLOY_HOOK` for `main`. Configure the Pages build with `npm run build && npm test`, output directory `docs` and matching values for `GITHUB_REPOSITORY` and any public email overrides. Disable automatic builds on push to avoid deploying before the workflow checks finish. A successful hook request only confirms acceptance. Check the actual deployment in Pages. A complete direct-upload configuration takes precedence. A failed direct upload stops the run.
 
-Missing configuration blocks publication before the bot writes anything. After a refresh, the bot commits only `data/engagement.json`, the generated README, public feed, HTML pages, site icons, sitemap, robots file and headers. If deployment fails after a commit, fix the issue and rerun from the latest default branch with both `dry_run` and `refresh_counters` unchecked. This also works for an urgent site update during a provider outage.
+Missing configuration blocks publication before the bot writes anything. After a refresh, the bot commits only `data/engagement.json`, the generated README, public feed, HTML pages, site icons, sitemap, robots file, headers and IndexNow key file. If deployment fails after a commit, fix the issue and rerun from the latest default branch with both `dry_run` and `refresh_counters` unchecked. This also works for an urgent site update during a provider outage.
+
+### IndexNow
+
+Live HTML pages are not edge-cached, so Cloudflare Crawler Hints does not report them. The build publishes the public IndexNow key at `docs/<key>.txt` from [scripts/indexnow.mjs](scripts/indexnow.mjs). The key is a verification value, not a secret.
+
+After a push to `main` or a `catalogue-merged` dispatch deploys, the workflow compares `data/games.json` with the previous commit. If games were added or changed, it waits for production to serve the new feed entries and key file, then sends one request to IndexNow. The request lists the homepage, each added or changed game page and their genre pages, including the old genre of a moved game. Every URL must also appear in the sitemap and have no `noindex` tag. Removed games, scheduled runs and manual runs send nothing. Timeouts, network errors and error responses log a warning without failing the deployment.
+
+Preview the selection locally with `node scripts/indexnow.mjs --base <commit> --dry-run`.
 
 ### Local checks
 
