@@ -143,3 +143,29 @@ jobs:
             exit 1
           fi
           echo 'Cloudflare accepted the build request. Check the Pages deployment status before announcing the release.' >> "$GITHUB_STEP_SUMMARY"
+      # Catalogue merges arrive as a push (human merge) or catalogue-merged (bot merge), never both.
+      # Scheduled and manual runs do not change data/games.json and never submit.
+      - name: Notify IndexNow about added or changed games
+        if: steps.cf_mode.outputs.mode != '' && (github.event_name == 'push' || github.event_name == 'repository_dispatch')
+        continue-on-error: true
+        timeout-minutes: 15
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ github.event.before }}
+          # A deploy hook only queues a Cloudflare build, so allow time for it to go live.
+          WAIT_SECONDS: ${{ steps.cf_mode.outputs.mode == 'hook' && '720' || '120' }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            base=$BEFORE depth=1
+          else
+            base=$GITHUB_SHA^ depth=2
+          fi
+          if [[ ! "$base" =~ ^[0-9a-f]{40}\^?$ || "$base" =~ ^0{40}$ ]]; then
+            echo '::warning::IndexNow: no previous commit to compare. Skipped.'
+            exit 0
+          fi
+          if ! git -c credential.helper='!gh auth git-credential' fetch --no-tags --depth="$depth" origin "${base%^}"; then
+            echo '::warning::IndexNow: could not fetch the previous commit. Skipped.'
+            exit 0
+          fi
+          node scripts/indexnow.mjs --base "$base" --wait "$WAIT_SECONDS"
