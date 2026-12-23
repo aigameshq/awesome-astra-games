@@ -110,7 +110,7 @@ jobs:
           git add -- data/engagement.json README.md docs/games.json docs/licenses.html docs/contact \
             docs/index.html docs/cinema.html docs/cloud.html docs/pixel.html docs/press.html \
             docs/sitemap.xml docs/robots.txt docs/404.html docs/_headers docs/genre docs/game docs/play \
-            docs/favicon.svg docs/icons/gamepad-{cinema,cloud,press}.svg
+            docs/favicon.svg docs/icons/gamepad-{cinema,cloud,press}.svg docs/9aeee1aa98ed7e404d6f5a8e695922a9.txt
           if git diff --cached --quiet; then
             echo 'Snapshot and rankings are unchanged.'
             if [ "$GITHUB_EVENT_NAME" = schedule ]; then
