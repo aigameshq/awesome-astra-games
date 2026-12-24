@@ -294,6 +294,21 @@
   "grand-tour-of-anatomy": {
     "useReference": true
   },
+  "ants-of-empire": {
+    "useReference": true
+  },
+  "night-rounds": {
+    "useReference": true
+  },
+  "kiso-quay": {
+    "useReference": true
+  },
+  "turf-war": {
+    "useReference": true
+  },
+  "hogwarts-black-lake": {
+    "useReference": true
+  },
   "wakefire": {
     "textOnly": true,
     "inputs": [
