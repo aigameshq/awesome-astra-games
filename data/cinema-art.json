@@ -410,9 +410,8 @@
       "frame": "Maker post video at 0:04."
     },
     "ants-of-empire": {
-      "kind": "preview",
-      "source": "https://x.com/marclou/status/2135749266563830231",
-      "frame": "Maker post video at 0:03."
+      "kind": "gameplay",
+      "source": "https://ants-of-empire.vercel.app/"
     },
     "night-rounds": {
       "kind": "preview",
