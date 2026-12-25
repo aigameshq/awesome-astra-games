@@ -431,6 +431,27 @@
       "kind": "preview",
       "source": "https://x.com/dorisgreat666/status/2135587803904033191",
       "frame": "Maker post video at 0:04."
+    },
+    "fuji-drift": {
+      "kind": "gameplay",
+      "source": "https://fuji-drift.diffusion-0070.chatgpt.site/"
+    },
+    "fuji-afterglow": {
+      "kind": "gameplay",
+      "source": "https://sayan-pass.beadedounce7.chatgpt.site/fuji/"
+    },
+    "stay-ten-seconds": {
+      "kind": "gameplay",
+      "source": "https://stay-ten-seconds.duola.chatgpt.site/"
+    },
+    "christmas-wrap-dash": {
+      "kind": "gameplay",
+      "source": "https://great-wrap-rush-christmas-eve.promisingcaribou4.chatgpt.site/"
+    },
+    "crystal-garden": {
+      "kind": "promo",
+      "source": "https://crystal-garden.thrivingreindeer8.chatgpt.site/",
+      "asset": "https://crystal-garden.thrivingreindeer8.chatgpt.site/card.png"
     }
   }
 }

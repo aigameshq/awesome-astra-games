@@ -840,5 +840,20 @@
   },
   "bubble-wrap-simulator": {
     "useReference": true
+  },
+  "fuji-drift": {
+    "useReference": true
+  },
+  "fuji-afterglow": {
+    "useReference": true
+  },
+  "stay-ten-seconds": {
+    "useReference": true
+  },
+  "christmas-wrap-dash": {
+    "useReference": true
+  },
+  "crystal-garden": {
+    "useReference": true
   }
 }
