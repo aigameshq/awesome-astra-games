@@ -56,6 +56,7 @@
       "fortsembly": "https://x.com/Amirobtw/status/2133213653923246401",
       "four-balloons": "https://detherionx.github.io/four-balloons/",
       "four-balloons-one-peak": "https://detherionx.github.io/four-balloons-one-peak/",
+      "freefall-nyc": "https://x.com/JaydenDavisNC/status/2136310991252308178",
       "fuji-afterglow": "https://x.com/EgorBo/status/2135771327592124890",
       "fuji-drift": "https://x.com/handsher_NGU/status/2135903373744636223",
       "gali-gali-market": "https://x.com/DennisonBertram/status/2131773351743926700",
@@ -88,6 +89,8 @@
       "last-train": "https://x.com/0xTanlang/status/2131767279511805982",
       "lazy-man": "https://x.com/phil_kgy/status/2131776200079270212",
       "leech-outbreak": "https://x.com/CampFuckAround/status/2133337879430504746",
+      "ligne-morte-arcade": "https://x.com/Dimillian/status/2136350266886619543",
+      "lilybell-spring": "https://x.com/yoshi_visuals/status/2136448378515190228",
       "loop-park": "https://x.com/nikutopian/status/2132569812887089484",
       "lost-marbles-2": "https://x.com/MeticulAi/status/2132852738375688354",
       "low-sun": "https://x.com/OdinLovis/status/2132738320530919862",
@@ -110,6 +113,7 @@
       "pelagos": "https://x.com/zwb44/status/2131778634713080109",
       "pelican-run": "https://x.com/MacArray/status/2131737379740496167",
       "pengcheng-floating-immortals": "https://x.com/KernelAILab/status/2133398898861339094",
+      "piccolo-gp": "https://x.com/escheepens/status/2136468583781970211",
       "pinevale": "https://x.com/alanzwxie/status/2132674059494367310",
       "pixel-pop": "https://x.com/forecho/status/2132374972471603281",
       "pixtown": "https://x.com/ashthepeasant/status/2131587217126547506",
@@ -190,6 +194,7 @@
       "swing-city": "https://x.com/earthtojake/status/2131870709098107222",
       "the-last-escape": "https://x.com/julianwhatif/status/2131749934319739329",
       "the-submerged-sun": "https://x.com/ring_hyacinth/status/2135039257307972087",
+      "the-third-footprint": "https://x.com/roughneckactual/status/2135962154226381132",
       "the-toy-court": "https://x.com/zekagaga/status/2132741587918864770",
       "tide-engine": "https://x.com/AstriumDesign/status/2133379491368247591",
       "tidebound-the-sunshard-isles": "https://x.com/quimedesu/status/2132548653008953793",
@@ -368,6 +373,10 @@
     "last-train": {
       "url": "https://jiangwan-last-train.vercel.app/",
       "description": "Fight through zombies on a rainy night. When the rescue train arrives, you have four seconds to seal the door."
+    },
+    "ligne-morte-arcade": {
+      "url": "https://ligne-morte-arcade.openai.chatgpt.site/",
+      "accessNote": "Requires WebGPU. Enable hardware acceleration or use a current Chrome or Safari."
     },
     "lost-marbles-2": {
       "url": "https://opengame.io/g/zunpkg3h46?c=12f77e",
