@@ -3,13 +3,13 @@
 # <a href="https://awesomeastra.games/"><img src=".github/previews/cinema-banner.jpg" alt="Awesome Astra Games" width="100%"></a>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Games and demos](https://img.shields.io/badge/Games%20and%20demos-348-6366f1?style=flat-square)
+![Games and demos](https://img.shields.io/badge/Games%20and%20demos-353-6366f1?style=flat-square)
 ![Genres](https://img.shields.io/badge/Genres-12-10b981?style=flat-square)
-![Game previews](https://img.shields.io/badge/Game%20previews-346-f59e0b?style=flat-square)
+![Game previews](https://img.shields.io/badge/Game%20previews-351-f59e0b?style=flat-square)
 [![Code license MIT](https://img.shields.io/badge/Code-MIT-2563eb?style=flat-square)](LICENSE)
 [![Catalogue license CC BY 4.0](https://img.shields.io/badge/Catalogue-CC%20BY%204.0-047857?style=flat-square)](LICENSE-CONTENT.md)
 
-**Explore 348 AI browser games, 3D WebGL demos and vibe-coded projects across 12 genres from the Astra community, including games made with OpenAI’s [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) and [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra).**
+**Explore 353 AI browser games, 3D WebGL demos and vibe-coded projects across 12 genres from the Astra community, including games made with OpenAI’s [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) and [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra).**
 
 Check the game details for platform requirements. Some projects need an account or a download.
 
@@ -63,7 +63,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 </tr>
 </table>
 
-- **Discover games.** Cinema opens with a rotating selection from [346 panoramas](ARTWORK.md#cinema-panoramas). Pick a genre or use **Shuffle** to explore your filtered results.
+- **Discover games.** Cinema opens with a rotating selection from [351 panoramas](ARTWORK.md#cinema-panoramas). Pick a genre or use **Shuffle** to explore your filtered results.
 - **Find a match.** Filter by controls for [96 games with documented inputs](data/play-info.json). Sort by **Popular** to compare [public activity on X and YC](CURATION.md).
 - **Keep a shortlist.** Select the heart to save a game in **My Favorites** on this browser. Star this repository on GitHub to find the directory again.
 
@@ -71,12 +71,12 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 
 <table>
 <tr>
-<td width="50%"><a href="#racing--driving">Racing &amp; driving</a> · 63</td>
-<td width="50%"><a href="#arcade--casual">Arcade &amp; casual</a> · 41</td>
+<td width="50%"><a href="#racing--driving">Racing &amp; driving</a> · 65</td>
+<td width="50%"><a href="#arcade--casual">Arcade &amp; casual</a> · 42</td>
 </tr>
 <tr>
 <td width="50%"><a href="#action">Action</a> · 40</td>
-<td width="50%"><a href="#simulation">Simulation</a> · 38</td>
+<td width="50%"><a href="#simulation">Simulation</a> · 39</td>
 </tr>
 <tr>
 <td width="50%"><a href="#exploration">Exploration</a> · 34</td>
@@ -91,7 +91,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 <td width="50%"><a href="#flight--space">Flight &amp; space</a> · 11</td>
 </tr>
 <tr>
-<td width="50%"><a href="#horror">Horror</a> · 9</td>
+<td width="50%"><a href="#horror">Horror</a> · 10</td>
 <td width="50%"><a href="#strategy">Strategy</a> · 8</td>
 </tr>
 </table>
@@ -119,14 +119,16 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Volt Rush](https://volt-rush-9xc.pages.dev/) - South African electric-car racing game set in a cup-style tour. By [Lethabo Lee Ntshudisane](https://x.com/DistinctLee), GPT-6.3 Astra ([maker post](https://x.com/DistinctLee/status/2131724303699730654)).
 - [RacerCr3 · Windup Bay](https://windupbay.vercel.app/) - Racing game where the cars are collectible, upgradeable characters, set across three coastal races. By [Derya Unutmaz MD](https://x.com/DeryaTR_), GPT-6.3 Astra ([maker post](https://x.com/DeryaTR_/status/2131878174145528269)).
 - [Fastlane: Open World Racing](https://tesana.com/game/fastlane-open-world-racing/play) - Race other drivers online in an open world with independent simulation for each wheel. By [S](https://x.com/Rubzem), GPT-6.3 Astra ([maker post](https://x.com/Rubzem/status/2131878649125343465)).
+- [Fuji Drift · North Shore](https://fuji-drift.diffusion-0070.chatgpt.site/) - Drift a Nissan Skyline GT-R R34 through cedar switchbacks and lakeside bends on a 3.56 km dirt circuit below Mount Fuji. By [Marko Vineli](https://x.com/handsher_NGU), GPT-6.3 Astra ([maker post](https://x.com/handsher_NGU/status/2135903373744636223)).
 - [Nightline: Coast Expressway](https://nightline-coast-drive.basicdough1.chatgpt.site/) - Choose a car and drive the Coast Expressway at night, or get out and walk. By [Morax](https://x.com/Morax_Hub), GPT-6.3 Astra ([maker post](https://x.com/Morax_Hub/status/2133184325386441114)).
 - [The Long Way Home](https://offstage.site/ride) - Ride a motorcycle through five coastal cities and discover memories left by other players. By Shashwat Chauhan, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/the-long-way-home-eq)).
+- [Fuji Afterglow](https://sayan-pass.beadedounce7.chatgpt.site/fuji/) - Time-trial a white GT-R along a 6.2 km road in the Yamanashi foothills, with Mount Fuji, cherry blossoms and a pagoda ahead. By [EgorBo](https://x.com/EgorBo), GPT-6.3 Astra ([maker post](https://x.com/EgorBo/status/2135771327592124890)).
 - [Slipstream: Kestrel Pass](https://slipstream-kestrel-run.jetcoot.chatgpt.site/) - Choose one of five hover cars for a 4.8 km sprint through the three sectors of Kestrel Pass. By [Val](https://x.com/jvstme_ophyxial), GPT-6.3 Astra ([maker post](https://x.com/jvstme_ophyxial/status/2132721844398481643)).
 - [Tu Barrio Street Racing](https://davidhurtadoai.github.io/tu-barrio-street-racing/) - Design a race circuit on the streets of your own neighbourhood and race the clock using the keyboard. By [David Hurt](https://x.com/dhtoran), GPT-6.3 Astra ([maker post](https://x.com/dhtoran/status/2132729711939768725)).
 - [Bonbon Rally](https://bonbon-rally.vercel.app/) - Race a strawberry car through a candy bay for three laps, drifting and collecting stars. By [贪狼](https://x.com/0xTanlang), GPT-6.3 Astra ([maker post](https://x.com/0xTanlang/status/2131949235105128635)).
 - [Rokumon Racing](https://rokumongames.com/play/rokumon-racing) - Arcade racing game with eight sports cars, seven liveries and a four-round night series. By [Sarutobi Sasuke](https://x.com/Sarut0biSasuke), GPT-6.3 Astra ([maker post](https://x.com/Sarut0biSasuke/status/2132138999632343248)).
-- [Quarter Mile](https://nitzan.games/desktop-games/quarter-mile/index.html) - Drag racing game where you build your car, stage on the tree and shift gears on green. By [nitzanwilnai](https://x.com/nitzanwilnai), GPT-6.3 Astra ([maker post](https://x.com/nitzanwilnai/status/2132684424563261890)).
 - [Wakebreak · Coral Strait](https://moh4696.github.io/wakebreak/) - Race a jet ski through 18 orange gates on a 1.94 km time trial in Coral Strait, earning boosts for clean passes and jumping over rocks. By [m0h](https://x.com/exploraX_), GPT-6.3 Astra ([maker post](https://x.com/exploraX_/status/2135033368773382263)).
+- [Quarter Mile](https://nitzan.games/desktop-games/quarter-mile/index.html) - Drag racing game where you build your car, stage on the tree and shift gears on green. By [nitzanwilnai](https://x.com/nitzanwilnai), GPT-6.3 Astra ([maker post](https://x.com/nitzanwilnai/status/2132684424563261890)).
 - [Skywake · Festival Run](https://app.usecrayon.ai/play/skywake-festival-run) - Race manta-ray riders in a multiplayer 3D race through Oru's festival, drifting between the piers of Saffron Quay and diving for the singing pearl. By [Aniket J](https://x.com/aniketjart), GPT-6.3 Astra ([maker post](https://x.com/aniketjart/status/2135178522725691413)).
 - [Aurora Atelier](https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html?v=51) - Drive the Vela R around the coastal region of Costa di Sole in 3D. By [Sad Albert](https://x.com/SadAlbert10), GPT-6.3 Astra ([maker post](https://x.com/SadAlbert10/status/2133264841557324229)).
 - [TORQ](https://lab.37degr.ee/torq) - Drift around corners and jump ramps across twelve maps, set a ghost time or race friends in a private room. By [Puru](https://x.com/madebypuru), GPT-6.3 Astra ([maker post](https://x.com/madebypuru/status/2132717293893198328)).
@@ -142,12 +144,12 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Tilt Grand Prix](https://kart.vishalmenda.com/) - Host a kart race or join a friend’s room, then drift and boost around a desert track under the aurora. By Vishal A Menda, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/kart-vishalmenda-com-k9)).
 - [Billionaire Kart](https://billionaire-kart.okgodoit.com/play) - Parody party kart racer with tech moguls, rocket karts and weapons to use on rivals. By Roger Pincombe, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/billionaire-kart-jw)).
 - [Bay Run San Francisco](https://bay-run-sf-066949-8872ed2b7c4e.herokuapp.com/) - Explore San Francisco on foot or by car, then put your driving to the test in Hill Climb mode. By Anush Dsouza, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/bay-run-san-francisco-ek)).
-- [Afterglow Mumbai](https://yashasvi0427.github.io/afterglow-mumbai/) - Drive cars or motorcycles through a 3D recreation of Mumbai at sunset, including Marine Drive. By [Yashasvi Singh](https://x.com/yaashasviii), GPT-6.3 Astra ([maker post](https://x.com/yaashasviii/status/2132765665249603808)).
 - [SKYRIFT: Sky City Racing](https://www.astrocade.com/games/skyrift-sky-city-racing/01M9MGKR15QHM0BNX8JVHV96E6) - Race on raised tracks above a city by day or night, including two laps of Halo Run. By [Astrocade](https://x.com/PlayAstrocade), GPT-6.3 Astra ([maker post](https://x.com/PlayAstrocade/status/2131795096723206491)).
+- [Afterglow Mumbai](https://yashasvi0427.github.io/afterglow-mumbai/) - Drive cars or motorcycles through a 3D recreation of Mumbai at sunset, including Marine Drive. By [Yashasvi Singh](https://x.com/yaashasviii), GPT-6.3 Astra ([maker post](https://x.com/yaashasviii/status/2132765665249603808)).
 - [Europe 2032](https://bitfalls.com/europe-2032) - Online multiplayer demolition racer set in Zagreb, Brussels and Paris. By Bruno Škvorc, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/europe-2032-is)).
 - [Redline GP](https://f1.ameeet.dev) - Formula racing game at Sepang that you play solo, against computer drivers or with friends. By [Amit](https://x.com/ameeetgaikwad), GPT-6.3 Astra ([maker post](https://x.com/ameeetgaikwad/status/2132552883430146392)).
-- [Safa Tempo Kathmandu](https://safa-temp.vercel.app/) - Drive five vehicles through Kathmandu, racing checkpoints, drifting or picking up passengers. By [Saksham Kandel](https://x.com/thesaks_), GPT-6.3 Astra ([maker post](https://x.com/thesaks_/status/2133164353738416393)).
 - [EV-LOONG Electric Racing](https://evloong.crdc95k4nj.chatgpt.site/?lang=en) - Racing game with seven tracks, driving lessons and a race demo mode. By li zhen, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/ev-loong-electric-racing-ji)).
+- [Safa Tempo Kathmandu](https://safa-temp.vercel.app/) - Drive five vehicles through Kathmandu, racing checkpoints, drifting or picking up passengers. By [Saksham Kandel](https://x.com/thesaks_), GPT-6.3 Astra ([maker post](https://x.com/thesaks_/status/2133164353738416393)).
 - [Driver Larry](https://driver-larry.turbolarry.chatgpt.site/) - Arcade racing game in the style of classic Outrun, with a high score table. By [realpb](https://x.com/p91953100), GPT-6.3 Astra ([maker post](https://x.com/p91953100/status/2133380513222029795)).
 - [School Run](https://playschoolrun.com/) - Get the kids to school within 90 seconds in a 3D arcade rally game. By [Anthony Wymond](https://x.com/anthonywymond), GPT-6.3 Astra ([maker post](https://x.com/anthonywymond/status/2133363783485771855)).
 - [APEX: San Francisco 2086](https://sf-f1.vercel.app/) - Real-time WebGL race in a futuristic car from the Golden Gate to the Financial District. By [Aljosa](https://x.com/innovv), GPT-6.3 Astra ([maker post](https://x.com/innovv/status/2132523747529879975)).
@@ -189,6 +191,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Pelican Run](https://pelicanrun.pages.dev/) - Endless 3D game where a pelican escapes a lab by riding a bicycle. By [曼达洛人](https://x.com/MacArray), GPT-6.3 Astra ([maker post](https://x.com/MacArray/status/2131737379740496167)).
 - [YetiRun: The Decoy](https://rupay.dev/yetirun) - Endless runner through the Himalayas as a yeti, jumping, sliding and collecting coins to lead a photographer astray. By Rajan Shrestha, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/yetirun-the-decoy-96)).
 - [Riff Riot](https://riff-riot-iota.vercel.app/) - Rhythm game with five lanes and three original tracks, played in one-minute sets for the crowd. By [Donsie](https://x.com/The_Donsie), GPT-6.3 Astra ([maker post](https://x.com/The_Donsie/status/2132741053513908643)).
+- [Christmas Wrap Dash](https://great-wrap-rush-christmas-eve.promisingcaribou4.chatgpt.site/) - Wrap gifts against a 60-second clock on Christmas Eve, folding paper around awkward presents such as a traffic cone. By [Brie](https://x.com/briechong), GPT-6.3 Astra ([maker post](https://x.com/briechong/status/2135955123494891577)).
 - [Bubble Wrap Simulator](https://bubble-wrap-simulator.vercel.app/) - First-person bubble wrap playground where you pop, throw and smash things. By [FinkTheArtist](https://x.com/crtvTeknologist), Version unverified ([maker post](https://x.com/crtvTeknologist/status/2096980188126986533)).
 - [Formula Drip](https://katherinebernstein.github.io/formula-drip/) - Race two raindrops down a car window in a tongue-in-cheek commentated cup. By Katherine Bernstein, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/formula-drip-fz)).
 - [Big Whale Hunter](https://big-whale-hunter-deepline.vercel.app/) - Close deals in 45 seconds, chasing double deals and dodging spam fish for a leaderboard score. By [Jai Toor](https://x.com/jai__toor), GPT-6.3 Astra ([maker post](https://x.com/jai__toor/status/2133384361437450398)).
@@ -238,8 +241,8 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Santa's Rooftop Rush](https://santa.djbuildsit.com/) - Fly Santa's sleigh over twelve snowy cities, light up homes, beat a boss and deliver a golden gift. By Darin James, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/santa-s-rooftop-rush-e1)).
 - [Rexblade: Prism Duel](https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site/) - Fight a T-Rex with a sword in a prism-themed duel. By [Neelesh](https://x.com/gadi_neelesh), GPT-6.3 Astra ([maker post](https://x.com/gadi_neelesh/status/2132376770200645834)).
 - [Spider-Verse Beat Brawl](https://game.holymolly.ai/artifact/r/run_DkTLnOue3QWG/index.html?lang=en) - Rhythm fighting game where kicks land on the beat, drawn in a comic-book style. By [HolyMolly](https://x.com/HolyMolly_AI), GPT-6.3 Astra ([maker post](https://x.com/HolyMolly_AI/status/2131813199985192998)).
-- [Eclipse Tokyo](https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/) - Wield a sword as Kaguya on a journey from rain-soaked Shibuya to the Pillar of Heaven. By [Yuta Oshima](https://x.com/shimao0114), GPT-6.3 Astra ([maker post](https://x.com/shimao0114/status/2132393786018038029)).
 - [Sundive](https://sundive-pulse.silkensardine6.chatgpt.site/play) - Race across 31 rooftops as the city collapses and try to catch the last ferry. By [404](https://x.com/404gen_), GPT-6.3 Astra ([maker post](https://x.com/404gen_/status/2132527390609842605)).
+- [Eclipse Tokyo](https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/) - Wield a sword as Kaguya on a journey from rain-soaked Shibuya to the Pillar of Heaven. By [Yuta Oshima](https://x.com/shimao0114), GPT-6.3 Astra ([maker post](https://x.com/shimao0114/status/2132393786018038029)).
 - [The Last Escape](https://last-escape.julianwhatif.chatgpt.site/) - Ride through Bruegel's painting, fighting skeletons, collecting weapons and reaching the sea in 3D. By [Julian's](https://x.com/julianwhatif), GPT-6.3 Astra ([maker post](https://x.com/julianwhatif/status/2131749934319739329)).
 - [Midnight Pocha](https://pocha.worldengine.space/) - 3D kitchen brawler where you fight haunted vegetables on the Han River and serve mystery plates at dawn. By Lukáš Tencer, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/midnight-pocha-d2)).
 - [Dracarys](https://dracarys.scottsun.io/) - Fly as a dragon over an empty island city and burn the harbour and towers. By Scott Sun, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/dracarys-g4)).
@@ -270,6 +273,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Holly Jolly North Pole](https://ronmillar.com/hollyjolly) - Build a miniature Christmas railway through a snowy village, switch tracks and throw snowballs. By Ron Millar, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/holly-jolly-north-pole-kids-can-send-a-letter-to-santa-claus-cr)).
 - [Pet the Cat](https://petthecat-game.vercel.app/share) - Wander a meadow at golden hour and pet the cats or let them come to you. By [@seanpennino](https://x.com/seanpennino), Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/pet-the-cat-i5)).
 - [Bayline](https://baylinesim.com/) - Drive a cable car, take the controls of a BART train or captain a ferry on San Francisco Bay. By Jesse Palmer, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/bayline-a3)).
+- [Crystal Garden · 宝石の種](https://crystal-garden.thrivingreindeer8.chatgpt.site/) - Choose one of six seeds and tend a crystal for seven days on a small floating island, collecting specimens for the garden catalogue. By [Hami](https://x.com/hami_photo), GPT-6.3 Astra ([maker post](https://x.com/hami_photo/status/2135654251393392805)).
 - [Trader Life](https://trader-life-studio.scalygem256.chatgpt.site/) - Start with 10,000 virtual USDT, trade on your phone or computer and manage daily expenses. By [Bybit 马丁](https://x.com/BybitMartin), GPT-6.3 Astra ([maker post](https://x.com/BybitMartin/status/2132387306220777654)).
 - [Voyage Log](https://voyagelog.org/en) - Sail a 3D boat out of Shenzhen, avoid reefs, collect delivery orders and fish at port. By chubiao huang, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/voyage-log-k5)).
 - [Slime Lab](https://playslimelab.com/) - Stretch, mix and decorate slime to make treats such as blueberry toast and rainbow cake. By P N, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/slime-lab-lb)).
@@ -285,8 +289,8 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Sweep SF](https://sweepsf.nicolas.dev/) - Drive a Public Works truck around 3D San Francisco, clearing street-cleaning reports from the city's real 311 data. By Nicolas Grenié, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/sweep-sf-b9)).
 - [Upstream · The Salmon Run](https://upstream-sockeye.vercel.app/) - Swim upstream as a sockeye salmon on a run where 1,000 fish set off and only 13 make it home. By [Charles Zuo](https://x.com/CharlesLeft), GPT-6.3 Astra ([maker post](https://x.com/CharlesLeft/status/2135077540939329977)).
 - [Manifest](https://ktc.rfne.org/) - Work as a bike messenger in 2008 New York, riding a fixed-gear bicycle from Brooklyn into Manhattan. By Hann Leitasa, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/manifest-e6)).
-- [Sea Worthy](https://sea-worthy-marina.moistjewel16.chatgpt.site/) - Fishing business game with 80 Florida Keys fish species, several fishing methods, boat upgrades and a fish market. By [Mike Pellehgreenoh](https://x.com/Django445), GPT-6.3 Astra ([maker post](https://x.com/Django445/status/2132559300065157348)).
 - [Mandato](https://mandato.g4oscloud.com/?jornada=b) - Business simulation where you run a company month by month and hit a target before cash runs out. By [Joao Vitor](https://x.com/joaovitor2763), GPT-6.3 Astra ([maker post](https://x.com/joaovitor2763/status/2132619805899297096)).
+- [Sea Worthy](https://sea-worthy-marina.moistjewel16.chatgpt.site/) - Fishing business game with 80 Florida Keys fish species, several fishing methods, boat upgrades and a fish market. By [Mike Pellehgreenoh](https://x.com/Django445), GPT-6.3 Astra ([maker post](https://x.com/Django445/status/2132559300065157348)).
 - [The Usual](https://tubegate.raimond.dev/) - Hop on a train in London and emerge in Berlin or New York, travelling solo or with friends. By Raimond Lume, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/tubegate-ad)).
 - [RigSim](https://rigsim.vgplabs.com/) - Gather components from four stations and follow a checklist to assemble a PC at a 3D workbench. By Kausthub Jadhav, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/rigsim-jx)).
 - [Paris Metro Driver](https://www.aigameshare.com/games/paris-metro-driver?play=1&mode=fullscreen) - Drive or ride sixteen Paris Metro lines in 3D, plan transfers and brake accurately in a four-stop challenge. By [Nil Ni](https://x.com/_nilni), GPT-6.3 Astra ([maker post](https://x.com/_nilni/status/2131881125442420767)).
@@ -319,8 +323,8 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Beautiful Lake](https://www.spawn.co/@tiger/beautiful-lake) - Explore a lakeside scene with boats, wooden cabins and a covered bridge. By [Tiger Abrodi](https://x.com/TAbrodi), GPT-6.3 Astra ([maker post](https://x.com/TAbrodi/status/2131879741959315526)).
 - [Ash in Shibuya](https://ash-in-shibuya.vercel.app/) - Explore Shibuya at night by driving a Japanese performance coupe and riding Yamanote and Ginza Line trains. By ASHISH PATIL, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/ash-in-shibuya-8t)).
 - [The Submerged Sun](https://simonxxooxxoo.github.io/jinsha-submerged-sun/) - Explore the sunken ruins of the ancient Shu civilizations of Sanxingdui and Jinsha, transforming into four mythical beasts to recover the Golden Sun Bird. By [Ring Hyacinth & @simonxxoo](https://x.com/ring_hyacinth), GPT-6.3 Astra ([maker post](https://x.com/ring_hyacinth/status/2135039257307972087)).
-- [Remnants 07: South Bank Old Town](https://zingy-medley-nwg6.here.now/) - Walk a plant-covered old street as a small robot, scanning relics and hearing a keeper's story. By [ToAPIs](https://x.com/MaddieSmitxfs1), GPT-6.3 Astra ([maker post](https://x.com/MaddieSmitxfs1/status/2132875105172939214)).
 - [Eliz’s Ice Kingdom](https://eliz-ice-kingdom-northstar.sparklingnashi64.chatgpt.site/) - Explore a wintry kingdom in a Ukrainian-language game for children. By [Crypto Kit](https://x.com/KittaKitka), GPT-6.3 Astra ([maker post](https://x.com/KittaKitka/status/2133246837834281128)).
+- [Remnants 07: South Bank Old Town](https://zingy-medley-nwg6.here.now/) - Walk a plant-covered old street as a small robot, scanning relics and hearing a keeper's story. By [ToAPIs](https://x.com/MaddieSmitxfs1), GPT-6.3 Astra ([maker post](https://x.com/MaddieSmitxfs1/status/2132875105172939214)).
 - [Pengcheng Floating Immortals](https://shenzhen-shanhai.juicyfox8.chatgpt.site) - Explore Shenzhen and take a rocket to Mars on a journey that begins at Shenzhen North Station. By [Kernel](https://x.com/KernelAILab), GPT-6.3 Astra ([maker post](https://x.com/KernelAILab/status/2133398898861339094)).
 - [Fathom Atlas · Deep Reef Explorer](https://jastman.github.io/deep-reef-explorer/) - Dive through a deep reef rendered with WebGPU and signed distance fields, past a sunken submarine, kelp forests and sea turtles. By [Jake Steinerman](https://x.com/jasteinerman), GPT-6.3 Astra ([maker post](https://x.com/jasteinerman/status/2135113663241654728)).
 - [Skim CP](https://skimcp.aaveg.dev/) - Fly a wingsuit over Connaught Place in New Delhi or explore its arcades and markets on foot. By Aaveg Gupta, GPT-6.3 Astra ([YC Astra Games listing](https://astra-games.ycombinator.com/g/skim-cp-ki)).
@@ -387,8 +391,8 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Starglade](https://kevintngo.github.io/starglade-astra/) - Five-on-five 3D team battle arena with 200 pilots to choose from across several maps. By [Kevin Ngo](https://x.com/kevin_t_ngo), GPT-6.3 Astra ([maker post](https://x.com/kevin_t_ngo/status/2132721218138866059)).
 - [Destroy the Death Star](https://destroythedeathstar.com/) - Pilot a starfighter through dogfights and chases, rolling out of danger and launching torpedoes. By Stanley Lo, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/destroy-the-death-star-bd)).
 - [FPS](https://fps.ericli.io/) - Face bots or friends in a first-person shootout on a Tokyo subway platform or inside a New York gallery. By Eric Li, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/fps-9m)).
-- [Tank Battle](https://tankbattle3d.vercel.app/) - Drive a tank through four desert zones, fighting armour, infantry, air strikes and a railway gun boss. By Hritik Pawar, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/tank-battle-h6)).
 - [Fortsembly](https://fortsembly.com/) - Loot cabins and outrun the storm against seven bots at Pine Crossing, or try Duel and Free Build modes. By [Amiro](https://x.com/Amirobtw), GPT-6.3 Astra ([maker post](https://x.com/Amirobtw/status/2133213653923246401)).
+- [Tank Battle](https://tankbattle3d.vercel.app/) - Drive a tank through four desert zones, fighting armour, infantry, air strikes and a railway gun boss. By Hritik Pawar, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/tank-battle-h6)).
 - [Bajamar](https://juanjosc.es/bajamar/Bajamar.html) - Repel three waves of drones at Estación 09 in the North Sea, then destroy their command core to restore the signal. By [Juanjo Sanchez](https://x.com/JuanjoSC), GPT-6.3 Astra ([maker post](https://x.com/JuanjoSC/status/2131678778355077358)).
 - [Gems Cave Shooter](https://gems-cave-shooter.flourishingseal128.chatgpt.site/) - Pick one of three fighters and take on eighteen cave rooms and three bosses in one run. By [Don](https://x.com/DonPudgy), GPT-6.3 Astra ([maker post](https://x.com/DonPudgy/status/2132360189563027528)).
 - [Back Door](https://www.spawn.co/@25th/back-door/play) - Face a horde of zombies in an industrial arena. By [25TH](https://x.com/25THPRMR), GPT-6.3 Astra ([maker post](https://x.com/25THPRMR/status/2131526072986460421)).
@@ -489,6 +493,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Kowloon 1989](https://nailai-ai-dll.github.io/kowloon/) - First-person horror game set in Kowloon Walled City in 1989, where you avoid answering voices calling to you. By [Nailai7981](https://x.com/VIBEQUIRKLABS), GPT-6.3 Astra ([maker post](https://x.com/VIBEQUIRKLABS/status/2132347918061609036)).
 - [Still Ashore: Dead Channel](https://still-ashore-v3-production.up.railway.app/) - Arctic survival horror in eleven chapters, best played with headphones. By Mohammad Zeeshan Jawed, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/still-ashore-dead-channel-fq)).
 - [Last Signal](https://www.playdrop.ai/@olivier/last-signal) - First-person sci-fi horror game set aboard an abandoned spaceship. By [Olivier Michon](https://x.com/oliviermichon), GPT-6.3 Astra ([maker post](https://x.com/oliviermichon/status/2133416328773996893)).
+- [STAY — Chapter One · Ten Seconds](https://stay-ten-seconds.duola.chatgpt.site/) - Play as Jack and his terrier Lucy as their neighborhood falls apart. A bite takes ten seconds, with five endings and a free-roam mode. By [Ziwen](https://x.com/ziwenxu_), GPT-6.3 Astra ([maker post](https://x.com/ziwenxu_/status/2136084734463635689)).
 - [Dois Caras Numa Moto](https://doiscarasnumamoto.com.br/) - Two riders on a motorbike approach as you walk home at night. Decide whether to hide, run or keep your cool. By Fabricio Cavalcante, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/dois-caras-numa-moto-9y)).
 
 [↑ Back to genres](#contents) · [View Horror in the gallery](https://awesomeastra.games/genre/horror/)
@@ -530,7 +535,7 @@ GitHub issues are public. For private requests, [contact us by email](https://aw
 
 ## Sources and maintenance
 
-The latest link check was on **2026-12-23**. Each entry links to a creator post, a YC listing or the game's own page. Model versions reflect published claims. Entries without a confirmed version are marked “Version unverified”. See [catalogue checks](CURATION.md#catalogue-checks) for what we verified and [artwork credits](ARTWORK.md) for image sources and font licenses.
+The latest link check was on **2026-12-25**. Each entry links to a creator post, a YC listing or the game's own page. Model versions reflect published claims. Entries without a confirmed version are marked “Version unverified”. See [catalogue checks](CURATION.md#catalogue-checks) for what we verified and [artwork credits](ARTWORK.md) for image sources and font licenses.
 
 ### Local preview & build
 
