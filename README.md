@@ -3,13 +3,13 @@
 # <a href="https://awesomeastra.games/"><img src=".github/previews/cinema-banner.jpg" alt="Awesome Astra Games" width="100%"></a>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Games and demos](https://img.shields.io/badge/Games%20and%20demos-353-6366f1?style=flat-square)
+![Games and demos](https://img.shields.io/badge/Games%20and%20demos-358-6366f1?style=flat-square)
 ![Genres](https://img.shields.io/badge/Genres-12-10b981?style=flat-square)
-![Game previews](https://img.shields.io/badge/Game%20previews-351-f59e0b?style=flat-square)
+![Game previews](https://img.shields.io/badge/Game%20previews-356-f59e0b?style=flat-square)
 [![Code license MIT](https://img.shields.io/badge/Code-MIT-2563eb?style=flat-square)](LICENSE)
 [![Catalogue license CC BY 4.0](https://img.shields.io/badge/Catalogue-CC%20BY%204.0-047857?style=flat-square)](LICENSE-CONTENT.md)
 
-**Explore 353 AI browser games, 3D WebGL demos and vibe-coded projects across 12 genres from the Astra community, including games made with OpenAI’s [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) and [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra).**
+**Explore 358 AI browser games, 3D WebGL demos and vibe-coded projects across 12 genres from the Astra community, including games made with OpenAI’s [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) and [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra).**
 
 Check the game details for platform requirements. Some projects need an account or a download.
 
@@ -63,15 +63,15 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 </tr>
 </table>
 
-- **Discover games.** Cinema opens with a rotating selection from [351 panoramas](ARTWORK.md#cinema-panoramas). Pick a genre or use **Shuffle** to explore your filtered results.
-- **Find a match.** Filter by controls for [96 games with documented inputs](data/play-info.json). Sort by **Popular** to compare [public activity on X and YC](CURATION.md).
+- **Discover games.** Cinema opens with a rotating selection from [356 panoramas](ARTWORK.md#cinema-panoramas). Pick a genre or use **Shuffle** to explore your filtered results.
+- **Find a match.** Filter by controls for [101 games with documented inputs](data/play-info.json). Sort by **Popular** to compare [public activity on X and YC](CURATION.md).
 - **Keep a shortlist.** Select the heart to save a game in **My Favorites** on this browser. Star this repository on GitHub to find the directory again.
 
 ## Contents
 
 <table>
 <tr>
-<td width="50%"><a href="#racing--driving">Racing &amp; driving</a> · 65</td>
+<td width="50%"><a href="#racing--driving">Racing &amp; driving</a> · 66</td>
 <td width="50%"><a href="#arcade--casual">Arcade &amp; casual</a> · 42</td>
 </tr>
 <tr>
@@ -79,16 +79,16 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 <td width="50%"><a href="#simulation">Simulation</a> · 39</td>
 </tr>
 <tr>
-<td width="50%"><a href="#exploration">Exploration</a> · 34</td>
+<td width="50%"><a href="#exploration">Exploration</a> · 36</td>
 <td width="50%"><a href="#adventure--rpg">Adventure &amp; RPG</a> · 31</td>
 </tr>
 <tr>
-<td width="50%"><a href="#shooter">Shooter</a> · 27</td>
+<td width="50%"><a href="#shooter">Shooter</a> · 28</td>
 <td width="50%"><a href="#puzzle--board">Puzzle &amp; board</a> · 27</td>
 </tr>
 <tr>
 <td width="50%"><a href="#sports">Sports</a> · 19</td>
-<td width="50%"><a href="#flight--space">Flight &amp; space</a> · 11</td>
+<td width="50%"><a href="#flight--space">Flight &amp; space</a> · 12</td>
 </tr>
 <tr>
 <td width="50%"><a href="#horror">Horror</a> · 10</td>
@@ -137,6 +137,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Sunbreak GT](https://sunbreak-gt.vercel.app/) - Race three rivals along a 2.4 km seaside road, drifting through corners and saving nitro for the finish. By [贪狼](https://x.com/0xTanlang), GPT-6.3 Astra ([maker post](https://x.com/0xTanlang/status/2131751172973400122)).
 - [Alpenrush](https://agoeldi.com/alpenrush/) - Explore the old town of St. Gallen, Switzerland, on foot or by car. By [Andreas Goeldi](https://x.com/agoeldi), GPT-6.3 Astra ([maker post](https://x.com/agoeldi/status/2131809366533865654)).
 - [ROLLAPS](https://rollaps.com/) - 3D bike racing game for beating lap times or following training plans, with keyboard or smart trainer. By Boris Fruendt, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/rollaps-iq)).
+- [Piccolo GP](https://piccologp.com/) - Race a Mini across eight miniature circuits, pick a car and challenge the Piccolo GP leaderboards. By [Edwin Scheepens](https://x.com/escheepens), GPT-6.3 Astra ([maker post](https://x.com/escheepens/status/2136468583781970211)).
 - [Slowlane](https://slowlane-omega.vercel.app/) - Follow the minimap along scenic roads and collect coins from behind the wheel or on a bike. By [Prasad Pilla](https://x.com/prasad_pilla), GPT-6.3 Astra ([maker post](https://x.com/prasad_pilla/status/2131765295484424657)).
 - [Apex: Palmer Racing Simulator](https://apex.uselessstudio.co/) - Drive a Formula 4 car around Palmer Motorsports Park, replay laps in 3D and compare braking points. By Bill MacEwen, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/apex-palmer-racing-simulator-b7)).
 - [APEX Free Drive](https://apex-drive-pp86.loyalcress64.chatgpt.site/) - Take a Porsche 911 Turbo S for a drive through Sunset City, along the Pacific Coast or over an alpine pass. By Poojak Patel, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/apex-free-drive-bo)).
@@ -322,6 +323,8 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Veyra: The Singing Isles](https://games.algobear.ai/veyra) - Ride a dragon across floating islands and fly through a thunderstorm to bring lost riders home. By [Rahil Bhansali](https://x.com/rahilbhansali), GPT-6.3 Astra ([maker post](https://x.com/rahilbhansali/status/2132383217286013312)).
 - [Beautiful Lake](https://www.spawn.co/@tiger/beautiful-lake) - Explore a lakeside scene with boats, wooden cabins and a covered bridge. By [Tiger Abrodi](https://x.com/TAbrodi), GPT-6.3 Astra ([maker post](https://x.com/TAbrodi/status/2131879741959315526)).
 - [Ash in Shibuya](https://ash-in-shibuya.vercel.app/) - Explore Shibuya at night by driving a Japanese performance coupe and riding Yamanote and Ginza Line trains. By ASHISH PATIL, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/ash-in-shibuya-8t)).
+- [LILYBELL SPRING](https://yoshi-visuals.github.io/dioramas/lilybell-spring/) - Orbit a miniature spring garden with a hooded traveler, a brook, an ember pot, a beetle and a stone bell gate. By [Yoshi / よっしぃ](https://x.com/yoshi_visuals), GPT-6.3 Astra ([maker post](https://x.com/yoshi_visuals/status/2136448378515190228)).
+- [The Third Footprint](https://tronixsolutions.ai/lab/play/the-third-footprint) - Orbit a lunar crater diorama, follow two astronauts and inspect a third set of footprints. By [Reco Jefferson](https://x.com/roughneckactual), GPT-6.3 Astra ([maker post](https://x.com/roughneckactual/status/2135962154226381132)).
 - [The Submerged Sun](https://simonxxooxxoo.github.io/jinsha-submerged-sun/) - Explore the sunken ruins of the ancient Shu civilizations of Sanxingdui and Jinsha, transforming into four mythical beasts to recover the Golden Sun Bird. By [Ring Hyacinth & @simonxxoo](https://x.com/ring_hyacinth), GPT-6.3 Astra ([maker post](https://x.com/ring_hyacinth/status/2135039257307972087)).
 - [Eliz’s Ice Kingdom](https://eliz-ice-kingdom-northstar.sparklingnashi64.chatgpt.site/) - Explore a wintry kingdom in a Ukrainian-language game for children. By [Crypto Kit](https://x.com/KittaKitka), GPT-6.3 Astra ([maker post](https://x.com/KittaKitka/status/2133246837834281128)).
 - [Remnants 07: South Bank Old Town](https://zingy-medley-nwg6.here.now/) - Walk a plant-covered old street as a small robot, scanning relics and hearing a keeper's story. By [ToAPIs](https://x.com/MaddieSmitxfs1), GPT-6.3 Astra ([maker post](https://x.com/MaddieSmitxfs1/status/2132875105172939214)).
@@ -398,6 +401,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Back Door](https://www.spawn.co/@25th/back-door/play) - Face a horde of zombies in an industrial arena. By [25TH](https://x.com/25THPRMR), GPT-6.3 Astra ([maker post](https://x.com/25THPRMR/status/2131526072986460421)).
 - [FRAGBYTE](https://fragbyte.fun/) - Grapple across an ink-drawn arena and use guns or a katana to fight waves of attackers. By Muhammad Kashan Ashraf, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/fragbyte-ab)).
 - [Dark Bullets](https://web-app-100-site.pages.dev/apps/902/) - First-person destruction action game with a sword, shield and two rifles, climbing a castle to fight a dragon. By [アプリし者](https://x.com/apurishimono), GPT-6.3 Astra ([maker post](https://x.com/apurishimono/status/2132045379659264412)).
+- [Ligne Morte Arcade · Saint-Martin](https://ligne-morte-arcade.openai.chatgpt.site/) - Fight through the ruined Saint-Martin métro station, chaining headshots, banking score and surviving the Last Train. Requires WebGPU. Enable hardware acceleration or use a current Chrome or Safari. By [Thomas Ricouard](https://x.com/Dimillian), GPT-6.3 Astra ([maker post](https://x.com/Dimillian/status/2136350266886619543)).
 - [Astral War](https://opengame.io/g/pk834f42bw) - Fight for Berlin in April 1945 in this World War II shooter. By [Rishi](https://x.com/0xRishi), GPT-6 Astra ([maker post](https://x.com/0xRishi/status/2096079660605997264)).
 - [SKYRIFT](https://immike.github.io/SKYRIFT/) - Third-person roguelike shooter where you pick a survivor, stack 32 items and defend sky gates. By [Mike Borowski](https://x.com/DistrictCrypto), GPT-6.3 Astra ([maker post](https://x.com/DistrictCrypto/status/2132653484373942493)).
 - [Polygon Shooter: Skybreak](https://polygon2.uy.sg/) - 3D arena survival shooter set on floating islands, with dozens of bosses and mini-bosses to defeat. By Julius Uy, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/polygon-shooter-skybreak-dv)).
@@ -476,6 +480,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [AERA Orbital Lift](https://aera-orbital-lift.grownkrill9.chatgpt.site/) - Ride an orbital elevator above the city lights to a space station. By Jun Cai, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/aera-orbital-lift-e0)).
 - [Aftertide](https://aftertide.chuanhongli800.chatgpt.site) - Leave an abandoned space station and pilot a shuttle through an ice cave on a frozen world. By [Jackson li](https://x.com/Jackson77li), GPT-6.3 Astra ([maker post](https://x.com/Jackson77li/status/2133094635354640620)).
 - [Skybound](https://skybound.apps.grok.bot/) - Chase golden rings past floating islands and flying whales as the sky lights up with the aurora. By [agim𓍯](https://x.com/aGim_asf), GPT-6.3 Astra ([maker post](https://x.com/aGim_asf/status/2131704449731018900)).
+- [Freefall NYC](https://freefall-nyc.jaydavis.chatgpt.site/) - Wingsuit over New York City on timed routes, racing a personal best, exploring the skyline and landing by parachute. By [Jayden Davis](https://x.com/JaydenDavisNC), GPT-6.3 Astra ([maker post](https://x.com/JaydenDavisNC/status/2136310991252308178)).
 - [Soranagi Air Mail](https://soranagi-post-7ef3.pi-douga.workers.dev/) - Fly a red seaplane over summer islands and throw letters onto moving ships. By [あおぱーかー](https://x.com/edit0404), GPT-6.3 Astra ([maker post](https://x.com/edit0404/status/2132858109215576526)).
 - [Sundive Airborne](https://sundive.vercel.app/) - Choose a pilot and a twin-engine racer, then tackle six airborne courses in time trials or a Grand Prix. By Donovan de Klerk, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/sundive-co)).
 - [Tiger Mountain Flight](https://tiger-mountain-flight.zachweezy.chatgpt.site/) - Paragliding simulator where you fly a glider over Tiger Mountain. By [Zachary Wiesenthal](https://x.com/zweasel_r), GPT-6.3 Astra ([maker post](https://x.com/zweasel_r/status/2132704273997910198)).

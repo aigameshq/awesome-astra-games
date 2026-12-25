@@ -452,6 +452,31 @@
       "kind": "promo",
       "source": "https://crystal-garden.thrivingreindeer8.chatgpt.site/",
       "asset": "https://crystal-garden.thrivingreindeer8.chatgpt.site/card.png"
+    },
+    "ligne-morte-arcade": {
+      "kind": "preview",
+      "source": "https://x.com/Dimillian/status/2136350266886619543",
+      "frame": "Maker post video at 0:04."
+    },
+    "freefall-nyc": {
+      "kind": "preview",
+      "source": "https://x.com/JaydenDavisNC/status/2136310991252308178",
+      "frame": "Maker post video at 0:19."
+    },
+    "lilybell-spring": {
+      "kind": "preview",
+      "source": "https://x.com/yoshi_visuals/status/2136448378515190228",
+      "frame": "Maker post video at 0:25."
+    },
+    "the-third-footprint": {
+      "kind": "preview",
+      "source": "https://x.com/roughneckactual/status/2135962154226381132",
+      "frame": "Maker post video at 0:11."
+    },
+    "piccolo-gp": {
+      "kind": "preview",
+      "source": "https://x.com/escheepens/status/2136468583781970211",
+      "frame": "Maker post video at 0:15."
     }
   }
 }

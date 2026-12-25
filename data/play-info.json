@@ -855,5 +855,51 @@
   },
   "crystal-garden": {
     "useReference": true
+  },
+  "ligne-morte-arcade": {
+    "inputs": [
+      "Keyboard",
+      "Mouse",
+      "Touch",
+      "Gamepad"
+    ],
+    "evidence": "The help panel lists E at crates and R to reload. The game also uses pointer lock, on-screen touch controls and a Gamepad setup button.",
+    "useReference": true
+  },
+  "freefall-nyc": {
+    "inputs": [
+      "Keyboard",
+      "Mouse",
+      "Touch",
+      "Gamepad"
+    ],
+    "evidence": "The game lists keyboard steering, Hold Space, touch controls, drag to orbit and a left stick to steer.",
+    "useReference": true
+  },
+  "lilybell-spring": {
+    "inputs": [
+      "Keyboard",
+      "Mouse",
+      "Touch"
+    ],
+    "evidence": "The page says to orbit, zoom and tap the diorama. Auto orbit is bound to O, and the canvas uses grab and touch dragging.",
+    "useReference": true
+  },
+  "the-third-footprint": {
+    "inputs": [
+      "Keyboard",
+      "Mouse",
+      "Touch"
+    ],
+    "evidence": "The play page lists drag or arrow keys to orbit, pinch, scroll or +/- to zoom, and tap to examine a subject.",
+    "useReference": true
+  },
+  "piccolo-gp": {
+    "inputs": [
+      "Keyboard",
+      "Touch"
+    ],
+    "evidence": "The game shows on-screen arrow buttons for steering, braking and accelerating, and listens for the same Arrow keys.",
+    "useReference": true
   }
 }
