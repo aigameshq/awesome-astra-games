@@ -901,5 +901,49 @@
     ],
     "evidence": "The game shows on-screen arrow buttons for steering, braking and accelerating, and listens for the same Arrow keys.",
     "useReference": true
+  },
+  "super-mario-realism": {
+    "inputs": [
+      "Keyboard",
+      "Touch",
+      "Gamepad"
+    ],
+    "evidence": "The canvas label lists A, D, arrows, Space, Shift and P. Touch controls appear on coarse pointers, and the game reads connected gamepads.",
+    "useReference": true
+  },
+  "folio-digital-editions": {
+    "inputs": [
+      "Keyboard",
+      "Mouse",
+      "Touch"
+    ],
+    "evidence": "Arrow keys, Page Up and Page Down change books or pages. Catalog, bag and page controls are pointer buttons.",
+    "useReference": true
+  },
+  "haifengban": {
+    "inputs": [
+      "Keyboard",
+      "Touch"
+    ],
+    "evidence": "The page says keyboard and touch are supported. The guide lists arrows, Space, Down, Caps Lock and R, with on-screen buttons on small screens.",
+    "useReference": true
+  },
+  "offshore-tide": {
+    "inputs": [
+      "Keyboard",
+      "Mouse",
+      "Touch"
+    ],
+    "evidence": "The canvas label says drag to orbit, scroll or pinch to zoom, and tap the sea to splash. Arrow keys orbit, and 1-5 select cameras.",
+    "useReference": true
+  },
+  "lantern-wake": {
+    "inputs": [
+      "Keyboard",
+      "Mouse",
+      "Touch"
+    ],
+    "evidence": "A, D and arrows steer, and Space or hold folds the boat into a crane. Pointer move steers, and a hold button is shown on coarse pointers.",
+    "useReference": true
   }
 }

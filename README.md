@@ -3,13 +3,13 @@
 # <a href="https://awesomeastra.games/"><img src=".github/previews/cinema-banner.jpg" alt="Awesome Astra Games" width="100%"></a>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Games and demos](https://img.shields.io/badge/Games%20and%20demos-358-6366f1?style=flat-square)
+![Games and demos](https://img.shields.io/badge/Games%20and%20demos-363-6366f1?style=flat-square)
 ![Genres](https://img.shields.io/badge/Genres-12-10b981?style=flat-square)
-![Game previews](https://img.shields.io/badge/Game%20previews-356-f59e0b?style=flat-square)
+![Game previews](https://img.shields.io/badge/Game%20previews-361-f59e0b?style=flat-square)
 [![Code license MIT](https://img.shields.io/badge/Code-MIT-2563eb?style=flat-square)](LICENSE)
 [![Catalogue license CC BY 4.0](https://img.shields.io/badge/Catalogue-CC%20BY%204.0-047857?style=flat-square)](LICENSE-CONTENT.md)
 
-**Explore 358 AI browser games, 3D WebGL demos and vibe-coded projects across 12 genres from the Astra community, including games made with OpenAI’s [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) and [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra).**
+**Explore 363 AI browser games, 3D WebGL demos and vibe-coded projects across 12 genres from the Astra community, including games made with OpenAI’s [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) and [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra).**
 
 Check the game details for platform requirements. Some projects need an account or a download.
 
@@ -63,8 +63,8 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 </tr>
 </table>
 
-- **Discover games.** Cinema opens with a rotating selection from [356 panoramas](ARTWORK.md#cinema-panoramas). Pick a genre or use **Shuffle** to explore your filtered results.
-- **Find a match.** Filter by controls for [101 games with documented inputs](data/play-info.json). Sort by **Popular** to compare [public activity on X and YC](CURATION.md).
+- **Discover games.** Cinema opens with a rotating selection from [361 panoramas](ARTWORK.md#cinema-panoramas). Pick a genre or use **Shuffle** to explore your filtered results.
+- **Find a match.** Filter by controls for [106 games with documented inputs](data/play-info.json). Sort by **Popular** to compare [public activity on X and YC](CURATION.md).
 - **Keep a shortlist.** Select the heart to save a game in **My Favorites** on this browser. Star this repository on GitHub to find the directory again.
 
 ## Contents
@@ -72,14 +72,14 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 <table>
 <tr>
 <td width="50%"><a href="#racing--driving">Racing &amp; driving</a> · 66</td>
-<td width="50%"><a href="#arcade--casual">Arcade &amp; casual</a> · 42</td>
+<td width="50%"><a href="#arcade--casual">Arcade &amp; casual</a> · 43</td>
 </tr>
 <tr>
-<td width="50%"><a href="#action">Action</a> · 40</td>
+<td width="50%"><a href="#action">Action</a> · 41</td>
 <td width="50%"><a href="#simulation">Simulation</a> · 39</td>
 </tr>
 <tr>
-<td width="50%"><a href="#exploration">Exploration</a> · 36</td>
+<td width="50%"><a href="#exploration">Exploration</a> · 38</td>
 <td width="50%"><a href="#adventure--rpg">Adventure &amp; RPG</a> · 31</td>
 </tr>
 <tr>
@@ -87,7 +87,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 <td width="50%"><a href="#puzzle--board">Puzzle &amp; board</a> · 27</td>
 </tr>
 <tr>
-<td width="50%"><a href="#sports">Sports</a> · 19</td>
+<td width="50%"><a href="#sports">Sports</a> · 20</td>
 <td width="50%"><a href="#flight--space">Flight &amp; space</a> · 12</td>
 </tr>
 <tr>
@@ -190,6 +190,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Purrsuit](https://purrsuit.danieldafoe.com/) - Explore a neighborhood and pet as many cats as you can in two minutes, solo or in matches. By [Daniel R. Dafoe](https://x.com/danieldafoe), GPT-6.3 Astra ([maker post](https://x.com/danieldafoe/status/2133366305134940610)).
 - [Pixel Pop](https://pixel-pop.pages.dev/) - Join a red robot in a pixel-art game with a Chinese interface and a portrait layout. By [forecho](https://x.com/forecho), GPT-6.3 Astra ([maker post](https://x.com/forecho/status/2132374972471603281)).
 - [Pelican Run](https://pelicanrun.pages.dev/) - Endless 3D game where a pelican escapes a lab by riding a bicycle. By [曼达洛人](https://x.com/MacArray), GPT-6.3 Astra ([maker post](https://x.com/MacArray/status/2131737379740496167)).
+- [Lantern Wake](https://syunkuro123.github.io/lantern-wake/) - Steer a paper boat through a lantern festival, holding to fold it into a crane and collecting lanterns in 60 seconds. By [すん👀sun](https://x.com/sunnariwakaru1), GPT-6.3 Astra ([maker post](https://x.com/sunnariwakaru1/status/2136823076650426507)).
 - [YetiRun: The Decoy](https://rupay.dev/yetirun) - Endless runner through the Himalayas as a yeti, jumping, sliding and collecting coins to lead a photographer astray. By Rajan Shrestha, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/yetirun-the-decoy-96)).
 - [Riff Riot](https://riff-riot-iota.vercel.app/) - Rhythm game with five lanes and three original tracks, played in one-minute sets for the crowd. By [Donsie](https://x.com/The_Donsie), GPT-6.3 Astra ([maker post](https://x.com/The_Donsie/status/2132741053513908643)).
 - [Christmas Wrap Dash](https://great-wrap-rush-christmas-eve.promisingcaribou4.chatgpt.site/) - Wrap gifts against a 60-second clock on Christmas Eve, folding paper around awkward presents such as a traffic cone. By [Brie](https://x.com/briechong), GPT-6.3 Astra ([maker post](https://x.com/briechong/status/2135955123494891577)).
@@ -244,6 +245,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Sundive](https://sundive-pulse.silkensardine6.chatgpt.site/play) - Race across 31 rooftops as the city collapses and try to catch the last ferry. By [404](https://x.com/404gen_), GPT-6.3 Astra ([maker post](https://x.com/404gen_/status/2132527390609842605)).
 - [Eclipse Tokyo](https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/) - Wield a sword as Kaguya on a journey from rain-soaked Shibuya to the Pillar of Heaven. By [Yuta Oshima](https://x.com/shimao0114), GPT-6.3 Astra ([maker post](https://x.com/shimao0114/status/2132393786018038029)).
 - [Santa's Rooftop Rush](https://santa.djbuildsit.com/) - Fly Santa's sleigh over twelve snowy cities, light up homes, beat a boss and deliver a golden gift. By Darin James, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/santa-s-rooftop-rush-e1)).
+- [Super Mario: Realism](https://chetaslua.github.io/super-mario-realism/) - Cross a sunlit aqueduct, race through a storm and bring down Krag-Bowser's bridge in this three-zone 3D platformer. By [Chetaslua](https://x.com/chetaslua), GPT-6.3 Astra ([maker post](https://x.com/chetaslua/status/2136831453707305115)).
 - [The Last Escape](https://last-escape.julianwhatif.chatgpt.site/) - Ride through Bruegel's painting, fighting skeletons, collecting weapons and reaching the sea in 3D. By [Julian's](https://x.com/julianwhatif), GPT-6.3 Astra ([maker post](https://x.com/julianwhatif/status/2131749934319739329)).
 - [Dracarys](https://dracarys.scottsun.io/) - Fly as a dragon over an empty island city and burn the harbour and towers. By Scott Sun, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/dracarys-g4)).
 - [Midnight Pocha](https://pocha.worldengine.space/) - 3D kitchen brawler where you fight haunted vegetables on the Han River and serve mystery plates at dawn. By Lukáš Tencer, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/midnight-pocha-d2)).
@@ -323,6 +325,8 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Beautiful Lake](https://www.spawn.co/@tiger/beautiful-lake) - Explore a lakeside scene with boats, wooden cabins and a covered bridge. By [Tiger Abrodi](https://x.com/TAbrodi), GPT-6.3 Astra ([maker post](https://x.com/TAbrodi/status/2131879741959315526)).
 - [Veyra: The Singing Isles](https://games.algobear.ai/veyra) - Ride a dragon across floating islands and fly through a thunderstorm to bring lost riders home. By [Rahil Bhansali](https://x.com/rahilbhansali), GPT-6.3 Astra ([maker post](https://x.com/rahilbhansali/status/2132383217286013312)).
 - [Ash in Shibuya](https://ash-in-shibuya.vercel.app/) - Explore Shibuya at night by driving a Japanese performance coupe and riding Yamanote and Ginza Line trains. By ASHISH PATIL, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/ash-in-shibuya-8t)).
+- [Folio — Digital Editions](https://folio-digital-editions.vercel.app/) - Browse six fictional digital art books in a 3D bookstore, turning pages and viewing the prints. By [Freddie](https://x.com/Fortexfreddie), GPT-6.3 Astra ([maker post](https://x.com/Fortexfreddie/status/2136800389013836158)).
+- [Offshore Tide · North Sea](https://offshore-tide.normalflute512.chatgpt.site/) - Watch a North Sea oil field inside a bottle, switching cinematic cameras and triggering storm, swell and other sea effects. By [Rabia Malik](https://x.com/rabiaXtech), GPT-6.3 Astra ([maker post](https://x.com/rabiaXtech/status/2136581592739197292)).
 - [The Submerged Sun](https://simonxxooxxoo.github.io/jinsha-submerged-sun/) - Explore the sunken ruins of the ancient Shu civilizations of Sanxingdui and Jinsha, transforming into four mythical beasts to recover the Golden Sun Bird. By [Ring Hyacinth & @simonxxoo](https://x.com/ring_hyacinth), GPT-6.3 Astra ([maker post](https://x.com/ring_hyacinth/status/2135039257307972087)).
 - [LILYBELL SPRING](https://yoshi-visuals.github.io/dioramas/lilybell-spring/) - Orbit a miniature spring garden with a hooded traveler, a brook, an ember pot, a beetle and a stone bell gate. By [Yoshi / よっしぃ](https://x.com/yoshi_visuals), GPT-6.3 Astra ([maker post](https://x.com/yoshi_visuals/status/2136448378515190228)).
 - [Eliz’s Ice Kingdom](https://eliz-ice-kingdom-northstar.sparklingnashi64.chatgpt.site/) - Explore a wintry kingdom in a Ukrainian-language game for children. By [Crypto Kit](https://x.com/KittaKitka), GPT-6.3 Astra ([maker post](https://x.com/KittaKitka/status/2133246837834281128)).
@@ -461,6 +465,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Match Point](https://chuanren.me/tennis?lang=en) - Chase the ball, charge your shots and win a seven-point tennis tiebreak. By Chuan Ren, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/match-point-fi)).
 - [Pond Archer](https://dock-or-crash.pages.dev/ep78) - Archery game where you adjust for wind direction to hit the bullseye. By [ちょびっツ](https://x.com/Chobits_____), GPT-6.3 Astra ([maker post](https://x.com/Chobits_____/status/2132706251159310567)).
 - [Apex Court](https://apex-court.brandontroberts.chatgpt.site/) - 3D basketball game with one-on-one play, a three-point contest and a free play mode. By [Brandon Roberts](https://x.com/brandontroberts), GPT-6.3 Astra ([maker post](https://x.com/brandontroberts/status/2131530332562149711)).
+- [Haifengban · Skate to the Sea](https://haifengban.mark-bai.chatgpt.site/) - Skate downhill through a seaside town, jumping onto rooftops, flipping in mid-air and slowing time on the way to the harbour. By [MarkBai](https://x.com/MarkBaii), GPT-6.3 Astra ([maker post](https://x.com/MarkBaii/status/2136839999320670540)).
 - [Powder Hound](https://powderhound.radiantbay2.chatgpt.site) - Outrace an avalanche down an alpine slope, tackle a slalom course or practise spins in free ride mode. By [Ege](https://x.com/egeberkina), GPT-6.3 Astra ([maker post](https://x.com/egeberkina/status/2133264343282413905)).
 - [Petit Goal](https://petitgoal.lndev.me/) - Play three-on-three street football against a friend or the computer. By Leonel NGOYA, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/petit-goal-io)).
 - [Sk8r Capys](https://creditunionfruitfly.github.io/skatercapys/) - Learn the basics in skate school, then try career mode or a free skate session. By Michael Colson, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/sk8r-capys-cs)).
@@ -540,7 +545,7 @@ GitHub issues are public. For private requests, [contact us by email](https://aw
 
 ## Sources and maintenance
 
-The latest link check was on **2026-12-25**. Each entry links to a creator post, a YC listing or the game's own page. Model versions reflect published claims. Entries without a confirmed version are marked “Version unverified”. See [catalogue checks](CURATION.md#catalogue-checks) for what we verified and [artwork credits](ARTWORK.md) for image sources and font licenses.
+The latest link check was on **2026-12-26**. Each entry links to a creator post, a YC listing or the game's own page. Model versions reflect published claims. Entries without a confirmed version are marked “Version unverified”. See [catalogue checks](CURATION.md#catalogue-checks) for what we verified and [artwork credits](ARTWORK.md) for image sources and font licenses.
 
 ### Local preview & build
 
