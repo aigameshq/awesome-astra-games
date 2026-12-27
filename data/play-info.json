@@ -945,5 +945,48 @@
     ],
     "evidence": "A, D and arrows steer, and Space or hold folds the boat into a crane. Pointer move steers, and a hold button is shown on coarse pointers.",
     "useReference": true
+  },
+  "sunwind-aurelia": {
+    "inputs": [
+      "Keyboard",
+      "Mouse",
+      "Touch"
+    ],
+    "evidence": "The pause menu lists W and S to pedal and brake, A and D to steer, Space to follow the trail, B to ring the bell, C to change cameras, Tab for the trail map, and drag to look around. Touch buttons cover pedal, brake and cruise.",
+    "useReference": true
+  },
+  "afterlight-piscine-des-ormes": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The controls page lists WASD and mouse or arrows to move and look, Shift to run or swim faster, Space to jump or surface, C to crouch or dive, E to interact, F for the flashlight, V to equip the camera, and right-click or Q to raise it.",
+    "useReference": true
+  },
+  "charlottesville-roam": {
+    "inputs": [
+      "Keyboard",
+      "Mouse",
+      "Touch"
+    ],
+    "evidence": "The on-screen hints list WASD to move, Shift to sprint, Space to jump, and drag to look. The help panel also lists arrows, Q and E to look, and a stick plus swipe look on touch screens.",
+    "useReference": true
+  },
+  "hill-raisers-sf": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The page asks for a laptop or desktop with a keyboard. The controls panel lists W or up to accelerate, A D or arrows to steer, S or down to brake, Space to hold a wheelie, Shift plus turn to donut, Shift plus up to boost, X to slide, and mouse drag to look around.",
+    "useReference": true
+  },
+  "monolith-the-eternal-duel": {
+    "inputs": [
+      "Keyboard",
+      "Mouse",
+      "Gamepad"
+    ],
+    "evidence": "The combat guide lists WASD to move, mouse to look, LMB for light combo, RMB for heavy strike, Space to dodge roll, E to grapple, MMB to lock on, and matching controller bindings.",
+    "useReference": true
   }
 }
