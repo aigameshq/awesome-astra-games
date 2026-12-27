@@ -506,7 +506,7 @@
     "sunwind-aurelia": {
       "kind": "preview",
       "source": "https://x.com/TokenGremlin/status/2131553197080576035",
-      "frame": "Maker post video at 0:13."
+      "frame": "Maker post video at 0:13. HUD removed from the card."
     },
     "afterlight-piscine-des-ormes": {
       "kind": "preview",
@@ -516,17 +516,17 @@
     "charlottesville-roam": {
       "kind": "game",
       "source": "https://charlottesvillesimulator.com/",
-      "frame": "Live game desktop view."
+      "frame": "Live game desktop view. HUD hidden."
     },
     "hill-raisers-sf": {
       "kind": "preview",
       "source": "https://x.com/MilesPember/status/2136952921887834175",
-      "frame": "Maker post video at 0:26."
+      "frame": "Maker post video at 0:26. HUD removed from the card."
     },
     "monolith-the-eternal-duel": {
       "kind": "preview",
       "source": "https://x.com/nemanjadragun/status/2137152650420605284",
-      "frame": "Maker post video at 0:13."
+      "frame": "Maker post video at 0:13. Bottom edge trimmed. Cinema poster keeps the full boss."
     }
   }
 }
