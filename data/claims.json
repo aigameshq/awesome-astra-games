@@ -4,6 +4,7 @@
       "abyssal-the-last-transmission": "https://x.com/shweta__kaushal/status/2132137879363297455",
       "afterburn": "https://x.com/thatsavant/status/2133413497325142429",
       "afterglow-mumbai": "https://x.com/yaashasviii/status/2132765665249603808",
+      "afterlight-piscine-des-ormes": "https://x.com/Dimillian/status/2131676819099361417",
       "aftershock": "https://x.com/mattshumer_/status/2131579748094501333",
       "aftertide": "https://x.com/Jackson77li/status/2133094635354640620",
       "age-of-vibe-coders": "https://x.com/Linus_K_AI/status/2132961487602040982",
@@ -71,6 +72,7 @@
       "haifengban": "https://x.com/MarkBaii/status/2136839999320670540",
       "halcyon-reach": "https://x.com/PlayAstrocade/status/2131949947163717930",
       "headwind": "https://x.com/nanajiang8888/status/2131520787329020036",
+      "hill-raisers-sf": "https://x.com/MilesPember/status/2136952921887834175",
       "hogwarts-black-lake": "https://x.com/dorisgreat666/status/2135587803904033191",
       "house-of-the-ninth-bell": "https://x.com/yaashasviii/status/2132603552317276164",
       "infinite-blade-realm": "https://x.com/EmuOne1/status/2133235123357368693",
@@ -102,6 +104,7 @@
       "mil-hojas": "https://x.com/m_ndingo/status/2133151072961138699",
       "miralan": "https://x.com/Mirror59483561/status/2132687122671013987",
       "monaco-riviera-time-trial": "https://x.com/poolmoon6/status/2133014022861766979",
+      "monolith-the-eternal-duel": "https://x.com/nemanjadragun/status/2137152650420605284",
       "monsoon-night": "https://x.com/DoBhaiEkSawaal/status/2133168657773760639",
       "neko-rush": "https://x.com/shenghouxuyao/status/2131676496238719338",
       "night-rounds": "https://x.com/TokenGremlin/status/2135579015964434896",
@@ -194,6 +197,7 @@
       "sunbreak": "https://x.com/0xAIlabs/status/2133151904012091895",
       "sunbreak-gt": "https://x.com/0xTanlang/status/2131751172973400122",
       "sundive-2": "https://x.com/404gen_/status/2132527390609842605",
+      "sunwind-aurelia": "https://x.com/TokenGremlin/status/2131553197080576035",
       "super-era-humanoid-weapon": "https://x.com/pv_moss/status/2132845747204956620",
       "super-mario-realism": "https://x.com/chetaslua/status/2136831453707305115",
       "swing-city": "https://x.com/earthtojake/status/2131870709098107222",
@@ -351,6 +355,10 @@
       "url": "https://hidden-leaf.feistywillow32.chatgpt.site/",
       "description": "Choose from 22 shinobi, explore the village and take on missions in this fan game."
     },
+    "hill-raisers-sf": {
+      "url": "https://hillraisers.milespember.com/",
+      "accessNote": "Requires a physical keyboard on a laptop or desktop."
+    },
     "hollow-wake-2-0": {
       "url": "https://hollow-wake.tokengremlin.chatgpt.site/",
       "description": "A sci-fi horror story about a deep-sea salvage mission involving Orpheus."
@@ -390,6 +398,10 @@
     "mecha-cloud-flight": {
       "url": "https://changfeng-guizang.op7418.chatgpt.site/",
       "description": "Pilot a winged mech over a sea of clouds, cruising between islands and coming in to land."
+    },
+    "monolith-the-eternal-duel": {
+      "url": "https://ndragun92.github.io/monolith-the-eternal-duel/",
+      "accessNote": "Play on a PC with a keyboard, mouse or controller."
     },
     "night-shift": {
       "url": "https://nightshift.curovana.com/",
