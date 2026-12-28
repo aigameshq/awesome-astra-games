@@ -187,11 +187,16 @@
       catalogComplete = true;
       original = sortOriginal([...catalog.children]);
       games = featuredOrder(original, true);
-      catalog.replaceChildren(...games);
       indexGames();
       games.forEach(refreshSave);
       preserveTheme();
       watchShowcase();
+      // render() only rebuilds Featured. Re-apply the active sort so A-Z,
+      // Popular and Random survive the catalogue load. Random keeps the
+      // current mix and appends the newly loaded games.
+      const currentSort = orderBy;
+      orderBy = '';
+      setOrder(currentSort);
       document.dispatchEvent(new Event('catalogchange'));
     })().catch((error) => {
       catalogLoad = null;
