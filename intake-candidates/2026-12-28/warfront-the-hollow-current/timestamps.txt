@@ -1,0 +1,12 @@
+warfront-the-hollow-current candidate frames
+
+candidate-01.png  #1 0:18  source f019.png  1280x720
+candidate-02.png  #2 0:22  source f023.png  1280x720
+candidate-03.png  #3 0:26  source f027.png  1280x720
+candidate-04.png  #4 0:28  source f029.png  1280x720
+candidate-05.png  #5 0:36  source f037.png  1280x720
+candidate-06.png  #6 0:42  source f043.png  1280x720
+candidate-07.png  #7 0:46  source f047.png  1280x720
+candidate-08.png  #8 0:54  source f055.png  1280x720
+candidate-09.png  #9 1:06  source f067.png  1280x720
+candidate-10.png  #10 1:14  source f075.png  1280x720

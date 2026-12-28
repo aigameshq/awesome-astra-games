@@ -988,5 +988,47 @@
     ],
     "evidence": "The combat guide lists WASD to move, mouse to look, LMB for light combo, RMB for heavy strike, Space to dodge roll, E to grapple, MMB to lock on, and matching controller bindings.",
     "useReference": true
+  },
+  "rosso-ice-pass": {
+    "inputs": [
+      "Keyboard",
+      "Touch"
+    ],
+    "evidence": "The game lists arrow keys to steer and accelerate, Space for the handbrake, and Q / E to shift. Coarse pointers show on-screen arrow, plus, minus and handbrake buttons.",
+    "useReference": true
+  },
+  "warfront-the-hollow-current": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "A coarse-pointer visit shows “Open on a desktop with a mouse and keyboard.” The HUD lists WASD to move, Shift to sprint, right click to aim and R to reload.",
+    "useReference": true
+  },
+  "dustline-sniper": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The HUD lists WASD to move, right click to scope, left click to fire, Space to quick-aim and V to change view. Scoped controls list A / D to strafe, scroll to zoom, Q to switch targets and Shift to hold breath.",
+    "useReference": true
+  },
+  "ride-to-nazare": {
+    "inputs": [
+      "Keyboard",
+      "Touch",
+      "Gamepad"
+    ],
+    "evidence": "The controls panel lists a gamepad left stick to carve, right trigger to paddle or tuck, and left trigger to stall. Keyboard steering uses A / D or arrows, W or up to paddle, and S or down to stall. Touch buttons are shown on coarse pointers.",
+    "useReference": true
+  },
+  "borrowed-mountains": {
+    "inputs": [
+      "Keyboard",
+      "Mouse",
+      "Touch"
+    ],
+    "evidence": "The page says to drag to orbit and scroll to zoom. Orbit controls also listen for arrow keys, pointer drag and touch.",
+    "useReference": true
   }
 }

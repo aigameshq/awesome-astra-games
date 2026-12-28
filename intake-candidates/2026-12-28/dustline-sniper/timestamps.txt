@@ -1,0 +1,12 @@
+dustline-sniper candidate frames
+
+candidate-01.png  #1 0:00  source f001.png  1280x720
+candidate-02.png  #2 0:02  source f003.png  1280x720
+candidate-03.png  #3 0:03  source f004.png  1280x720
+candidate-04.png  #4 0:05  source f006.png  1280x720
+candidate-05.png  #5 0:07  source f008.png  1280x720
+candidate-06.png  #6 0:09  source f010.png  1280x720
+candidate-07.png  #7 0:10  source f011.png  1280x720
+candidate-08.png  #8 0:13  source f014.png  1280x720
+candidate-09.png  #9 0:14  source f015.png  1280x720
+candidate-10.png  #10 0:15  source f016.png  1280x720

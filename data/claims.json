@@ -32,6 +32,7 @@
       "black-rain-requiem": "https://x.com/TokenGremlin/status/2131546330287784256",
       "bonbon-rally": "https://x.com/0xTanlang/status/2131949235105128635",
       "bonjour-high": "https://x.com/KrisLachance/status/2131879754135408709",
+      "borrowed-mountains": "https://x.com/yoshi_visuals/status/2137173886936715347",
       "christmas-wrap-dash": "https://x.com/briechong/status/2135955123494891577",
       "chromaburn": "https://x.com/PlayAstrocade/status/2133262721093431310",
       "chronicle-of-conquest": "https://x.com/mpopv/status/2132564316478177399",
@@ -45,6 +46,7 @@
       "dentaku-ninja-gaiden-souei-issen": "https://x.com/swipaholic2026/status/2132376531901317314",
       "driver-larry": "https://x.com/p91953100/status/2133380513222029795",
       "duskward": "https://x.com/MohammedAshraf/status/2132580143944319407",
+      "dustline-sniper": "https://x.com/CortexDream/status/2137250911676424658",
       "eat-everything": "https://x.com/anaslakhanidev/status/2133368061239648422",
       "echo-bat-afterlight": "https://x.com/kamilbanc/status/2131776786098995525",
       "eclipse-tokyo-afterglow": "https://x.com/shimao0114/status/2132393786018038029",
@@ -158,12 +160,14 @@
       "retro-war": "https://x.com/reallyrawn/status/2133385782601937381",
       "rewind": "https://x.com/wtfdivyanshh/status/2132733203756830975",
       "rexblade-prism-duel": "https://x.com/gadi_neelesh/status/2132376770200645834",
+      "ride-to-nazare": "https://x.com/andyflemming/status/2137274768873422912",
       "ridgeline": "https://x.com/kloss_xyz/status/2132729783993946162",
       "riff-riot": "https://x.com/The_Donsie/status/2132741053513908643",
       "riftfall-the-last-beacon": "https://x.com/Lummox_eth/status/2131767529282376074",
       "rio-na-pista": "https://x.com/LipeBez/status/2132650218684637426",
       "rock-bottom": "https://x.com/PokeBenchTV/status/2131880235645964698",
       "rooftop-rush": "https://x.com/foxnet2000/status/2132861241588900160",
+      "rosso-ice-pass": "https://x.com/andreysuperior/status/2137560288576913534",
       "safa-tempo-kathmandu": "https://x.com/thesaks_/status/2133164353738416393",
       "santas-north-pole-adventure": "https://x.com/pyzoman1/status/2133367137594909046",
       "school-run": "https://x.com/anthonywymond/status/2133363783485771855",
@@ -223,6 +227,7 @@
       "voidbloom-echoes-of-the-end": "https://x.com/alwayspriyesh/status/2131764510654640587",
       "volt-rush": "https://x.com/DistinctLee/status/2131724303699730654",
       "wakebreak": "https://x.com/exploraX_/status/2135033368773382263",
+      "warfront-the-hollow-current": "https://x.com/Rohit_115/status/2137082641191239691",
       "whisker-bay": "https://x.com/BLCNYY/status/2131511491702518091",
       "windup-bay": "https://x.com/DeryaTR_/status/2131878174145528269",
       "windwing": "https://x.com/satyaXBT/status/2133072128232538283",
@@ -456,6 +461,10 @@
       "accessNote": "A free VYRLD account is required to play.",
       "launchLabel": "View sign-up"
     },
+    "rosso-ice-pass": {
+      "url": "https://andreysuperiorgit.github.io/rosso-ice-pass/",
+      "accessNote": "Follow @andreysuperior on X, then confirm on the game page to start."
+    },
     "shinjuku-station-walk": {
       "url": "https://demo.csadvan.com/ai_game3/v3.html",
       "description": "Explore Shinjuku Station from above. Drag to turn and hold to speed up."
@@ -516,6 +525,10 @@
       "url": "https://wakefire.vercel.app/",
       "description": "Race an armed jetboard between tropical islands, solo or with friends.",
       "accessNote": "Early access. Tracks, riders and weapons may change."
+    },
+    "warfront-the-hollow-current": {
+      "url": "https://warfront-the-hollow-current.vercel.app/",
+      "accessNote": "Play on a desktop browser with a mouse and keyboard."
     },
     "yuanhai": {
       "url": "https://yuanghai-ocean-voyage.curvedfolio19.chatgpt.site/",
