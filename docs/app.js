@@ -192,8 +192,19 @@
       preserveTheme();
       watchShowcase();
       // render() only rebuilds Featured. Re-apply the active sort so A-Z,
-      // Popular and Random survive the catalogue load. Random keeps the
-      // current mix and appends the newly loaded games.
+      // Popular and Random survive the catalogue load. Random inserts the
+      // newly loaded games through the existing mix instead of appending them.
+      if ((orderBy === 'random' || sort.value === 'random') && mix) {
+        const known = new Set(mix);
+        const missing = games.map(game => game.dataset.slug).filter(slug => !known.has(slug));
+        for (let i = missing.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [missing[i], missing[j]] = [missing[j], missing[i]];
+        }
+        for (const slug of missing) {
+          mix.splice(Math.floor(Math.random() * (mix.length + 1)), 0, slug);
+        }
+      }
       const currentSort = orderBy;
       orderBy = '';
       setOrder(currentSort);
@@ -212,7 +223,10 @@
     }
     // Keep homepage interactions synchronous. Genre pages wait only when a
     // cross-genre view actually needs the rest of the catalogue.
-    return ensureCatalog().then(action, () => {
+    return ensureCatalog().then(() => {
+      action();
+      remember();
+    }, () => {
       // Direct file opens cannot fetch the homepage; send the visitor there.
       location.assign(new URL(location.search, rootUrl).href);
     });

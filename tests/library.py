@@ -789,7 +789,31 @@ def check_genre_sort_catalog(browser):
             expect(home.locator("#section-title")).to_have_text("My Favorites")
         return visible_slugs(home), catalog_slugs(home)
 
+    def featured_catalog():
+        home.goto(BASE)
+        home.select_option("#sort", "featured")
+        return catalog_slugs(home)
+
+    def assert_random_mixed(loaded, original, featured):
+        original_set = set(original)
+        newcomers = [slug for slug in loaded if slug not in original_set]
+        featured_newcomers = [slug for slug in featured if slug not in original_set]
+        assert newcomers, loaded[:8]
+        assert [slug for slug in loaded if slug in original_set] == original
+        assert newcomers != featured_newcomers
+        last_original = max(loaded.index(slug) for slug in original)
+        assert any(loaded.index(slug) < last_original for slug in newcomers)
+        assert loaded[:len(original)] != original
+
+    def assert_random_refresh(target, expected):
+        target.reload()
+        wait_for_catalog(target)
+        wait_for_history(target)
+        assert_sort(target, "random")
+        assert catalog_slugs(target) == expected
+
     action_count = sum(game["genre"] == "Action" for game in CATALOGUE)
+    featured_order = featured_catalog()
 
     for sort in ("az", "za", "popular", "random"):
         home_visible, home_catalog = (None, None) if sort == "random" else home_view(sort)
@@ -809,8 +833,9 @@ def check_genre_sort_catalog(browser):
         assert_sort(page, sort)
         loaded = catalog_slugs(page)
         if sort == "random":
-            assert [slug for slug in loaded if slug in set(genre_order)] == genre_order
+            assert_random_mixed(loaded, genre_order, featured_order)
             assert set(loaded) == {game["slug"] for game in CATALOGUE}
+            assert_random_refresh(page, loaded)
         else:
             assert_deterministic_order(page, sort)
             assert loaded == home_catalog
@@ -818,6 +843,7 @@ def check_genre_sort_catalog(browser):
         all_visible = visible_slugs(page)
         page.go_back()
         expect(page).to_have_url(BASE + "genre/action/")
+        wait_for_history(page)
         assert_sort(page, sort)
         assert visible_slugs(page) == genre_visible
         page.go_forward()
@@ -840,7 +866,15 @@ def check_genre_sort_catalog(browser):
         loaded = catalog_slugs(page)
         racing_visible = visible_slugs(page)
         if sort == "random":
-            assert [slug for slug in loaded if slug in set(genre_order)] == genre_order
+            assert_random_mixed(loaded, genre_order, featured_order)
+            featured_racing = [slug for slug in featured_order
+                               if next(game["genre"] for game in CATALOGUE if game["slug"] == slug) == "Racing & Driving"]
+            assert racing_visible != featured_racing[:len(racing_visible)]
+            page.reload()
+            expect(page.locator('.chip[aria-pressed=true]')).to_have_attribute("data-genre", "Racing & Driving")
+            wait_for_history(page)
+            assert_sort(page, "random")
+            assert visible_slugs(page) == racing_visible
         else:
             assert_deterministic_order(page, sort)
             expected_visible, expected_catalog = home_view(sort, genre="Racing & Driving")
@@ -848,6 +882,7 @@ def check_genre_sort_catalog(browser):
             assert racing_visible == expected_visible
         page.go_back()
         expect(page).to_have_url(BASE + "genre/action/")
+        wait_for_history(page)
         assert_sort(page, sort)
         assert visible_slugs(page) == genre_visible
         page.go_forward()
@@ -867,8 +902,11 @@ def check_genre_sort_catalog(browser):
         search_visible = visible_slugs(page)
         assert search_visible
         if sort == "random":
-            assert [slug for slug in loaded if slug in set(genre_order)] == genre_order
+            assert_random_mixed(loaded, genre_order, featured_order)
             assert search_visible == [slug for slug in loaded if slug in set(search_visible)]
+            featured_search = home_view("featured", genre="Action", term="city")[0]
+            assert search_visible != featured_search
+            assert_random_refresh(page, loaded)
         else:
             assert_deterministic_order(page, sort)
             expected_visible, expected_catalog = home_view(sort, genre="Action", term="city")
@@ -879,6 +917,7 @@ def check_genre_sort_catalog(browser):
         wait_for_history(page)
         assert_sort(page, sort)
         page.go_back()
+        wait_for_history(page)
         expect(page.locator("#q")).to_have_value("city")
         assert_sort(page, sort)
         assert visible_slugs(page) == search_visible
@@ -903,14 +942,16 @@ def check_genre_sort_catalog(browser):
         favorite_visible = visible_slugs(page)
         assert set(favorite_visible) == set(saved_pair)
         if sort == "random":
-            assert [slug for slug in loaded if slug in set(genre_order)] == genre_order
-            assert favorite_visible == [slug for slug in genre_order if slug in set(saved_pair)]
+            assert_random_mixed(loaded, genre_order, featured_order)
+            assert favorite_visible == [slug for slug in loaded if slug in set(saved_pair)]
+            assert_random_refresh(page, loaded)
         else:
             assert_deterministic_order(page, sort)
             expected_visible, expected_catalog = home_view(sort, favorites=saved_pair)
             assert loaded == expected_catalog
             assert favorite_visible == expected_visible
         page.go_back()
+        wait_for_history(page)
         expect(page.locator("#section-title")).to_have_text("Game library")
         assert_sort(page, sort)
         page.go_forward()
