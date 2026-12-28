@@ -1,6 +1,12 @@
 // Move the live controls between four small page layouts. Inactive templates
 // keep their own cover, including the current slide in Cinema.
 (() => {
+  for (const node of document.querySelectorAll('script[type="text/template"]')) {
+    const template = document.createElement('template');
+    for (const { name, value } of node.attributes) if (name !== 'type') template.setAttribute(name, value);
+    template.innerHTML = node.textContent.replaceAll('\\u003c', '<');
+    node.replaceWith(template);
+  }
   const root = document.documentElement;
   const $ = (selector) => document.querySelector(selector);
   const parts = {

@@ -326,8 +326,8 @@ const chips = [...genres].sort((a, b) => Object.keys(categories).indexOf(a.name)
     return `<button type="button" class="chip" data-genre="${esc(name)}" data-anchor="${id(name)}" data-title="${esc(genreMeta.get(name).title)}" aria-label="${esc(name)}" aria-pressed="false">${icon(symbol)}${esc(label)}</button>`;
   }).join('\n');
 
-const title = `Awesome Astra Games – ${games.length} AI Browser Games & 3D Demos (GPT-6.3 & GPT-6 Astra)`;
-const description = `Explore ${games.length} AI browser games, 3D WebGL demos and vibe-coded projects, including games made with OpenAI’s GPT-6.3 & GPT-6 Astra. Browse screenshots, controls and X/YC picks to play online.`;
+const title = `Awesome Astra Games: ${games.length} AI Browser Games (GPT-6.3 & GPT-6 Astra)`;
+const description = `Explore ${games.length} AI browser games, 3D WebGL demos, and vibe-coded projects, including GPT-6.3 and GPT-6 Astra games. Browse screenshots, controls, and X/YC picks.`;
 const nav = `<nav aria-label="Main">
 <a href="#games" id="explore" aria-current="page">Explore</a>
 <a href="#favorites" class="interactive" id="saved">${icon('heart')}Favorites<span id="saved-count"></span></a>
@@ -396,7 +396,9 @@ function spotlightActions(game) {
     <button class="shuffle interactive" ${game ? '' : 'id="next-pick"'} type="button" aria-label="Shuffle to another game">${icon('shuffle')}Shuffle</button>
   </div>`;
 }
-const genrePick = `<template id="genre-template">
+// Bing counts markup inside <template>, so ship inert layouts as text/template scripts.
+const inertMarkup = (html) => html.replaceAll('<', '\\u003c');
+const genrePick = `<script type="text/template" id="genre-template">${inertMarkup(`
 <section id="genre-pick" aria-labelledby="genre-title">
   <div class="pick-layout wrap">
     <div class="pick-copy">
@@ -412,7 +414,7 @@ const genrePick = `<template id="genre-template">
     <button type="button" class="pick-art" aria-haspopup="dialog"><span class="preview-label">${icon('inspect')}Preview</span></button>
   </div>
 </section>
-</template>`;
+`)}</script>`;
 // Keep a genre's full list and direct detail links available without JavaScript.
 // The rest of the library stays inert until search, filters and navigation are ready.
 const library = (items, sidebar, meta) => `<section id="games" tabindex="-1" class="wrap library" aria-labelledby="heading">
@@ -550,10 +552,10 @@ function page(layout, primary = false, genre = null) {
   const parts = { nav, search, surprise, switcher: switcher(name), star, controls: library(genre?.items ?? featured, name === 'cloud', meta) };
   const slots = Object.fromEntries(Object.keys(parts).map((key) => [key, `<template data-slot="${key}"></template>`]));
   const shell = ({ name, render }, active) => render({
-    games, genres, covers, spotlight, esc, icon, asset, external, spotlightActions, brand: brand(name, primary), rail: active ? rail : '', ...(active ? parts : slots),
+    games, genres, covers, spotlight, esc, icon, asset, external, spotlightActions, brand: brand(name, primary), rail: active ? rail : '', genre, ...(active ? parts : slots),
   });
   const templates = layouts.map((option) =>
-    `<template id="layout-${option.name}" data-scheme="${option.scheme}">${option === layout ? '' : shell(option, false)}</template>`
+    `<script type="text/template" id="layout-${option.name}" data-scheme="${option.scheme}">${inertMarkup(option === layout ? '' : shell(option, false))}</script>`
   ).join('\n');
   const html = `<!doctype html>
 <html lang="en" data-theme="${name}"${primary ? ` data-home data-root="${genre ? '../../' : './'}"${genre ? ' class="in-genre"' : ''}` : ''}>

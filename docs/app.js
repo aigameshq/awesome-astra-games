@@ -1,6 +1,12 @@
 // Genre pages ship only their own cards. The rest of the directory loads
 // from the homepage when the visitor searches or leaves the current genre.
 (() => {
+  for (const node of document.querySelectorAll('script[type="text/template"]')) {
+    const template = document.createElement('template');
+    for (const { name, value } of node.attributes) if (name !== 'type') template.setAttribute(name, value);
+    template.innerHTML = node.textContent.replaceAll('\\u003c', '<');
+    node.replaceWith(template);
+  }
   const $ = (selector) => document.querySelector(selector);
   const root = document.documentElement;
   const catalog = $('#catalog');

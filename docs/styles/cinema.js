@@ -1,5 +1,11 @@
 // Arrows are always the six editorial slides. Shuffle is handled by the catalogue.
 (() => {
+  for (const node of document.querySelectorAll('script[type="text/template"]')) {
+    const template = document.createElement('template');
+    for (const { name, value } of node.attributes) if (name !== 'type') template.setAttribute(name, value);
+    template.innerHTML = node.textContent.replaceAll('\\u003c', '<');
+    node.replaceWith(template);
+  }
   const showcase = document.querySelector('.showcase') || document.querySelector('#layout-cinema').content.querySelector('.showcase');
   const panels = [...(showcase?.querySelectorAll('.feature') || [])];
   const deck = showcase?.querySelector('.deck');
