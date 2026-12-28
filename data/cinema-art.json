@@ -527,6 +527,31 @@
       "kind": "preview",
       "source": "https://x.com/nemanjadragun/status/2137152650420605284",
       "frame": "Maker post video at 0:13. Bottom 4 px trimmed and scaled to 1280x800. Cinema poster keeps the full boss."
+    },
+    "rosso-ice-pass": {
+      "kind": "preview",
+      "source": "https://x.com/andreysuperior/status/2137560288576913534",
+      "frame": "Maker post video at 0:13. Screen perspective corrected. HUD removed from the card."
+    },
+    "warfront-the-hollow-current": {
+      "kind": "preview",
+      "source": "https://x.com/Rohit_115/status/2137082641191239691",
+      "frame": "Maker post video at 0:18."
+    },
+    "dustline-sniper": {
+      "kind": "preview",
+      "source": "https://x.com/CortexDream/status/2137250911676424658",
+      "frame": "Maker post video at 0:05. HUD removed from the card."
+    },
+    "ride-to-nazare": {
+      "kind": "preview",
+      "source": "https://x.com/andyflemming/status/2137274768873422912",
+      "frame": "Maker post video at 0:09. Letterbox cropped."
+    },
+    "borrowed-mountains": {
+      "kind": "preview",
+      "source": "https://x.com/yoshi_visuals/status/2137173885141586112",
+      "frame": "Maker companion post video at 0:01."
     }
   }
 }
