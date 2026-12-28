@@ -449,10 +449,7 @@ ${sidebar ? '' : rail}
 <p id="status" class="sr" role="status"></p>
 <div id="catalog" class="catalog" data-title="${esc(title)}" data-leaders="${leaders.length}" data-daily="${JSON.stringify(daily)}">
 ${items.map(game => meta ? card(game, featured.indexOf(game), true) : cards.get(game)).join('\n')}
-</div>${meta ? `
-<template id="other-genres">
-${featured.filter(game => game.genre !== items[0].genre).map(game => cards.get(game)).join('\n')}
-</template>` : ''}
+</div>
 <div class="empty" hidden>
 ${icon('search')}<h3></h3><p></p>
 <button class="primary" type="button" id="search-all" hidden></button>

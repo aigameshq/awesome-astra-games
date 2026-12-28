@@ -1,22 +1,31 @@
-// The HTML contains the whole directory. Only enhance it once the controls work.
+// Genre pages ship only their own cards. The rest of the directory loads
+// from the homepage when the visitor searches or leaves the current genre.
 (() => {
   const $ = (selector) => document.querySelector(selector);
   const root = document.documentElement;
   const catalog = $('#catalog');
   // Both halves of the first page cover the full genre range. Only the
   // second half changes daily. The order stays fixed while browsing.
-  const original = [...catalog.children];
-  const otherGenres = $('#other-genres');
-  if (otherGenres) {
-    original.push(...otherGenres.content.children);
-    original.sort((a, b) => a.dataset.order - b.dataset.order);
-    otherGenres.remove();
-  }
   const calendar = JSON.parse(catalog.dataset.daily);
   const day = Math.floor(Date.now() / 86400000) % calendar.length;
-  const daily = calendar[day].map(index => original[index]);
-  const games = [...new Set([...original.slice(0, Number(catalog.dataset.leaders)), ...daily, ...original])];
-  const popular = [...games].sort((a, b) => a.dataset.popularity - b.dataset.popularity);
+  const leaderCount = Number(catalog.dataset.leaders);
+  const sortOriginal = (cards) => [...cards].sort((a, b) => a.dataset.order - b.dataset.order);
+  // Daily indexes point into the full featured list. Genre pages only have a
+  // subset, so match those picks by data-order until the rest of the cards arrive.
+  function featuredOrder(cards, complete) {
+    if (complete) {
+      const daily = calendar[day].map(index => cards[index]).filter(Boolean);
+      return [...new Set([...cards.slice(0, leaderCount), ...daily, ...cards])];
+    }
+    const dailyOrders = new Set(calendar[day]);
+    const localLeaders = cards.filter(game => Number(game.dataset.order) < leaderCount);
+    const localDaily = cards.filter(game => dailyOrders.has(Number(game.dataset.order)));
+    return [...new Set([...localLeaders, ...localDaily, ...cards])];
+  }
+  let catalogComplete = root.dataset.root !== '../../';
+  let original = sortOriginal([...catalog.children]);
+  let games = featuredOrder(original, catalogComplete);
+  let popular = [...games].sort((a, b) => a.dataset.popularity - b.dataset.popularity);
   catalog.replaceChildren(...games);
   const bySlug = new Map(games.map((game) => [game.dataset.slug, game]));
   const spotlight = $('.showcase') || $('#layout-cinema').content.querySelector('.showcase');
@@ -34,34 +43,39 @@
   const usePathRouting = root.hasAttribute('data-home') && /^https?:$/.test(location.protocol);
   const rootUrl = new URL(root.dataset.root || './', location.href);
   const genreAnchors = new Set([...chips.children].map((c) => c.dataset.anchor).filter(Boolean));
+  const toRootPath = (val, base = location.href) => {
+    if (!val || val.startsWith('/') || val.startsWith('#') || /^[a-z]+:/i.test(val)) return val;
+    // Relative references in a genre document already include ../../.
+    const resolved = new URL(val, base);
+    return resolved.pathname + resolved.search + resolved.hash;
+  };
+  const normalizeTree = (scope, base = location.href) => {
+    const all = (selector) => {
+      const nodes = [...scope.querySelectorAll(selector)];
+      if (scope instanceof Element && scope.matches(selector)) nodes.unshift(scope);
+      return nodes;
+    };
+    for (const el of all('img[src]')) el.setAttribute('src', toRootPath(el.getAttribute('src'), base));
+    for (const el of all('source[srcset]')) el.setAttribute('srcset', toRootPath(el.getAttribute('srcset'), base));
+    for (const el of all('link[rel="icon"][href], link[rel="stylesheet"][href], a[href]:not([href^="http"])')) {
+      el.setAttribute('href', toRootPath(el.getAttribute('href'), base));
+    }
+    for (const el of all('[data-cover]')) el.dataset.cover = toRootPath(el.dataset.cover, base);
+  };
+  let preserveTheme = () => {};
   if (usePathRouting) {
-    const toRootPath = (val) => {
-      if (!val || val.startsWith('/') || val.startsWith('#') || /^[a-z]+:/i.test(val)) return val;
-      // Relative references in a genre document already include ../../.
-      const resolved = new URL(val, location.href);
-      return resolved.pathname + resolved.search + resolved.hash;
-    };
-    const normalizeTree = (scope) => {
-      for (const el of scope.querySelectorAll('img[src]')) el.setAttribute('src', toRootPath(el.getAttribute('src')));
-      for (const el of scope.querySelectorAll('source[srcset]')) el.setAttribute('srcset', toRootPath(el.getAttribute('srcset')));
-      for (const el of scope.querySelectorAll('link[rel="icon"][href], link[rel="stylesheet"][href], a[href]:not([href^="http"])')) {
-        el.setAttribute('href', toRootPath(el.getAttribute('href')));
-      }
-      for (const el of scope.querySelectorAll('[data-cover]')) el.dataset.cover = toRootPath(el.dataset.cover);
-    };
     normalizeTree(document);
     for (const tpl of document.querySelectorAll('template')) normalizeTree(tpl.content);
     // Native links must also work on copy, middle-click and Open in new tab.
     // History navigation changes the base URL even when the DOM stays mounted.
-    const shareLinks = [...document.querySelectorAll('.genre-links a, #catalog .launch')];
-    function preserveTheme() {
+    preserveTheme = () => {
       const explicit = new URLSearchParams(location.search).has('theme');
       const suffix = explicit ? '?theme=' + root.dataset.theme : '';
       $('#saved').href = new URL(suffix + '#favorites', rootUrl).href;
-      for (const link of shareLinks) {
+      for (const link of document.querySelectorAll('.genre-links a, #catalog .launch')) {
         if (link.search !== suffix) link.search = suffix;
       }
-    }
+    };
     preserveTheme();
     document.addEventListener('themechange', () => queueMicrotask(preserveTheme));
     window.addEventListener('popstate', preserveTheme);
@@ -111,7 +125,7 @@
     game.dataset.genre, game.dataset.model, game.dataset.slug.replaceAll('-', ' '),
   ].join(' '))]));
   const collator = new Intl.Collator('en', { numeric: true, sensitivity: 'base' });
-  const alphabetical = [...games].sort((a, b) => collator.compare(title(a), title(b)));
+  let alphabetical = [...games].sort((a, b) => collator.compare(title(a), title(b)));
 
   function refreshSave(game) {
     const button = game.querySelector('.save');
@@ -127,6 +141,78 @@
     }
   }
 
+  function indexGames() {
+    bySlug.clear();
+    names.clear();
+    searchText.clear();
+    for (const game of games) {
+      bySlug.set(game.dataset.slug, game);
+      names.set(game, normalize(title(game)));
+      searchText.set(game, normalize([
+        title(game), game.querySelector('.credit').textContent, game.querySelector('.desc').textContent,
+        game.dataset.genre, game.dataset.model, game.dataset.slug.replaceAll('-', ' '),
+      ].join(' ')));
+    }
+    popular = [...games].sort((a, b) => a.dataset.popularity - b.dataset.popularity);
+    alphabetical = [...games].sort((a, b) => collator.compare(title(a), title(b)));
+  }
+
+  function currentGenre() {
+    return catalog.querySelector('.game')?.dataset.genre || '';
+  }
+
+  function needsCatalog(nextGenre, favorites, term, previewSlug) {
+    if (catalogComplete) return false;
+    if (favorites || String(term || '').trim() || !nextGenre) return true;
+    if (previewSlug && !bySlug.has(previewSlug)) return true;
+    return nextGenre !== currentGenre();
+  }
+
+  let catalogLoad;
+  function ensureCatalog() {
+    if (catalogComplete) return Promise.resolve();
+    catalogLoad ??= (async () => {
+      const homeUrl = new URL('./', rootUrl);
+      const response = await fetch(homeUrl);
+      if (!response.ok) throw new Error('catalog');
+      const home = new DOMParser().parseFromString(await response.text(), 'text/html');
+      const known = new Set([...catalog.children].map((game) => game.dataset.slug));
+      for (const card of home.querySelectorAll('#catalog > .game')) {
+        if (known.has(card.dataset.slug)) continue;
+        const imported = document.importNode(card, true);
+        // Homepage cards use root-relative paths, unlike the genre document.
+        normalizeTree(imported, homeUrl);
+        catalog.append(imported);
+      }
+      catalogComplete = true;
+      original = sortOriginal([...catalog.children]);
+      games = featuredOrder(original, true);
+      catalog.replaceChildren(...games);
+      indexGames();
+      games.forEach(refreshSave);
+      preserveTheme();
+      watchShowcase();
+      document.dispatchEvent(new Event('catalogchange'));
+    })().catch((error) => {
+      catalogLoad = null;
+      throw error;
+    });
+    return catalogLoad;
+  }
+
+  function afterCatalog(needed, action) {
+    if (!needed) {
+      action();
+      return;
+    }
+    // Keep homepage interactions synchronous. Genre pages wait only when a
+    // cross-genre view actually needs the rest of the catalogue.
+    return ensureCatalog().then(action, () => {
+      // Direct file opens cannot fetch the homepage; send the visitor there.
+      location.assign(new URL(location.search, rootUrl).href);
+    });
+  }
+
   const cinema = () => document.documentElement.dataset.theme === 'cinema';
   const cover = (game) => cinema() && game.dataset.cover;
   const genreIcon = (game) => [...chips.children].find((chip) =>
@@ -135,20 +221,27 @@
   // A failed poster can still use the original screenshot. Keep the fallback
   // tied to this image, even if the player shuffles while it is loading.
   function watchArt(image, game) {
+    if (!game || image.dataset.watched) return;
+    image.dataset.watched = 'true';
     function fallback() {
-      const shot = game.querySelector('.shot img');
+      const slug = image.closest('.feature')?.querySelector('[data-bookmark]')?.dataset.bookmark;
+      const current = bySlug.get(slug) || game;
+      const shot = current.querySelector('.shot img');
       if (image.classList.contains('poster') && shot) {
         image.classList.remove('poster');
         image.src = shot.src;
-      } else image.replaceWith(genreIcon(game));
+      } else image.replaceWith(genreIcon(current));
     }
     image.addEventListener('error', fallback);
     if (image.isConnected && image.complete && !image.naturalWidth) fallback();
   }
-  for (const [slug, button] of bookmarks) {
-    const image = button.closest('.feature').querySelector('.key-art');
-    watchArt(image, bySlug.get(slug));
+  function watchShowcase() {
+    for (const [slug, button] of bookmarks) {
+      const image = button.closest('.feature').querySelector('.key-art');
+      watchArt(image, bySlug.get(slug));
+    }
   }
+  watchShowcase();
 
   function pickTitle(name) {
     const heading = pick.querySelector('h1');
@@ -546,21 +639,22 @@
   }
 
   function changeFilters(nextGenre, favorites, term = '', nextModel = '', nextInputs = '') {
-    genre = nextGenre;
-    onlySaved = favorites;
-    model.value = nextModel;
-    inputs.value = nextInputs;
-    query.value = term;
-    filter();
-    markSection();
-    centerGenre();
+    return afterCatalog(needsCatalog(nextGenre, favorites, term), () => {
+      genre = nextGenre;
+      onlySaved = favorites;
+      model.value = nextModel;
+      inputs.value = nextInputs;
+      query.value = term;
+      filter();
+      markSection();
+      centerGenre();
+    });
   }
 
   function navigate(state) {
     clearTimeout(pending);
     if (state?.collection) {
-      restore(state);
-      return;
+      return afterCatalog(needsCatalog(state.genre, state.onlySaved, state.term, state.preview?.slug), () => restore(state));
     }
     const pathGenre = (usePathRouting || root.dataset.root === '../../') ? location.pathname.match(/\/genre\/([a-z0-9-]+)(?:\/index\.html|\/)?$/)?.[1] : null;
     const pathGame = usePathRouting ? location.pathname.match(/\/game\/([a-z0-9-]+)\/?$/)?.[1] : null;
@@ -568,20 +662,25 @@
     const anchor = pathGenre || hash.slice(1);
     const chip = [...chips.children].find((c) => c.dataset.anchor && c.dataset.anchor === anchor);
     const favorites = hash === '#favorites' || hash === '#saved';
+    const finish = (pending) => {
+      const done = () => {
+        if (hash === '#about' || hash === '#top') $(hash).scrollIntoView();
+        else {
+          if (favorites || hash === '#games') goToLibrary();
+          else window.scrollTo(0, 0);
+          if (pathGame && bySlug.has(pathGame)) showGame(bySlug.get(pathGame), false);
+        }
+        queueRemember();
+      };
+      return pending ? pending.then(done) : done();
+    };
     if (hash === '#about' || hash === '#top') {
-      if (pathGenre && chip?.dataset.genre !== genre) changeFilters(chip?.dataset.genre || '', false);
-      else {
-        render();
-        markSection();
-      }
-      $(hash).scrollIntoView();
-    } else {
-      changeFilters(chip?.dataset.genre || '', favorites);
-      if (favorites || hash === '#games') goToLibrary();
-      else window.scrollTo(0, 0);
-      if (pathGame && bySlug.has(pathGame)) showGame(bySlug.get(pathGame), false);
+      if (pathGenre && chip?.dataset.genre !== genre) return finish(changeFilters(chip?.dataset.genre || '', false));
+      render();
+      markSection();
+      return finish();
     }
-    queueRemember();
+    return finish(changeFilters(chip?.dataset.genre || '', favorites));
   }
 
   $('.skip').addEventListener('click', event => {
@@ -609,17 +708,21 @@
   let alignResults;
   query.addEventListener('input', () => {
     cancelAnimationFrame(alignResults);
-    const inLibrary = $('#games').getBoundingClientRect().top <= $('header').offsetHeight + 1;
-    filter();
-    if (inLibrary || query.value || !matches.length) {
-      goToLibrary();
-      // Some browsers scroll the caret of the sticky search field into
-      // view after the input event, leaving the bottom of the cover visible.
-      alignResults = requestAnimationFrame(() => {
-        if (document.activeElement === query) goToLibrary();
-      });
-    }
-    queueRemember();
+    const apply = () => {
+      const inLibrary = $('#games').getBoundingClientRect().top <= $('header').offsetHeight + 1;
+      filter();
+      if (inLibrary || query.value || !matches.length) {
+        goToLibrary();
+        // Some browsers scroll the caret of the sticky search field into
+        // view after the input event, leaving the bottom of the cover visible.
+        alignResults = requestAnimationFrame(() => {
+          if (document.activeElement === query) goToLibrary();
+        });
+      }
+      queueRemember();
+    };
+    const pending = afterCatalog(needsCatalog(genre, onlySaved, query.value), apply);
+    if (pending) pending.catch(() => {});
   });
   document.addEventListener('keydown', (event) => {
     if ($('dialog[open]') || event.isComposing) return;
@@ -629,12 +732,15 @@
     }
     if (event.key === 'Enter' && event.target === query) {
       event.preventDefault();
-      goToLibrary();
-      const first = matches[0];
-      if (first) {
-        first.querySelector('.launch').focus({ preventScroll: true });
-        if (first.getBoundingClientRect().top > innerHeight - 90) first.scrollIntoView({ block: 'start' });
-      } else $('#status').textContent = $('.empty h3').textContent;
+      afterCatalog(needsCatalog(genre, onlySaved, query.value), () => {
+        filter();
+        goToLibrary();
+        const first = matches[0];
+        if (first) {
+          first.querySelector('.launch').focus({ preventScroll: true });
+          if (first.getBoundingClientRect().top > innerHeight - 90) first.scrollIntoView({ block: 'start' });
+        } else $('#status').textContent = $('.empty h3').textContent;
+      });
     }
   });
 
@@ -661,13 +767,19 @@
     chip.addEventListener('click', () => {
       const next = chip.dataset.genre;
       const stay = mobile() && (scrollY > 0 || rail.getBoundingClientRect().top > innerHeight);
+      const done = () => {
+        if (stay || !matches.length) goToLibrary();
+        else window.scrollTo(0, 0);
+        queueRemember();
+      };
       if (next !== genre) {
         push(onlySaved ? 'favorites' : chip.dataset.anchor || '');
-        changeFilters(next, onlySaved, query.value, model.value, inputs.value);
+        const pending = changeFilters(next, onlySaved, query.value, model.value, inputs.value);
+        if (pending) pending.then(done);
+        else done();
+        return;
       }
-      if (stay || !matches.length) goToLibrary();
-      else window.scrollTo(0, 0);
-      queueRemember();
+      done();
     });
   }
   showPick.addEventListener('click', () => {
@@ -677,18 +789,26 @@
 
   $('#search-all').addEventListener('click', () => {
     push('games');
-    changeFilters('', false, query.value);
-    goToLibrary();
-    matches[0]?.querySelector('.launch').focus({ preventScroll: true });
-    queueRemember();
+    const done = () => {
+      goToLibrary();
+      matches[0]?.querySelector('.launch').focus({ preventScroll: true });
+      queueRemember();
+    };
+    const pending = changeFilters('', false, query.value);
+    if (pending) pending.then(done);
+    else done();
   });
   for (const button of document.querySelectorAll('.reset')) {
     button.addEventListener('click', () => {
       const favorites = onlySaved && Boolean($('#saved-count').textContent);
       push(favorites ? 'favorites' : 'games');
-      changeFilters('', favorites);
-      goToLibrary();
-      queueRemember();
+      const done = () => {
+        goToLibrary();
+        queueRemember();
+      };
+      const pending = changeFilters('', favorites);
+      if (pending) pending.then(done);
+      else done();
     });
   }
   $('#more').addEventListener('click', () => {
@@ -744,7 +864,14 @@
   }
 
   function syncFavorites() {
-    try { showFavorites(readFavorites()); } catch { /* Storage is unavailable. */ }
+    try {
+      const next = readFavorites();
+      if (!catalogComplete && [...next].some((slug) => !bySlug.has(slug))) {
+        ensureCatalog().then(() => showFavorites(readFavorites())).catch(() => {});
+        return;
+      }
+      showFavorites(next);
+    } catch { /* Storage is unavailable. */ }
   }
   window.addEventListener('storage', (event) => {
     if (event.key === storageKey || event.key === null) syncFavorites();
@@ -767,7 +894,8 @@
     }
     if (!persistent) pendingFavorites.set(slug, active);
     showFavorites(next);
-    $('#status').textContent = title(bySlug.get(slug)) + (active ? ' added to' : ' removed from') +
+    const named = bySlug.get(slug);
+    $('#status').textContent = (named ? title(named) : 'Game') + (active ? ' added to' : ' removed from') +
       ' Favorites.' + (persistent ? '' : ' Changes only last for this visit.');
     if (added) document.dispatchEvent(new Event('favoriteadded'));
   }
@@ -786,6 +914,12 @@
 
   games.forEach(refreshSave);
   root.classList.add('js');
-  navigate(history.state);
+  Promise.resolve(navigate(history.state)).then(() => {
+    // Returning visitors may have saved games outside this genre. Load those
+    // cards in the background so the Favorites count stays accurate.
+    if (!catalogComplete && [...saved].some((slug) => !bySlug.has(slug))) {
+      ensureCatalog().then(() => render()).catch(() => {});
+    }
+  });
   document.fonts.ready.then(centerGenre);
 })();
