@@ -365,7 +365,9 @@ def check_wordmark(page):
     assert mark.evaluate("img => img.src === document.querySelector('link[rel=icon]').href")
     for width in (760, 761, 1024, 1366, original["width"]):
         page.set_viewport_size({"width": width, "height": original["height"]})
+        page.wait_for_function(f"innerWidth === {width}")
         page.evaluate("document.fonts.ready")
+        page.evaluate("() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))")
         expect(mark).to_be_in_viewport(ratio=1)
         layout = page.evaluate("""() => {
             const rect = selector => document.querySelector(selector).getBoundingClientRect();
@@ -607,13 +609,51 @@ def check_public_routes(browser):
         assert slide.locator(".key-art").get_attribute("alt").startswith(name + " – ")
     page.locator('.chip[data-anchor="action"]').evaluate("chip => chip.click()")
     expect(page).to_have_url(BASE + "genre/action/")
+    genre_requests = []
+    page.on("request", lambda request: genre_requests.append(request.url))
     page.reload()
     expect(page.locator("#genre-pick")).to_be_visible()
     expect(page.locator(".chip[aria-pressed=true]")).to_have_attribute("data-genre", "Action")
-    expect(page.locator("#catalog .game")).to_have_count(len(CATALOGUE))
+    action_count = sum(game["genre"] == "Action" for game in CATALOGUE)
+    expect(page.locator("#catalog .game")).to_have_count(action_count)
+    assert not any(url.rstrip("/") == BASE.rstrip("/") or url.startswith(BASE + "index.html") for url in genre_requests)
     expect(page.locator("#theme-toggle")).to_be_visible()
     assert page.locator(".genre-links a").first.evaluate("a => a.href") == BASE + "genre/action/"
     assert page.locator(".pick-play").evaluate("a => a.href") == BASE + "play/" + page.locator("#genre-pick").get_attribute("data-slug") + "/"
+    page.locator('.chip[data-genre="Racing & Driving"]').click()
+    expect(page).to_have_url(BASE + "genre/racing-and-driving/")
+    expect(page.locator("#catalog .game")).to_have_count(len(CATALOGUE))
+    expect(page.locator('.chip[aria-pressed=true]')).to_have_attribute("data-genre", "Racing & Driving")
+    page.go_back()
+    expect(page).to_have_url(BASE + "genre/action/")
+    expect(page.locator('.chip[aria-pressed=true]')).to_have_attribute("data-genre", "Action")
+    page.locator('.chip[data-genre=""]').click()
+    expect(page.locator("#catalog .game")).to_have_count(len(CATALOGUE))
+    expect(page.locator(".showcase")).to_be_visible()
+    page.goto(BASE + "genre/action/")
+    page.fill("#q", "Whisker Bay")
+    expect(page.locator("#search-all")).to_be_visible()
+    expect(page.locator("#search-all")).to_contain_text("Whisker Bay")
+    page.click("#search-all")
+    expect(page.locator(VISIBLE)).to_have_count(1)
+    expect(page.locator(VISIBLE + " h3")).to_have_text("Whisker Bay")
+    page.goto(BASE + "genre/action/")
+    page.click("#saved")
+    expect(page.locator("#catalog .game")).to_have_count(len(CATALOGUE))
+    expect(page.locator("#section-title")).to_have_text("My Favorites")
+    page.goto(BASE + "genre/action/")
+    page.locator('.chip[data-genre=""]').click()
+    expect(page.locator("#catalog .game")).to_have_count(len(CATALOGUE))
+    for theme in ("cloud", "press", "pixel", "cinema"):
+        page.click("#theme-toggle")
+        page.click(f'[data-theme-choice="{theme}"]')
+        expect(root).to_have_attribute("data-theme", theme)
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        page.locator(VISIBLE).first.locator(".launch").click()
+        expect(page.locator("#game-preview")).to_be_visible()
+        page.keyboard.press("Escape")
+        page.wait_for_function("!history.state?.preview")
+    page.goto(BASE + "genre/action/")
     page.locator(".skip").evaluate("a => a.click()")
     expect(page.locator("#games")).to_be_focused()
     expect(page).to_have_url(BASE + "genre/action/")
@@ -662,6 +702,8 @@ def check_public_routes(browser):
     page.goto(BASE + "play/strada-passo-sera/", wait_until="commit")
     page.wait_for_url(lambda url: not url.startswith(BASE))
     expect(page.locator("body")).to_have_text("Mock destination")
+    # WebKit reports this during genre-rail refits; it is not an application exception.
+    errors = [error for error in errors if error != "ResizeObserver loop completed with undelivered notifications."]
     assert not errors, errors
     context.close()
     print("  Cinema destinations, genre reload, native links, detail themes, favorites and redirects passed")
@@ -691,6 +733,239 @@ def check_public_routes(browser):
     print("  No-JS category links, blocked theme script and failed storage writes passed")
 
 
+def check_genre_sort_catalog(browser):
+    """Genre pages must keep the active sort after the rest of the catalogue loads."""
+    context = browser.new_context(viewport={"width": 1366, "height": 844}, reduced_motion="reduce")
+    context.route("**/*", lambda route: route.continue_() if route.request.url.startswith(BASE) else route.abort())
+    context.add_init_script("localStorage.setItem('astra:star-invite', 'never')")
+    page = context.new_page()
+    home = context.new_page()
+
+    def catalog_slugs(target):
+        return target.locator("#catalog .game").evaluate_all("cards => cards.map(card => card.dataset.slug)")
+
+    def visible_slugs(target):
+        return target.locator(VISIBLE).evaluate_all("cards => cards.map(card => card.dataset.slug)")
+
+    def wait_for_catalog(target):
+        expect(target.locator("#catalog .game")).to_have_count(len(CATALOGUE))
+
+    def wait_for_history(target):
+        target.wait_for_function("history.state && history.state.collection")
+
+    def assert_sort(target, sort):
+        expect(target.locator("#sort")).to_have_value(sort)
+
+    def assert_deterministic_order(target, sort):
+        cards = target.locator("#catalog .game").evaluate_all("""nodes => nodes.map(card => ({
+            title: card.querySelector('h3').textContent,
+            popularity: Number(card.dataset.popularity)
+        }))""")
+        if sort == "popular":
+            ranks = [card["popularity"] for card in cards]
+            assert ranks == sorted(ranks), ranks[:12]
+            return
+        titles = [card["title"] for card in cards]
+        ordered = target.evaluate("""([titles, reverse]) => {
+            const byTitle = new Intl.Collator('en', { numeric: true, sensitivity: 'base' });
+            return titles.every((title, i) => !i || (reverse
+                ? byTitle.compare(titles[i - 1], title) >= 0
+                : byTitle.compare(titles[i - 1], title) <= 0));
+        }""", [titles, sort == "za"])
+        assert ordered, titles[:8]
+
+    def home_view(sort, genre="", term="", favorites=None):
+        home.goto(BASE)
+        if favorites:
+            home.evaluate("slugs => localStorage.setItem('astra:saved', JSON.stringify(slugs))", favorites)
+            home.reload()
+        home.select_option("#sort", sort)
+        if genre:
+            home.locator(f'.chip[data-genre="{genre}"]').click()
+        if term:
+            home.fill("#q", term)
+        if favorites:
+            home.click("#saved")
+            expect(home.locator("#section-title")).to_have_text("My Favorites")
+        return visible_slugs(home), catalog_slugs(home)
+
+    def featured_catalog():
+        home.goto(BASE)
+        home.select_option("#sort", "featured")
+        return catalog_slugs(home)
+
+    def assert_random_mixed(loaded, original, featured):
+        original_set = set(original)
+        newcomers = [slug for slug in loaded if slug not in original_set]
+        featured_newcomers = [slug for slug in featured if slug not in original_set]
+        assert newcomers, loaded[:8]
+        assert [slug for slug in loaded if slug in original_set] == original
+        assert newcomers != featured_newcomers
+        last_original = max(loaded.index(slug) for slug in original)
+        assert any(loaded.index(slug) < last_original for slug in newcomers)
+        assert loaded[:len(original)] != original
+
+    def assert_random_refresh(target, expected):
+        target.reload()
+        wait_for_catalog(target)
+        wait_for_history(target)
+        assert_sort(target, "random")
+        assert catalog_slugs(target) == expected
+
+    action_count = sum(game["genre"] == "Action" for game in CATALOGUE)
+    featured_order = featured_catalog()
+
+    for sort in ("az", "za", "popular", "random"):
+        home_visible, home_catalog = (None, None) if sort == "random" else home_view(sort)
+
+        page.goto(BASE + "genre/action/")
+        expect(page.locator("#catalog .game")).to_have_count(action_count)
+        page.select_option("#sort", sort)
+        assert_sort(page, sort)
+        genre_order = catalog_slugs(page)
+        genre_visible = visible_slugs(page)
+        if sort != "random":
+            assert_deterministic_order(page, sort)
+
+        page.locator('.chip[data-genre=""]').click()
+        wait_for_catalog(page)
+        wait_for_history(page)
+        assert_sort(page, sort)
+        loaded = catalog_slugs(page)
+        if sort == "random":
+            assert_random_mixed(loaded, genre_order, featured_order)
+            assert set(loaded) == {game["slug"] for game in CATALOGUE}
+            assert_random_refresh(page, loaded)
+        else:
+            assert_deterministic_order(page, sort)
+            assert loaded == home_catalog
+            assert visible_slugs(page) == home_visible
+        all_visible = visible_slugs(page)
+        page.go_back()
+        expect(page).to_have_url(BASE + "genre/action/")
+        wait_for_history(page)
+        assert_sort(page, sort)
+        assert visible_slugs(page) == genre_visible
+        page.go_forward()
+        wait_for_catalog(page)
+        wait_for_history(page)
+        assert_sort(page, sort)
+        assert visible_slugs(page) == all_visible
+        if sort == "random":
+            assert catalog_slugs(page) == loaded
+
+        page.goto(BASE + "genre/action/")
+        page.select_option("#sort", sort)
+        genre_visible = visible_slugs(page)
+        genre_order = catalog_slugs(page)
+        page.locator('.chip[data-genre="Racing & Driving"]').click()
+        wait_for_catalog(page)
+        wait_for_history(page)
+        expect(page.locator('.chip[aria-pressed=true]')).to_have_attribute("data-genre", "Racing & Driving")
+        assert_sort(page, sort)
+        loaded = catalog_slugs(page)
+        racing_visible = visible_slugs(page)
+        if sort == "random":
+            assert_random_mixed(loaded, genre_order, featured_order)
+            featured_racing = [slug for slug in featured_order
+                               if next(game["genre"] for game in CATALOGUE if game["slug"] == slug) == "Racing & Driving"]
+            assert racing_visible != featured_racing[:len(racing_visible)]
+            page.reload()
+            expect(page.locator('.chip[aria-pressed=true]')).to_have_attribute("data-genre", "Racing & Driving")
+            wait_for_history(page)
+            assert_sort(page, "random")
+            assert visible_slugs(page) == racing_visible
+        else:
+            assert_deterministic_order(page, sort)
+            expected_visible, expected_catalog = home_view(sort, genre="Racing & Driving")
+            assert loaded == expected_catalog
+            assert racing_visible == expected_visible
+        page.go_back()
+        expect(page).to_have_url(BASE + "genre/action/")
+        wait_for_history(page)
+        assert_sort(page, sort)
+        assert visible_slugs(page) == genre_visible
+        page.go_forward()
+        wait_for_catalog(page)
+        wait_for_history(page)
+        assert_sort(page, sort)
+        assert visible_slugs(page) == racing_visible
+
+        page.goto(BASE + "genre/action/")
+        page.select_option("#sort", sort)
+        genre_order = catalog_slugs(page)
+        page.fill("#q", "city")
+        wait_for_catalog(page)
+        wait_for_history(page)
+        assert_sort(page, sort)
+        loaded = catalog_slugs(page)
+        search_visible = visible_slugs(page)
+        assert search_visible
+        if sort == "random":
+            assert_random_mixed(loaded, genre_order, featured_order)
+            assert search_visible == [slug for slug in loaded if slug in set(search_visible)]
+            featured_search = home_view("featured", genre="Action", term="city")[0]
+            assert search_visible != featured_search
+            assert_random_refresh(page, loaded)
+        else:
+            assert_deterministic_order(page, sort)
+            expected_visible, expected_catalog = home_view(sort, genre="Action", term="city")
+            assert loaded == expected_catalog
+            assert search_visible == expected_visible
+        page.locator('.chip[data-genre=""]').click()
+        wait_for_catalog(page)
+        wait_for_history(page)
+        assert_sort(page, sort)
+        page.go_back()
+        wait_for_history(page)
+        expect(page.locator("#q")).to_have_value("city")
+        assert_sort(page, sort)
+        assert visible_slugs(page) == search_visible
+        page.go_forward()
+        wait_for_catalog(page)
+        wait_for_history(page)
+        expect(page.locator("#q")).to_have_value("city")
+        assert_sort(page, sort)
+
+        page.goto(BASE + "genre/action/")
+        saved_pair = visible_slugs(page)[:2]
+        for slug in saved_pair:
+            page.locator(f'#catalog [data-slug="{slug}"] .save').click()
+        page.select_option("#sort", sort)
+        genre_order = catalog_slugs(page)
+        page.click("#saved")
+        wait_for_catalog(page)
+        wait_for_history(page)
+        expect(page.locator("#section-title")).to_have_text("My Favorites")
+        assert_sort(page, sort)
+        loaded = catalog_slugs(page)
+        favorite_visible = visible_slugs(page)
+        assert set(favorite_visible) == set(saved_pair)
+        if sort == "random":
+            assert_random_mixed(loaded, genre_order, featured_order)
+            assert favorite_visible == [slug for slug in loaded if slug in set(saved_pair)]
+            assert_random_refresh(page, loaded)
+        else:
+            assert_deterministic_order(page, sort)
+            expected_visible, expected_catalog = home_view(sort, favorites=saved_pair)
+            assert loaded == expected_catalog
+            assert favorite_visible == expected_visible
+        page.go_back()
+        wait_for_history(page)
+        expect(page.locator("#section-title")).to_have_text("Game library")
+        assert_sort(page, sort)
+        page.go_forward()
+        wait_for_catalog(page)
+        wait_for_history(page)
+        expect(page.locator("#section-title")).to_have_text("My Favorites")
+        assert_sort(page, sort)
+        assert visible_slugs(page) == favorite_visible
+        page.evaluate("localStorage.removeItem('astra:saved')")
+
+    context.close()
+    print("  Genre sort order survives catalogue load, filters and history passed")
+
+
 if __name__ == "__main__":
     with sync_playwright() as driver:
         for name in sys.argv[1:] or ["chromium"]:
@@ -700,4 +975,5 @@ if __name__ == "__main__":
             check_star_invite(browser)
             exercise(browser)
             check_public_routes(browser)
+            check_genre_sort_catalog(browser)
             browser.close()

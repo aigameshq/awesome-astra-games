@@ -7,8 +7,7 @@
 
   function bindFeature(panel, slug) {
     const selector = `[data-slug="${CSS.escape(slug)}"]`;
-    const card = document.querySelector(`#catalog ${selector}`) ||
-      document.querySelector('#other-genres')?.content.querySelector(selector);
+    const card = document.querySelector(`#catalog ${selector}`);
     if (!card) return;
     const name = card.querySelector('h3').textContent;
     panel.setAttribute('aria-label', name);
@@ -52,7 +51,8 @@
   // each time we revisit one. Monday UTC starts a new week on page load.
   // Settle the five hidden slides before app.js binds artwork and favorites.
   const groups = JSON.parse(showcase.dataset.weekly || '[]');
-  if (groups.length) {
+  function bindWeekly() {
+    if (!groups.length) return;
     const week = Math.floor((Date.now() - Date.UTC(1970, 0, 5)) / 604800000);
     const rotating = panels.slice(1);
     const picks = new Set();
@@ -67,6 +67,8 @@
     const slugs = [...picks];
     rotating.forEach((panel, index) => bindFeature(panel, slugs[index]));
   }
+  bindWeekly();
+  document.addEventListener('catalogchange', bindWeekly);
 
   const slides = showcase.querySelector('.panels');
   const toggle = deck.querySelector('[data-autoplay]');

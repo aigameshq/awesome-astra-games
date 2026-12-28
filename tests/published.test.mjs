@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { displayGame } from '../scripts/facts.mjs';
 import { publicContacts } from '../scripts/contacts.mjs';
 import { rankGames } from '../scripts/ranking.mjs';
@@ -451,7 +451,10 @@ test('SEO assets, JSON-LD, descriptive alts, 404, _headers and the complete site
     assert.equal(gLd['@graph'][1].mainEntity.numberOfItems, inGenre.length);
     assert.ok(genreHtml.includes('data-home data-root="../../"'));
     assert.ok(genreHtml.includes('id="theme-toggle"') && genreHtml.includes('id="genre-template"'));
-    const catalog = genreHtml.split('<div id="catalog"')[1].split('<template id="other-genres">')[0];
+    assert.doesNotMatch(genreHtml, /id="other-genres"/);
+    assert.equal([...genreHtml.matchAll(/<article class="game /g)].length, inGenre.length);
+    assert.ok(statSync(file(`docs/genre/${gSlug}/index.html`)).size < 180_000);
+    const catalog = genreHtml.split('<div id="catalog"')[1].split('<div class="empty"')[0];
     const visible = [...catalog.matchAll(/<article class="game [^"]+" data-slug="([^"]+)"/g)].map(m => m[1]);
     assert.deepEqual(visible.slice().sort(), slugs(inGenre).sort());
     assert.deepEqual(gLd['@graph'][1].mainEntity.itemListElement.map(g => g.url), visible.map(slug => `${site}game/${slug}/`));
