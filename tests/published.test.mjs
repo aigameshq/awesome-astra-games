@@ -310,6 +310,7 @@ function weeklyIds(html) {
 }
 
 function checkArtwork(html) {
+  html = html.replaceAll('\\u003c', '<');
   const slides = covers(html, 'cinema');
   const stories = covers(html, 'press');
   assert.deepEqual(slugs(slides), [
@@ -406,8 +407,8 @@ test('SEO assets, JSON-LD, descriptive alts, 404, _headers and the complete site
   const homeMeta = extractMeta(home, 'index.html');
   canonicalTitles.add(homeMeta.pageTitle);
   canonicalDescs.add(homeMeta.pageDesc);
-  assert.ok(homeMeta.pageTitle.includes(`${games.length} AI Browser Games &amp; 3D Demos (GPT-6.3 &amp; GPT-6 Astra)`));
-  assert.ok(homeMeta.pageDesc.includes('vibe-coded') && homeMeta.pageDesc.includes('GPT-6.3 &amp; GPT-6 Astra'));
+  assert.ok(homeMeta.pageTitle.includes(`${games.length} AI Browser Games (GPT-6.3 &amp; GPT-6 Astra)`));
+  assert.ok(homeMeta.pageDesc.includes('vibe-coded') && homeMeta.pageDesc.includes('GPT-6.3 and GPT-6 Astra'));
   assert.ok(home.includes('3D WebGL and Three.js demos') && home.includes('some projects require an account or a download'));
   assert.ok(home.includes(`content="${site}og-cover.jpg?v=2"`));
   assert.ok(home.includes('<meta property="og:image:width" content="1280">'));
@@ -536,6 +537,69 @@ test('SEO assets, JSON-LD, descriptive alts, 404, _headers and the complete site
   assert.equal(locs[0], site);
   assert.equal(locs[1], site + 'contact/');
   assert.ok(locs.every(u => !u.includes('/play/')), 'sitemap.xml must exclude noindex /play/ pages');
+});
+
+test('canonical pages keep one h1, bounded titles and descriptions, and empty decorative alts', () => {
+  const decode = (value) => value
+    .replaceAll('&amp;', '&')
+    .replaceAll('&lt;', '<')
+    .replaceAll('&gt;', '>')
+    .replaceAll('&quot;', '"');
+  const h1Count = (html) => [...html.matchAll(/<h1\b/g)].length;
+  const meta = (html, label) => {
+    const title = decode(html.match(/<title>([^<]+)<\/title>/)?.[1] || '');
+    const description = decode(html.match(/<meta name="description" content="([^"]+)">/)?.[1] || '');
+    assert.ok(title && description, `Missing title/description on ${label}`);
+    return { title, description };
+  };
+  const decorative = [
+    /horizon(?:-mobile)?\.webp/,
+    /styles\/cloud\.webp/,
+    /styles\/(?:cinema|pixel|press|cloud)-preview\.webp/,
+  ];
+  const assertDecorativeAlts = (html, label) => {
+    const images = [...html.matchAll(/(?:\\u003c|<)img\b[^>]*>/g)].map(match => match[0]);
+    for (const image of images) {
+      if (!decorative.some(pattern => pattern.test(image))) continue;
+      assert.match(image, /\balt=""/, `${label} decorative image lost empty alt: ${image}`);
+    }
+  };
+  const forbidden = /Version unverified|Free AI Browser Games|no download/i;
+  const pages = [
+    ['docs/index.html', read('docs/index.html')],
+    ['docs/contact/index.html', read('docs/contact/index.html')],
+    ...readdirSync(file('docs/genre')).map(slug => [`docs/genre/${slug}/index.html`, read(`docs/genre/${slug}/index.html`)]),
+    ...games.map(game => [`docs/game/${game.slug}/index.html`, read(`docs/game/${game.slug}/index.html`)]),
+  ];
+  for (const [label, html] of pages) {
+    assert.equal(h1Count(html), 1, `${label} must contain exactly one <h1>`);
+  }
+
+  const home = read('docs/index.html');
+  const homeMeta = meta(home, 'index.html');
+  assert.ok(homeMeta.title.length < 70, `Homepage title is ${homeMeta.title.length} characters`);
+  assert.ok(homeMeta.description.length >= 100 && homeMeta.description.length <= 160,
+    `Homepage description is ${homeMeta.description.length} characters`);
+  assert.match(home, /including/);
+  assert.doesNotMatch(`${homeMeta.title}\n${homeMeta.description}`, forbidden);
+  assert.match(home, /<h1 class="sr">Awesome Astra Games/);
+  assertDecorativeAlts(home, 'index.html');
+
+  const genres = [...new Set(games.map(game => game.genre))];
+  const id = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  for (const genreName of genres) {
+    const slug = id(genreName);
+    const html = read(`docs/genre/${slug}/index.html`);
+    const genreMeta = meta(html, `genre/${slug}`);
+    assert.ok(genreMeta.title.length < 70, `${slug} title is ${genreMeta.title.length} characters`);
+    assert.ok(genreMeta.description.length >= 100 && genreMeta.description.length <= 160,
+      `${slug} description is ${genreMeta.description.length} characters`);
+    assert.match(genreMeta.description, /including/);
+    assert.doesNotMatch(`${genreMeta.title}\n${genreMeta.description}`, forbidden);
+    assert.doesNotMatch(html, /<h1 class="sr">/);
+    assert.match(html, /<div class="genre-intro"><h1>/);
+    assertDecorativeAlts(html, slug);
+  }
 });
 
 test('the IndexNow key file is published and kept by the bot commit', () => {

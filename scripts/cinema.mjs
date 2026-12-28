@@ -1,5 +1,5 @@
 // Keep play destinations, credits and the underlying card bookmarks in sync.
-export function cinema({ games, covers, asset, spotlight = [], esc, spotlightActions, icon, brand, nav, search, surprise, controls, switcher, star }) {
+export function cinema({ games, covers, asset, spotlight = [], esc, spotlightActions, icon, brand, nav, search, surprise, controls, switcher, star, genre }) {
   const ids = ['strada-passo-sera', 'rooftop-rush', 'reverb-hanging-orchard', 'whisker-bay', 'mecha-cloud-flight', 'solstice-lantern-drift'];
   const features = ids.map((slug) => games.find((g) => g.slug === slug)).filter((g) => g && (g.image || covers.has(g.slug)));
   // Keep the ranked order within each genre. Only send identifiers for the
@@ -36,7 +36,7 @@ export function cinema({ games, covers, asset, spotlight = [], esc, spotlightAct
 </div>
 </header>
 <main>
-  <h1 class="sr">Awesome Astra Games – ${games.length} AI Browser Games &amp; 3D Demos (GPT-6.3 &amp; GPT-6 Astra)</h1>
+  ${genre ? '' : `<h1 class="sr">Awesome Astra Games – ${games.length} AI Browser Games &amp; 3D Demos (GPT-6.3 &amp; GPT-6 Astra)</h1>`}
   ${panels ? `<section class="showcase" aria-label="Game spotlight" aria-roledescription="carousel" data-weekly="${weekly}">
     <div class="panels" aria-live="off">${panels}</div>
     ${features.length > 1 ? `<div class="wrap deck interactive">

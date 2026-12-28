@@ -10,7 +10,7 @@ const genres = {
   'Adventure & RPG': {
     heading: 'Adventure Games & RPGs',
     intro: 'Explore islands, face a mechanical giant at a snowy shrine or follow a story through a film set.',
-    seoTitle: 'AI Browser RPG & Adventure Games – GPT-6.3 Astra | Awesome Astra Games',
+    seoTitle: 'AI Browser RPG & Adventure Games: GPT-6.3 Astra | Awesome Astra Games',
     seoLead: (n) => `Explore ${n} AI browser RPGs and adventure games from the Astra community, including quests and worlds made with GPT-6.3 Astra.`,
   },
   'Racing & Driving': {
@@ -173,7 +173,7 @@ export function genreMetadata({ genreObj, SITE, id }) {
   const intro = entry?.intro ?? 'Browse game previews, creator credits and links to the original releases.';
   const title = entry?.seoTitle ?? `${heading} | Awesome Astra Games`;
   const description = entry?.seoLead
-    ? `${entry.seoLead(items.length)} ${intro}`
+    ? entry.seoLead(items.length)
     : `Browse ${items.length} ${name.toLowerCase()} titles. ${intro}`;
   const canonical = `${SITE}genre/${id(name)}/`;
   const schema = {
