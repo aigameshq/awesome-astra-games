@@ -3,13 +3,13 @@
 # <a href="https://awesomeastra.games/"><img src=".github/previews/cinema-banner.jpg" alt="Awesome Astra Games" width="100%"></a>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Games and demos](https://img.shields.io/badge/Games%20and%20demos-373-6366f1?style=flat-square)
+![Games and demos](https://img.shields.io/badge/Games%20and%20demos-378-6366f1?style=flat-square)
 ![Genres](https://img.shields.io/badge/Genres-12-10b981?style=flat-square)
-![Game previews](https://img.shields.io/badge/Game%20previews-371-f59e0b?style=flat-square)
+![Game previews](https://img.shields.io/badge/Game%20previews-376-f59e0b?style=flat-square)
 [![Code license MIT](https://img.shields.io/badge/Code-MIT-2563eb?style=flat-square)](LICENSE)
 [![Catalogue license CC BY 4.0](https://img.shields.io/badge/Catalogue-CC%20BY%204.0-047857?style=flat-square)](LICENSE-CONTENT.md)
 
-**Explore 373 AI browser games, 3D WebGL demos and vibe-coded projects across 12 genres from the Astra community, including games made with OpenAI’s [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) and [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra).**
+**Explore 378 AI browser games, 3D WebGL demos and vibe-coded projects across 12 genres from the Astra community, including games made with OpenAI’s [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) and [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra).**
 
 Check the game details for platform requirements. Some projects need an account or a download.
 
@@ -63,8 +63,8 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 </tr>
 </table>
 
-- **Discover games.** Cinema opens with a rotating selection from [371 panoramas](ARTWORK.md#cinema-panoramas). Pick a genre or use **Shuffle** to explore your filtered results.
-- **Find a match.** Filter by controls for [116 games with documented inputs](data/play-info.json). Sort by **Popular** to compare [public activity on X and YC](CURATION.md).
+- **Discover games.** Cinema opens with a rotating selection from [376 panoramas](ARTWORK.md#cinema-panoramas). Pick a genre or use **Shuffle** to explore your filtered results.
+- **Find a match.** Filter by controls for [121 games with documented inputs](data/play-info.json). Sort by **Popular** to compare [public activity on X and YC](CURATION.md).
 - **Keep a shortlist.** Select the heart to save a game in **My Favorites** on this browser. Star this repository on GitHub to find the directory again.
 
 ## Contents
@@ -72,11 +72,11 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 <table>
 <tr>
 <td width="50%"><a href="#racing--driving">Racing &amp; driving</a> · 68</td>
-<td width="50%"><a href="#arcade--casual">Arcade &amp; casual</a> · 43</td>
+<td width="50%"><a href="#arcade--casual">Arcade &amp; casual</a> · 44</td>
 </tr>
 <tr>
+<td width="50%"><a href="#simulation">Simulation</a> · 43</td>
 <td width="50%"><a href="#action">Action</a> · 42</td>
-<td width="50%"><a href="#simulation">Simulation</a> · 41</td>
 </tr>
 <tr>
 <td width="50%"><a href="#exploration">Exploration</a> · 40</td>
@@ -87,12 +87,12 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 <td width="50%"><a href="#puzzle--board">Puzzle &amp; board</a> · 27</td>
 </tr>
 <tr>
-<td width="50%"><a href="#sports">Sports</a> · 21</td>
+<td width="50%"><a href="#sports">Sports</a> · 22</td>
 <td width="50%"><a href="#flight--space">Flight &amp; space</a> · 12</td>
 </tr>
 <tr>
 <td width="50%"><a href="#horror">Horror</a> · 10</td>
-<td width="50%"><a href="#strategy">Strategy</a> · 8</td>
+<td width="50%"><a href="#strategy">Strategy</a> · 9</td>
 </tr>
 </table>
 
@@ -192,6 +192,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Purrsuit](https://purrsuit.danieldafoe.com/) - Explore a neighborhood and pet as many cats as you can in two minutes, solo or in matches. By [Daniel R. Dafoe](https://x.com/danieldafoe), GPT-6.3 Astra ([maker post](https://x.com/danieldafoe/status/2133366305134940610)).
 - [Pixel Pop](https://pixel-pop.pages.dev/) - Join a red robot in a pixel-art game with a Chinese interface and a portrait layout. By [forecho](https://x.com/forecho), GPT-6.3 Astra ([maker post](https://x.com/forecho/status/2132374972471603281)).
 - [Pelican Run](https://pelicanrun.pages.dev/) - Endless 3D game where a pelican escapes a lab by riding a bicycle. By [曼达洛人](https://x.com/MacArray), GPT-6.3 Astra ([maker post](https://x.com/MacArray/status/2131737379740496167)).
+- [TOUGH CROWD](https://tough-crowd-demo.madebymax1m.chatgpt.site/) - Ride a unicycle through circus courses and land jumps onto a moving Ferris wheel. The first four levels are free in the browser. By [MAX1M](https://x.com/MadeByMax1m), GPT-6.3 Astra ([maker post](https://x.com/MadeByMax1m/status/2137703605658345944)).
 - [YetiRun: The Decoy](https://rupay.dev/yetirun) - Endless runner through the Himalayas as a yeti, jumping, sliding and collecting coins to lead a photographer astray. By Rajan Shrestha, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/yetirun-the-decoy-96)).
 - [Christmas Wrap Dash](https://great-wrap-rush-christmas-eve.promisingcaribou4.chatgpt.site/) - Wrap gifts against a 60-second clock on Christmas Eve, folding paper around awkward presents such as a traffic cone. By [Brie](https://x.com/briechong), GPT-6.3 Astra ([maker post](https://x.com/briechong/status/2135955123494891577)).
 - [Riff Riot](https://riff-riot-iota.vercel.app/) - Rhythm game with five lanes and three original tracks, played in one-minute sets for the crowd. By [Donsie](https://x.com/The_Donsie), GPT-6.3 Astra ([maker post](https://x.com/The_Donsie/status/2132741053513908643)).
@@ -218,6 +219,54 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Overtime Express](https://overtime-hazel-three.vercel.app/) - Make deliveries through a neon city, dashing across gaps between stretches of highway. By Vidit Patankar, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/overtime-express-gy)).
 
 [↑ Back to genres](#contents) · [View Arcade & casual in the gallery](https://awesomeastra.games/genre/arcade-and-casual/)
+
+## Simulation
+
+- [Whisker Bay](https://play.blcnyy.dev/whisker-bay) - Race across rooftops, swim and meet other cats as an orange tabby in a seaside village. By [BLCNYY](https://x.com/BLCNYY), GPT-6.3 Astra ([maker post](https://x.com/BLCNYY/status/2131511491702518091)).
+- [Vertical](https://vertical-tower-rpn.rpn24.chatgpt.site/) - Build a 3D skyscraper, collect rent, manage elevators and keep tenants happy as day turns to night. By [Roberto Nickson](https://x.com/rpnickson), GPT-6.3 Astra ([maker post](https://x.com/rpnickson/status/2131504090370970072)).
+- [渔光群岛](https://yuguang-islands.pages.dev/) - Cast a line from your boat and try to catch different fish in six island waters. By [摸鱼局长](https://x.com/Jason23818126), GPT-6.3 Astra ([maker post](https://x.com/Jason23818126/status/2131924566218006818)).
+- [Katun 1876](https://katun.bogosavljevic.me/) - Tend a flock and build a family farm through the seasons in 1876 Montenegro. By Stevan Bogosavljević, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/katun-1876-gs)).
+- [Northwind](https://gleblapkovsky.com/northwind/) - Sail a real-time 3D boat across an open sea through sunrise, daylight, sunset and storms. By Gleb Lapkovsky, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/northwind-ev)).
+- [Price Sticker: After Hours](https://price-sticker-after-hours.vercel.app/) - First-person game of exploring a closed secondhand store and peeling price stickers off sixty objects. By [sean pennino](https://x.com/seanpennino), Version unverified ([maker post](https://x.com/seanpennino/status/2133960542436143522)).
+- [Cloud Sheep Classic](https://hxflyer.github.io/cloud-sheep/) - Turn clouds into sheep, style their wool and earn hearts by petting your flock. By 翔 黄, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/cloud-sheep-classic-jh)).
+- [Holly Jolly North Pole](https://ronmillar.com/hollyjolly) - Build a miniature Christmas railway through a snowy village, switch tracks and throw snowballs. By Ron Millar, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/holly-jolly-north-pole-kids-can-send-a-letter-to-santa-claus-cr)).
+- [Sunwind · Aurelia](https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/) - Cycle through sunflower fields in Aurelia Valley, following dirt paths past a lake, windmills and a floating castle. By [Token Gremlin](https://x.com/TokenGremlin), GPT-6.3 Astra ([maker post](https://x.com/TokenGremlin/status/2131553197080576035)).
+- [San Francisco Parking Simulator](https://katherinebernstein.github.io/san-francisco-parking-simulator/) - Circle Washington Square hunting for a space while decoding four signs on one pole. By Katherine Bernstein, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/san-francisco-parking-simulator-gh)).
+- [Pet the Cat](https://petthecat-game.vercel.app/share) - Wander a meadow at golden hour and pet the cats or let them come to you. By [@seanpennino](https://x.com/seanpennino), Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/pet-the-cat-i5)).
+- [Charlottesville Roam](https://charlottesvillesimulator.com/) - Walk the University of Virginia Lawn and Grounds, save postcards and complete 19 campus missions. By [Lance Esposito](https://x.com/mlanceesposito), Version unverified ([maker post](https://x.com/mlanceesposito/status/2136915870891004385)).
+- [Bayline](https://baylinesim.com/) - Drive a cable car, take the controls of a BART train or captain a ferry on San Francisco Bay. By Jesse Palmer, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/bayline-a3)).
+- [Crystal Garden · 宝石の種](https://crystal-garden.thrivingreindeer8.chatgpt.site/) - Choose one of six seeds and tend a crystal for seven days on a small floating island, collecting specimens for the garden catalogue. By [Hami](https://x.com/hami_photo), GPT-6.3 Astra ([maker post](https://x.com/hami_photo/status/2135654251393392805)).
+- [Trader Life](https://trader-life-studio.scalygem256.chatgpt.site/) - Start with 10,000 virtual USDT, trade on your phone or computer and manage daily expenses. By [Bybit 马丁](https://x.com/BybitMartin), GPT-6.3 Astra ([maker post](https://x.com/BybitMartin/status/2132387306220777654)).
+- [Voyage Log](https://voyagelog.org/en) - Sail a 3D boat out of Shenzhen, avoid reefs, collect delivery orders and fish at port. By chubiao huang, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/voyage-log-k5)).
+- [WARDEN](https://warden.medifyhelp.com/) - Clinical examination simulator for practising bedside skills and OSCE-style assessments. By Ahmed Afzal, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/warden-the-clinical-experience-h8)).
+- [Pixtown](https://pixtown.asfarlab.fun) - Build a pixel-art town and watch its residents live, work and commute as the city grows. By [Asfar Sadewa](https://x.com/ashthepeasant), GPT-6.3 Astra ([maker post](https://x.com/ashthepeasant/status/2131587217126547506)).
+- [Little Acre](https://little-acre-orbit.dimillian.chatgpt.site/) - Drive a ride-on mower around a tiny planet and cut the lawn. A playable take on the quoted tiny-planet mowing concept. By [Thomas Ricouard](https://x.com/Dimillian), GPT-6.3 Astra ([maker post](https://x.com/Dimillian/status/2137883236172800044)).
+- [Mars Mobility](https://mobility.martianlabs.cc/) - Walk a Mars hangar, inspect three purpose-built vehicles and drive them across Arcadia Planitia. Play on a desktop browser with a mouse and keyboard. By [Martian](https://x.com/martianprompts), GPT-6.3 Astra ([maker post](https://x.com/martianprompts/status/2137640998914367966)).
+- [Rock Bottom](https://rock-bottom-quarry.acoustichibiscus4.chatgpt.site/) - Incremental game where you run a one-person quarry and build up its output over time. By [PokeBench](https://x.com/PokeBenchTV), GPT-6.3 Astra ([maker post](https://x.com/PokeBenchTV/status/2131880235645964698)).
+- [Turf War](https://vheissu.github.io/turfwar/) - Mow suburban lawns on a ride-on mower across Battle Royale, Competitive Mowing, Free Roam, Mowercross and Destruction modes. By [Dwayne](https://x.com/CtrlAltDwayne), GPT-6.3 Astra ([maker post](https://x.com/CtrlAltDwayne/status/2135705416864837731)).
+- [Sweep SF](https://sweepsf.nicolas.dev/) - Drive a Public Works truck around 3D San Francisco, clearing street-cleaning reports from the city's real 311 data. By Nicolas Grenié, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/sweep-sf-b9)).
+- [Lake Evolution](https://lake-evolution-kit26.sparklingnashi64.chatgpt.site/) - Collect pairs of orbs to grow from a goldfish into a lake monster. By [Crypto Kit](https://x.com/KittaKitka), GPT-6.3 Astra ([maker post](https://x.com/KittaKitka/status/2133246837834281128)).
+- [Pelagos](https://pelagos.zcw44.com/) - Choose a landing site on the seabed, establish a colony and power it with tidal energy. By [zcw](https://x.com/zwb44), GPT-6.3 Astra ([maker post](https://x.com/zwb44/status/2131778634713080109)).
+- [Night Shift](https://nightshift.curovana.com/) - Care for a patient struggling to breathe during a night shift in intensive care. By Mihir Sharma, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/night-shift-f7)).
+- [Gali Gali](https://gali-gali-market.vercel.app/) - Dodge crowds and collect rupees as you ride through the market lanes of Chandni Chowk in Old Delhi. By [Dennison](https://x.com/DennisonBertram), GPT-6.3 Astra ([maker post](https://x.com/DennisonBertram/status/2131773351743926700)).
+- [Manifest](https://ktc.rfne.org/) - Work as a bike messenger in 2008 New York, riding a fixed-gear bicycle from Brooklyn into Manhattan. By Hann Leitasa, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/manifest-e6)).
+- [Upstream · The Salmon Run](https://upstream-sockeye.vercel.app/) - Swim upstream as a sockeye salmon on a run where 1,000 fish set off and only 13 make it home. By [Charles Zuo](https://x.com/CharlesLeft), GPT-6.3 Astra ([maker post](https://x.com/CharlesLeft/status/2135077540939329977)).
+- [Slime Lab](https://playslimelab.com/) - Stretch, mix and decorate slime to make treats such as blueberry toast and rainbow cake. By P N, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/slime-lab-lb)).
+- [Grand Startup Larper: San Francisco](https://grandstartuplarper.com/) - Third-person open-world satire where a wannabe startup founder grows followers and stretches funding across San Francisco. By Agustin Suarez, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/grand-startup-larper-san-francisco-9d)).
+- [Mandato](https://mandato.g4oscloud.com/?jornada=b) - Business simulation where you run a company month by month and hit a target before cash runs out. By [Joao Vitor](https://x.com/joaovitor2763), GPT-6.3 Astra ([maker post](https://x.com/joaovitor2763/status/2132619805899297096)).
+- [RigSim](https://rigsim.vgplabs.com/) - Gather components from four stations and follow a checklist to assemble a PC at a 3D workbench. By Kausthub Jadhav, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/rigsim-jx)).
+- [Sea Worthy](https://sea-worthy-marina.moistjewel16.chatgpt.site/) - Fishing business game with 80 Florida Keys fish species, several fishing methods, boat upgrades and a fish market. By [Mike Pellehgreenoh](https://x.com/Django445), GPT-6.3 Astra ([maker post](https://x.com/Django445/status/2132559300065157348)).
+- [The Usual](https://tubegate.raimond.dev/) - Hop on a train in London and emerge in Berlin or New York, travelling solo or with friends. By Raimond Lume, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/tubegate-ad)).
+- [Paris Metro Driver](https://www.aigameshare.com/games/paris-metro-driver?play=1&mode=fullscreen) - Drive or ride sixteen Paris Metro lines in 3D, plan transfers and brake accurately in a four-stop challenge. By [Nil Ni](https://x.com/_nilni), GPT-6.3 Astra ([maker post](https://x.com/_nilni/status/2131881125442420767)).
+- [VibeSail](https://vibesail.com/) - 3D sailing simulator with daily races, several cities to sail through and a tutorial on trimming sails. By Nicola Manzini, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/vibesail-ba)).
+- [What if? A Founder Game](https://askthew.com/whatifgame) - Use a million dollars to build a profitable robotics company in six years. By Yezhisai M, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/what-if-a-founder-game-he)).
+- [Cat Home Simulator](https://dthree.me/cat-home-simulator/) - Roll a little robot through a house to find and pet 16 cats as they play and nap. By David Caccavella, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/cat-home-simulator-9a)).
+- [远海 Yuanhai](https://yuanghai-ocean-voyage.curvedfolio19.chatgpt.site/) - Pilot a fishing boat through the waves off a mountainous coast. By [joey](https://x.com/tiantangmunaiyi), GPT-6.3 Astra ([maker post](https://x.com/tiantangmunaiyi/status/2132664955388240208)).
+- [Grind District](https://grinddistrict.app/) - Web3 learning game with short lessons, practice using play money and an in-game CV to build. By Zahra Usman, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/grind-district-dm)).
+- [Clover River Highlands 8](https://clover-river.adorableclematis2.chatgpt.site/) - Drive a riding mower through a series of stages or design your own field. By mUrat sor, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/clover-river-highlands-8-ig)).
+- [Rink Life](https://vyrld.com/w/rink-life) - First-person ice rink management game with resurfacing, moving nets, booking and concession orders. A free VYRLD account is required to play. By [Jake Boyles](https://x.com/JakeBoyles), Version unverified ([maker post](https://x.com/JakeBoyles/status/2096983366327226501)).
+
+[↑ Back to genres](#contents) · [View Simulation in the gallery](https://awesomeastra.games/genre/simulation/)
 
 ## Action
 
@@ -265,52 +314,6 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Shade Verse](https://shade-verse.vercel.app/) - Swing between towers on webs above a neon city and its waterfront bridge. By Shifat Masud, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/shade-verse-ci)).
 
 [↑ Back to genres](#contents) · [View Action in the gallery](https://awesomeastra.games/genre/action/)
-
-## Simulation
-
-- [Whisker Bay](https://play.blcnyy.dev/whisker-bay) - Race across rooftops, swim and meet other cats as an orange tabby in a seaside village. By [BLCNYY](https://x.com/BLCNYY), GPT-6.3 Astra ([maker post](https://x.com/BLCNYY/status/2131511491702518091)).
-- [Vertical](https://vertical-tower-rpn.rpn24.chatgpt.site/) - Build a 3D skyscraper, collect rent, manage elevators and keep tenants happy as day turns to night. By [Roberto Nickson](https://x.com/rpnickson), GPT-6.3 Astra ([maker post](https://x.com/rpnickson/status/2131504090370970072)).
-- [渔光群岛](https://yuguang-islands.pages.dev/) - Cast a line from your boat and try to catch different fish in six island waters. By [摸鱼局长](https://x.com/Jason23818126), GPT-6.3 Astra ([maker post](https://x.com/Jason23818126/status/2131924566218006818)).
-- [Katun 1876](https://katun.bogosavljevic.me/) - Tend a flock and build a family farm through the seasons in 1876 Montenegro. By Stevan Bogosavljević, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/katun-1876-gs)).
-- [Northwind](https://gleblapkovsky.com/northwind/) - Sail a real-time 3D boat across an open sea through sunrise, daylight, sunset and storms. By Gleb Lapkovsky, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/northwind-ev)).
-- [Price Sticker: After Hours](https://price-sticker-after-hours.vercel.app/) - First-person game of exploring a closed secondhand store and peeling price stickers off sixty objects. By [sean pennino](https://x.com/seanpennino), Version unverified ([maker post](https://x.com/seanpennino/status/2133960542436143522)).
-- [Cloud Sheep Classic](https://hxflyer.github.io/cloud-sheep/) - Turn clouds into sheep, style their wool and earn hearts by petting your flock. By 翔 黄, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/cloud-sheep-classic-jh)).
-- [Holly Jolly North Pole](https://ronmillar.com/hollyjolly) - Build a miniature Christmas railway through a snowy village, switch tracks and throw snowballs. By Ron Millar, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/holly-jolly-north-pole-kids-can-send-a-letter-to-santa-claus-cr)).
-- [Sunwind · Aurelia](https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/) - Cycle through sunflower fields in Aurelia Valley, following dirt paths past a lake, windmills and a floating castle. By [Token Gremlin](https://x.com/TokenGremlin), GPT-6.3 Astra ([maker post](https://x.com/TokenGremlin/status/2131553197080576035)).
-- [San Francisco Parking Simulator](https://katherinebernstein.github.io/san-francisco-parking-simulator/) - Circle Washington Square hunting for a space while decoding four signs on one pole. By Katherine Bernstein, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/san-francisco-parking-simulator-gh)).
-- [Pet the Cat](https://petthecat-game.vercel.app/share) - Wander a meadow at golden hour and pet the cats or let them come to you. By [@seanpennino](https://x.com/seanpennino), Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/pet-the-cat-i5)).
-- [Charlottesville Roam](https://charlottesvillesimulator.com/) - Walk the University of Virginia Lawn and Grounds, save postcards and complete 19 campus missions. By [Lance Esposito](https://x.com/mlanceesposito), Version unverified ([maker post](https://x.com/mlanceesposito/status/2136915870891004385)).
-- [Bayline](https://baylinesim.com/) - Drive a cable car, take the controls of a BART train or captain a ferry on San Francisco Bay. By Jesse Palmer, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/bayline-a3)).
-- [Crystal Garden · 宝石の種](https://crystal-garden.thrivingreindeer8.chatgpt.site/) - Choose one of six seeds and tend a crystal for seven days on a small floating island, collecting specimens for the garden catalogue. By [Hami](https://x.com/hami_photo), GPT-6.3 Astra ([maker post](https://x.com/hami_photo/status/2135654251393392805)).
-- [Trader Life](https://trader-life-studio.scalygem256.chatgpt.site/) - Start with 10,000 virtual USDT, trade on your phone or computer and manage daily expenses. By [Bybit 马丁](https://x.com/BybitMartin), GPT-6.3 Astra ([maker post](https://x.com/BybitMartin/status/2132387306220777654)).
-- [Voyage Log](https://voyagelog.org/en) - Sail a 3D boat out of Shenzhen, avoid reefs, collect delivery orders and fish at port. By chubiao huang, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/voyage-log-k5)).
-- [WARDEN](https://warden.medifyhelp.com/) - Clinical examination simulator for practising bedside skills and OSCE-style assessments. By Ahmed Afzal, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/warden-the-clinical-experience-h8)).
-- [Pixtown](https://pixtown.asfarlab.fun) - Build a pixel-art town and watch its residents live, work and commute as the city grows. By [Asfar Sadewa](https://x.com/ashthepeasant), GPT-6.3 Astra ([maker post](https://x.com/ashthepeasant/status/2131587217126547506)).
-- [Rock Bottom](https://rock-bottom-quarry.acoustichibiscus4.chatgpt.site/) - Incremental game where you run a one-person quarry and build up its output over time. By [PokeBench](https://x.com/PokeBenchTV), GPT-6.3 Astra ([maker post](https://x.com/PokeBenchTV/status/2131880235645964698)).
-- [Turf War](https://vheissu.github.io/turfwar/) - Mow suburban lawns on a ride-on mower across Battle Royale, Competitive Mowing, Free Roam, Mowercross and Destruction modes. By [Dwayne](https://x.com/CtrlAltDwayne), GPT-6.3 Astra ([maker post](https://x.com/CtrlAltDwayne/status/2135705416864837731)).
-- [Sweep SF](https://sweepsf.nicolas.dev/) - Drive a Public Works truck around 3D San Francisco, clearing street-cleaning reports from the city's real 311 data. By Nicolas Grenié, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/sweep-sf-b9)).
-- [Lake Evolution](https://lake-evolution-kit26.sparklingnashi64.chatgpt.site/) - Collect pairs of orbs to grow from a goldfish into a lake monster. By [Crypto Kit](https://x.com/KittaKitka), GPT-6.3 Astra ([maker post](https://x.com/KittaKitka/status/2133246837834281128)).
-- [Pelagos](https://pelagos.zcw44.com/) - Choose a landing site on the seabed, establish a colony and power it with tidal energy. By [zcw](https://x.com/zwb44), GPT-6.3 Astra ([maker post](https://x.com/zwb44/status/2131778634713080109)).
-- [Night Shift](https://nightshift.curovana.com/) - Care for a patient struggling to breathe during a night shift in intensive care. By Mihir Sharma, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/night-shift-f7)).
-- [Gali Gali](https://gali-gali-market.vercel.app/) - Dodge crowds and collect rupees as you ride through the market lanes of Chandni Chowk in Old Delhi. By [Dennison](https://x.com/DennisonBertram), GPT-6.3 Astra ([maker post](https://x.com/DennisonBertram/status/2131773351743926700)).
-- [Manifest](https://ktc.rfne.org/) - Work as a bike messenger in 2008 New York, riding a fixed-gear bicycle from Brooklyn into Manhattan. By Hann Leitasa, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/manifest-e6)).
-- [Upstream · The Salmon Run](https://upstream-sockeye.vercel.app/) - Swim upstream as a sockeye salmon on a run where 1,000 fish set off and only 13 make it home. By [Charles Zuo](https://x.com/CharlesLeft), GPT-6.3 Astra ([maker post](https://x.com/CharlesLeft/status/2135077540939329977)).
-- [Slime Lab](https://playslimelab.com/) - Stretch, mix and decorate slime to make treats such as blueberry toast and rainbow cake. By P N, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/slime-lab-lb)).
-- [Grand Startup Larper: San Francisco](https://grandstartuplarper.com/) - Third-person open-world satire where a wannabe startup founder grows followers and stretches funding across San Francisco. By Agustin Suarez, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/grand-startup-larper-san-francisco-9d)).
-- [Mandato](https://mandato.g4oscloud.com/?jornada=b) - Business simulation where you run a company month by month and hit a target before cash runs out. By [Joao Vitor](https://x.com/joaovitor2763), GPT-6.3 Astra ([maker post](https://x.com/joaovitor2763/status/2132619805899297096)).
-- [RigSim](https://rigsim.vgplabs.com/) - Gather components from four stations and follow a checklist to assemble a PC at a 3D workbench. By Kausthub Jadhav, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/rigsim-jx)).
-- [Sea Worthy](https://sea-worthy-marina.moistjewel16.chatgpt.site/) - Fishing business game with 80 Florida Keys fish species, several fishing methods, boat upgrades and a fish market. By [Mike Pellehgreenoh](https://x.com/Django445), GPT-6.3 Astra ([maker post](https://x.com/Django445/status/2132559300065157348)).
-- [The Usual](https://tubegate.raimond.dev/) - Hop on a train in London and emerge in Berlin or New York, travelling solo or with friends. By Raimond Lume, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/tubegate-ad)).
-- [Paris Metro Driver](https://www.aigameshare.com/games/paris-metro-driver?play=1&mode=fullscreen) - Drive or ride sixteen Paris Metro lines in 3D, plan transfers and brake accurately in a four-stop challenge. By [Nil Ni](https://x.com/_nilni), GPT-6.3 Astra ([maker post](https://x.com/_nilni/status/2131881125442420767)).
-- [VibeSail](https://vibesail.com/) - 3D sailing simulator with daily races, several cities to sail through and a tutorial on trimming sails. By Nicola Manzini, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/vibesail-ba)).
-- [What if? A Founder Game](https://askthew.com/whatifgame) - Use a million dollars to build a profitable robotics company in six years. By Yezhisai M, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/what-if-a-founder-game-he)).
-- [Cat Home Simulator](https://dthree.me/cat-home-simulator/) - Roll a little robot through a house to find and pet 16 cats as they play and nap. By David Caccavella, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/cat-home-simulator-9a)).
-- [远海 Yuanhai](https://yuanghai-ocean-voyage.curvedfolio19.chatgpt.site/) - Pilot a fishing boat through the waves off a mountainous coast. By [joey](https://x.com/tiantangmunaiyi), GPT-6.3 Astra ([maker post](https://x.com/tiantangmunaiyi/status/2132664955388240208)).
-- [Grind District](https://grinddistrict.app/) - Web3 learning game with short lessons, practice using play money and an in-game CV to build. By Zahra Usman, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/grind-district-dm)).
-- [Clover River Highlands 8](https://clover-river.adorableclematis2.chatgpt.site/) - Drive a riding mower through a series of stages or design your own field. By mUrat sor, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/clover-river-highlands-8-ig)).
-- [Rink Life](https://vyrld.com/w/rink-life) - First-person ice rink management game with resurfacing, moving nets, booking and concession orders. A free VYRLD account is required to play. By [Jake Boyles](https://x.com/JakeBoyles), Version unverified ([maker post](https://x.com/JakeBoyles/status/2096983366327226501)).
-
-[↑ Back to genres](#contents) · [View Simulation in the gallery](https://awesomeastra.games/genre/simulation/)
 
 ## Exploration
 
@@ -475,6 +478,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Match Point](https://chuanren.me/tennis?lang=en) - Chase the ball, charge your shots and win a seven-point tennis tiebreak. By Chuan Ren, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/match-point-fi)).
 - [Pond Archer](https://dock-or-crash.pages.dev/ep78) - Archery game where you adjust for wind direction to hit the bullseye. By [ちょびっツ](https://x.com/Chobits_____), GPT-6.3 Astra ([maker post](https://x.com/Chobits_____/status/2132706251159310567)).
 - [Apex Court](https://apex-court.brandontroberts.chatgpt.site/) - 3D basketball game with one-on-one play, a three-point contest and a free play mode. By [Brandon Roberts](https://x.com/brandontroberts), GPT-6.3 Astra ([maker post](https://x.com/brandontroberts/status/2131530332562149711)).
+- [Back Nine Country Club](https://backnine.cc/) - Play all 18 holes of Alpine Links solo or with friends, swinging with real-time physics and optional motion controls. By [Dwayne](https://x.com/dwaynexcrawford), GPT-6.3 Astra ([maker post](https://x.com/dwaynexcrawford/status/2137720210472014325)).
 - [Powder Hound](https://powderhound.radiantbay2.chatgpt.site) - Outrace an avalanche down an alpine slope, tackle a slalom course or practise spins in free ride mode. By [Ege](https://x.com/egeberkina), GPT-6.3 Astra ([maker post](https://x.com/egeberkina/status/2133264343282413905)).
 - [Petit Goal](https://petitgoal.lndev.me/) - Play three-on-three street football against a friend or the computer. By Leonel NGOYA, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/petit-goal-io)).
 - [Sk8r Capys](https://creditunionfruitfly.github.io/skatercapys/) - Learn the basics in skate school, then try career mode or a free skate session. By Michael Colson, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/sk8r-capys-cs)).
@@ -525,6 +529,7 @@ Choose a preview to open the gallery in that theme. You can switch themes withou
 - [Age of Vibe Coders](https://linuskon.github.io/earthworks-rts/) - Real-time strategy demo where you lead the Franks or English, build a town and defend your hall. By [Linus Konetschnig](https://x.com/Linus_K_AI), GPT-6.3 Astra ([maker post](https://x.com/Linus_K_AI/status/2132961487602040982)).
 - [Mil Hojas](https://m4ndingo.github.io/games/mil-hojas/) - Lead Lúa down three lanes, break through the towers and destroy the Crimson Mage’s heart in a solo duel. By [mndg](https://x.com/m_ndingo), GPT-6.3 Astra ([maker post](https://x.com/m_ndingo/status/2133151072961138699)).
 - [Contested Order: Europe](https://contested-order-europe.vercel.app/) - Real-time strategy game where you pick a European country and move troops across the map. By [Aaron Watson](https://x.com/AaronWatson59), GPT-6.3 Astra ([maker post](https://x.com/AaronWatson59/status/2133335337782935796)).
+- [Battlandia](https://battlandia.vercel.app/) - Drop in, loot ability cards, then duel rivals and steal an ability from the loser. By [Alec Polsley](https://x.com/talk2alec), GPT-6.3 Astra ([maker post](https://x.com/talk2alec/status/2137907965332234593)).
 - [Chronicle of Conquest](https://chronicleofconquest.com/) - Turn-based 4X strategy game where you lead one of six civilizations from ancient to future times. By [Matt Popovich](https://x.com/mpopv), GPT-6.3 Astra ([maker post](https://x.com/mpopv/status/2132564316478177399)).
 - [Retro War](https://arcade.ronkiehn.dev/retro-war) - Build an army, break through gates and hold off a zombie horde for a daily high score. By [rawn](https://x.com/reallyrawn), GPT-6.3 Astra ([maker post](https://x.com/reallyrawn/status/2133385782601937381)).
 - [Vesper](https://lego.worldengine.space/W07) - Play blackjack or three-card poker against a mechanical dealer and explore how its moving parts work. By Lukáš Tencer, Version unverified ([YC Astra Games listing](https://astra-games.ycombinator.com/g/vesper-ko)).
@@ -555,7 +560,7 @@ GitHub issues are public. For private requests, [contact us by email](https://aw
 
 ## Sources and maintenance
 
-The latest link check was on **2026-12-28**. Each entry links to a creator post, a YC listing or the game's own page. Model versions reflect published claims. Entries without a confirmed version are marked “Version unverified”. See [catalogue checks](CURATION.md#catalogue-checks) for what we verified and [artwork credits](ARTWORK.md) for image sources and font licenses.
+The latest link check was on **2026-12-29**. Each entry links to a creator post, a YC listing or the game's own page. Model versions reflect published claims. Entries without a confirmed version are marked “Version unverified”. See [catalogue checks](CURATION.md#catalogue-checks) for what we verified and [artwork credits](ARTWORK.md) for image sources and font licenses.
 
 ### Local preview & build
 

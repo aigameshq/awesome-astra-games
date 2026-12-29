@@ -1030,5 +1030,49 @@
     ],
     "evidence": "The page says to drag to orbit and scroll to zoom. Orbit controls also listen for arrow keys, pointer drag and touch.",
     "useReference": true
+  },
+  "back-nine-country-club": {
+    "inputs": [
+      "Keyboard",
+      "Mouse",
+      "Touch",
+      "Gamepad"
+    ],
+    "evidence": "The hole HUD lists Space or mouse drag to swing. The clubhouse menu supports keyboard navigation, and the maker post describes motion-control swinging.",
+    "useReference": true
+  },
+  "little-acre": {
+    "inputs": [
+      "Keyboard",
+      "Mouse",
+      "Touch"
+    ],
+    "evidence": "The start screen lists W A S D to drive, mouse or drag to look, and Space for the blades. Touch play uses on-screen steer and drive controls.",
+    "useReference": true
+  },
+  "tough-crowd": {
+    "inputs": [
+      "Keyboard",
+      "Touch",
+      "Gamepad"
+    ],
+    "evidence": "The game uses pedal, steer and jump inputs, with keyboard, gamepad and touch slide controls. On-screen prompts include pedal and jump together, and tap to jump without pedaling.",
+    "useReference": true
+  },
+  "battlandia": {
+    "inputs": [
+      "Touch",
+      "Mouse"
+    ],
+    "evidence": "The match HUD says to drag to move and tap cards. The drop screen says to tap a card to land nearby.",
+    "useReference": true
+  },
+  "mars-mobility": {
+    "inputs": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "evidence": "The start screen requires a desktop keyboard and mouse. It lists W A S D to walk or drive, mouse drag to look, E to operate a vehicle, and Space to brake and park.",
+    "useReference": true
   }
 }

@@ -1,0 +1,12 @@
+battlandia candidate frames
+
+candidate-01.png  #1 0:04  source f005.png  1080x1920
+candidate-02.png  #2 0:05  source f006.png  1080x1920
+candidate-03.png  #3 0:09  source f010.png  1080x1920
+candidate-04.png  #4 0:08  source f009.png  1080x1920
+candidate-05.png  #5 0:10  source f011.png  1080x1920
+candidate-06.png  #6 0:13  source f014.png  1080x1920
+candidate-07.png  #7 0:16  source f017.png  1080x1920
+candidate-08.png  #8 0:18  source f019.png  1080x1920
+candidate-09.png  #9 0:15  source f016.png  1080x1920
+candidate-10.png  #10 0:25  source f026.png  1080x1920
