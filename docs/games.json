@@ -17,10 +17,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 53,
+  "likes": 58,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-23T01:26:21Z"
+  "metrics_retrieved": "2026-12-30T01:22:22Z"
  },
  {
   "slug": "tilt-grand-prix",
@@ -40,10 +40,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 96,
+  "likes": 98,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:11Z"
+  "metrics_retrieved": "2026-12-30T01:21:23Z"
  },
  {
   "slug": "vesper",
@@ -63,10 +63,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 51,
+  "likes": 53,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:30Z"
+  "metrics_retrieved": "2026-12-30T01:22:45Z"
  },
  {
   "slug": "skim-cp",
@@ -86,10 +86,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 92,
+  "likes": 94,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:02Z"
+  "metrics_retrieved": "2026-12-30T01:22:17Z"
  },
  {
   "slug": "voyage-log",
@@ -109,10 +109,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 66,
+  "likes": 68,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:32Z"
+  "metrics_retrieved": "2026-12-30T01:22:48Z"
  },
  {
   "slug": "rigsim",
@@ -135,7 +135,7 @@
   "likes": 47,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:51Z"
+  "metrics_retrieved": "2026-12-30T01:22:04Z"
  },
  {
   "slug": "billionaire-kart",
@@ -155,10 +155,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 56,
+  "likes": 57,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:17Z"
+  "metrics_retrieved": "2026-12-30T01:20:26Z"
  },
  {
   "slug": "skybound",
@@ -181,7 +181,7 @@
   "likes": 14,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:04Z"
+  "metrics_retrieved": "2026-12-30T01:22:18Z"
  },
  {
   "slug": "skyhoop",
@@ -201,10 +201,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 91,
+  "likes": 95,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:06Z"
+  "metrics_retrieved": "2026-12-30T01:22:19Z"
  },
  {
   "slug": "ev-loong-electric-racing",
@@ -227,7 +227,7 @@
   "likes": 47,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:47Z"
+  "metrics_retrieved": "2026-12-30T01:20:57Z"
  },
  {
   "slug": "cloud-sheep-classic",
@@ -247,10 +247,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 79,
+  "likes": 82,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:27Z"
+  "metrics_retrieved": "2026-12-30T01:20:36Z"
  },
  {
   "slug": "ember-line",
@@ -270,10 +270,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 90,
+  "likes": 91,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:43Z"
+  "metrics_retrieved": "2026-12-30T01:20:53Z"
  },
  {
   "slug": "agent-of-somebody",
@@ -293,10 +293,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/agent-of-somebody.webp",
-  "likes": 78,
+  "likes": 84,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:02Z"
+  "metrics_retrieved": "2026-12-30T01:20:07Z"
  },
  {
   "slug": "dont-open-me",
@@ -362,10 +362,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 54,
+  "likes": 55,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:45Z"
+  "metrics_retrieved": "2026-12-30T01:20:56Z"
  },
  {
   "slug": "rollaps",
@@ -388,7 +388,7 @@
   "likes": 17,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:53Z"
+  "metrics_retrieved": "2026-12-30T01:22:07Z"
  },
  {
   "slug": "petit-goal",
@@ -407,10 +407,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 85,
+  "likes": 89,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:42Z"
+  "metrics_retrieved": "2026-12-30T01:21:55Z"
  },
  {
   "slug": "four-balloons-one-peak",
@@ -430,10 +430,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/four-balloons-one-peak.webp",
-  "likes": 77,
+  "likes": 81,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:56Z"
+  "metrics_retrieved": "2026-12-30T01:21:07Z"
  },
  {
   "slug": "need-for-hesi",
@@ -453,10 +453,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 61,
+  "likes": 63,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:28Z"
+  "metrics_retrieved": "2026-12-30T01:21:40Z"
  },
  {
   "slug": "clover-river-highlands-8",
@@ -476,10 +476,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 53,
+  "likes": 54,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:28Z"
+  "metrics_retrieved": "2026-12-30T01:20:38Z"
  },
  {
   "slug": "dead-current",
@@ -499,10 +499,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 116,
+  "likes": 120,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:32Z"
+  "metrics_retrieved": "2026-12-30T01:20:42Z"
  },
  {
   "slug": "four-balloons",
@@ -525,7 +525,7 @@
   "likes": 59,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:54Z"
+  "metrics_retrieved": "2026-12-30T01:21:05Z"
  },
  {
   "slug": "pet-the-cat",
@@ -545,10 +545,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 108,
+  "likes": 112,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:40Z"
+  "metrics_retrieved": "2026-12-30T01:21:54Z"
  },
  {
   "slug": "street3",
@@ -568,10 +568,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 77,
+  "likes": 80,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:12Z"
+  "metrics_retrieved": "2026-12-30T01:22:26Z"
  },
  {
   "slug": "fairway",
@@ -591,10 +591,10 @@
   "schemaType": "VideoGame",
   "accessNote": "Use a phone as your golf club. You can pair it with a larger screen.",
   "launchLabel": "Play now",
-  "likes": 29,
+  "likes": 30,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:51Z"
+  "metrics_retrieved": "2026-12-30T01:21:01Z"
  },
  {
   "slug": "zeroth-world-compute-heist",
@@ -637,10 +637,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 87,
+  "likes": 89,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:00Z"
+  "metrics_retrieved": "2026-12-30T01:22:14Z"
  },
  {
   "slug": "night-session",
@@ -660,10 +660,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 86,
+  "likes": 88,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:29Z"
+  "metrics_retrieved": "2026-12-30T01:21:42Z"
  },
  {
   "slug": "blackout-nyc",
@@ -683,10 +683,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 71,
+  "likes": 73,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:20Z"
+  "metrics_retrieved": "2026-12-30T01:20:28Z"
  },
  {
   "slug": "one-feather",
@@ -706,10 +706,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/one-feather.webp",
-  "likes": 63,
+  "likes": 65,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:35Z"
+  "metrics_retrieved": "2026-12-30T01:21:48Z"
  },
  {
   "slug": "pelara-genesis-sun-gate",
@@ -729,10 +729,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 63,
+  "likes": 64,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:38Z"
+  "metrics_retrieved": "2026-12-30T01:21:51Z"
  },
  {
   "slug": "slipstream",
@@ -752,10 +752,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 123,
+  "likes": 129,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:10Z"
+  "metrics_retrieved": "2026-12-30T01:22:23Z"
  },
  {
   "slug": "hidden-leaf-the-shinobi-chronicles",
@@ -775,10 +775,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 82,
+  "likes": 84,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:06Z"
+  "metrics_retrieved": "2026-12-30T01:21:17Z"
  },
  {
   "slug": "price-sticker-after-hours",
@@ -799,9 +799,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 27,
-  "views": 8173,
+  "views": 8178,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:54Z"
+  "metrics_retrieved": "2026-12-30T01:23:52Z"
  },
  {
   "slug": "what-if-a-founder-game",
@@ -821,10 +821,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 18,
+  "likes": 19,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:36Z"
+  "metrics_retrieved": "2026-12-30T01:22:52Z"
  },
  {
   "slug": "chuzo40",
@@ -844,10 +844,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 53,
+  "likes": 56,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:26Z"
+  "metrics_retrieved": "2026-12-30T01:20:35Z"
  },
  {
   "slug": "bind",
@@ -890,10 +890,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/warden.webp",
-  "likes": 66,
+  "likes": 68,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:35Z"
+  "metrics_retrieved": "2026-12-30T01:22:51Z"
  },
  {
   "slug": "tank-battle",
@@ -916,7 +916,7 @@
   "likes": 56,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:18Z"
+  "metrics_retrieved": "2026-12-30T01:22:33Z"
  },
  {
   "slug": "overtime-express",
@@ -936,10 +936,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 46,
+  "likes": 47,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:36Z"
+  "metrics_retrieved": "2026-12-30T01:21:49Z"
  },
  {
   "slug": "midnight-sweep",
@@ -962,7 +962,7 @@
   "likes": 73,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:24Z"
+  "metrics_retrieved": "2026-12-30T01:21:36Z"
  },
  {
   "slug": "bridge-e-oo",
@@ -982,10 +982,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 236,
+  "likes": 248,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:22Z"
+  "metrics_retrieved": "2026-12-30T01:20:31Z"
  },
  {
   "slug": "unreal-racing",
@@ -1008,7 +1008,7 @@
   "likes": 18,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:27Z"
+  "metrics_retrieved": "2026-12-30T01:22:42Z"
  },
  {
   "slug": "katun-1876",
@@ -1028,10 +1028,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 91,
+  "likes": 93,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:12Z"
+  "metrics_retrieved": "2026-12-30T01:21:24Z"
  },
  {
   "slug": "sunskip-flight-of-the-sky-dragon",
@@ -1051,10 +1051,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 89,
+  "likes": 92,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:16Z"
+  "metrics_retrieved": "2026-12-30T01:22:30Z"
  },
  {
   "slug": "top-heavy",
@@ -1077,7 +1077,7 @@
   "likes": 45,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:23Z"
+  "metrics_retrieved": "2026-12-30T01:22:38Z"
  },
  {
   "slug": "san-francisco-parking-simulator",
@@ -1097,10 +1097,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/san-francisco-parking-simulator.webp",
-  "likes": 172,
+  "likes": 175,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:56Z"
+  "metrics_retrieved": "2026-12-30T01:22:10Z"
  },
  {
   "slug": "jewel-city",
@@ -1123,7 +1123,7 @@
   "likes": 63,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:10Z"
+  "metrics_retrieved": "2026-12-30T01:21:21Z"
  },
  {
   "slug": "dracarys",
@@ -1143,10 +1143,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 63,
+  "likes": 67,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:38Z"
+  "metrics_retrieved": "2026-12-30T01:20:48Z"
  },
  {
   "slug": "maples-world",
@@ -1166,10 +1166,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 70,
+  "likes": 74,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:17Z"
+  "metrics_retrieved": "2026-12-30T01:21:29Z"
  },
  {
   "slug": "formula-drip",
@@ -1189,10 +1189,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 205,
+  "likes": 213,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:53Z"
+  "metrics_retrieved": "2026-12-30T01:21:04Z"
  },
  {
   "slug": "eagles-descent",
@@ -1215,7 +1215,7 @@
   "likes": 17,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:40Z"
+  "metrics_retrieved": "2026-12-30T01:20:50Z"
  },
  {
   "slug": "still-ashore-dead-channel",
@@ -1235,10 +1235,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 70,
+  "likes": 74,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:11Z"
+  "metrics_retrieved": "2026-12-30T01:22:25Z"
  },
  {
   "slug": "angkot-balap",
@@ -1258,10 +1258,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 85,
+  "likes": 88,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:05Z"
+  "metrics_retrieved": "2026-12-30T01:20:11Z"
  },
  {
   "slug": "drift-one-life",
@@ -1281,10 +1281,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 52,
+  "likes": 54,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:39Z"
+  "metrics_retrieved": "2026-12-30T01:20:49Z"
  },
  {
   "slug": "rurigawa",
@@ -1307,7 +1307,7 @@
   "likes": 78,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:54Z"
+  "metrics_retrieved": "2026-12-30T01:22:09Z"
  },
  {
   "slug": "plant-factory",
@@ -1327,10 +1327,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 62,
+  "likes": 65,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:43Z"
+  "metrics_retrieved": "2026-12-30T01:21:56Z"
  },
  {
   "slug": "match-point",
@@ -1353,7 +1353,7 @@
   "likes": 75,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:19Z"
+  "metrics_retrieved": "2026-12-30T01:21:31Z"
  },
  {
   "slug": "alpine-rush",
@@ -1373,10 +1373,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 91,
+  "likes": 94,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:03Z"
+  "metrics_retrieved": "2026-12-30T01:20:09Z"
  },
  {
   "slug": "moonblade",
@@ -1396,10 +1396,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 88,
+  "likes": 89,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:25Z"
+  "metrics_retrieved": "2026-12-30T01:21:37Z"
  },
  {
   "slug": "explore-1675-lahore",
@@ -1419,10 +1419,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 75,
+  "likes": 77,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:48Z"
+  "metrics_retrieved": "2026-12-30T01:20:58Z"
  },
  {
   "slug": "night-shift",
@@ -1465,10 +1465,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/moonwake-the-last-christmas.webp",
-  "likes": 81,
+  "likes": 83,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:26Z"
+  "metrics_retrieved": "2026-12-30T01:21:39Z"
  },
  {
   "slug": "christmas-delivery",
@@ -1488,10 +1488,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 62,
+  "likes": 64,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:25Z"
+  "metrics_retrieved": "2026-12-30T01:20:34Z"
  },
  {
   "slug": "northwind",
@@ -1514,7 +1514,7 @@
   "likes": 74,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:31Z"
+  "metrics_retrieved": "2026-12-30T01:21:44Z"
  },
  {
   "slug": "egg-gambit",
@@ -1537,7 +1537,7 @@
   "likes": 17,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:41Z"
+  "metrics_retrieved": "2026-12-30T01:20:52Z"
  },
  {
   "slug": "touge-kirimine-pass",
@@ -1557,10 +1557,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/touge-kirimine-pass.webp",
-  "likes": 84,
+  "likes": 85,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:25Z"
+  "metrics_retrieved": "2026-12-30T01:22:39Z"
  },
  {
   "slug": "the-long-way-home",
@@ -1583,7 +1583,7 @@
   "likes": 17,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:22Z"
+  "metrics_retrieved": "2026-12-30T01:22:37Z"
  },
  {
   "slug": "bay-run-san-francisco",
@@ -1603,10 +1603,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 57,
+  "likes": 62,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:13Z"
+  "metrics_retrieved": "2026-12-30T01:20:22Z"
  },
  {
   "slug": "destroy-the-death-star",
@@ -1626,10 +1626,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 86,
+  "likes": 89,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:34Z"
+  "metrics_retrieved": "2026-12-30T01:20:44Z"
  },
  {
   "slug": "revracers",
@@ -1649,10 +1649,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 75,
+  "likes": 77,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:49Z"
+  "metrics_retrieved": "2026-12-30T01:22:03Z"
  },
  {
   "slug": "the-last-shogun",
@@ -1672,10 +1672,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/the-last-shogun.webp",
-  "likes": 81,
+  "likes": 86,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:21Z"
+  "metrics_retrieved": "2026-12-30T01:22:35Z"
  },
  {
   "slug": "manifest",
@@ -1695,10 +1695,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 55,
+  "likes": 56,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:16Z"
+  "metrics_retrieved": "2026-12-30T01:21:28Z"
  },
  {
   "slug": "yule-grove",
@@ -1718,10 +1718,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 52,
+  "likes": 53,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:39Z"
+  "metrics_retrieved": "2026-12-30T01:22:55Z"
  },
  {
   "slug": "santas-rooftop-rush",
@@ -1741,10 +1741,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/santas-rooftop-rush.webp",
-  "likes": 69,
+  "likes": 71,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:57Z"
+  "metrics_retrieved": "2026-12-30T01:22:11Z"
  },
  {
   "slug": "aera-orbital-lift",
@@ -1764,10 +1764,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/aera-orbital-lift.webp",
-  "likes": 79,
+  "likes": 84,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:00Z"
+  "metrics_retrieved": "2026-12-30T01:20:05Z"
  },
  {
   "slug": "ocpaddler-game",
@@ -1787,10 +1787,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 58,
+  "likes": 60,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:33Z"
+  "metrics_retrieved": "2026-12-30T01:21:46Z"
  },
  {
   "slug": "polygon-shooter-skybreak",
@@ -1813,7 +1813,7 @@
   "likes": 47,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:44Z"
+  "metrics_retrieved": "2026-12-30T01:21:58Z"
  },
  {
   "slug": "king-of-the-valley",
@@ -1836,7 +1836,7 @@
   "likes": 19,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:14Z"
+  "metrics_retrieved": "2026-12-30T01:21:25Z"
  },
  {
   "slug": "grind-district",
@@ -1859,7 +1859,7 @@
   "likes": 15,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:03Z"
+  "metrics_retrieved": "2026-12-30T01:21:15Z"
  },
  {
   "slug": "gravix",
@@ -1879,10 +1879,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 99,
+  "likes": 104,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:02Z"
+  "metrics_retrieved": "2026-12-30T01:21:13Z"
  },
  {
   "slug": "midnight-pocha",
@@ -1928,7 +1928,7 @@
   "likes": 48,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:01Z"
+  "metrics_retrieved": "2026-12-30T01:22:15Z"
  },
  {
   "slug": "holly-jolly-north-pole",
@@ -1948,10 +1948,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 67,
+  "likes": 68,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:07Z"
+  "metrics_retrieved": "2026-12-30T01:21:19Z"
  },
  {
   "slug": "sundive",
@@ -1974,7 +1974,7 @@
   "likes": 31,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:13Z"
+  "metrics_retrieved": "2026-12-30T01:22:27Z"
  },
  {
   "slug": "geo-slash",
@@ -1997,7 +1997,7 @@
   "likes": 11,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:00Z"
+  "metrics_retrieved": "2026-12-30T01:21:11Z"
  },
  {
   "slug": "shade-verse",
@@ -2020,7 +2020,7 @@
   "likes": 5,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:58Z"
+  "metrics_retrieved": "2026-12-30T01:22:13Z"
  },
  {
   "slug": "apex-padel-vr",
@@ -2040,10 +2040,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 91,
+  "likes": 96,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:07Z"
+  "metrics_retrieved": "2026-12-30T01:20:13Z"
  },
  {
   "slug": "endcyclist",
@@ -2063,10 +2063,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/endcyclist.webp",
-  "likes": 16,
+  "likes": 17,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:44Z"
+  "metrics_retrieved": "2026-12-30T01:20:54Z"
  },
  {
   "slug": "purrsuit",
@@ -2089,7 +2089,7 @@
   "likes": 25,
   "views": 2407,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:08Z"
+  "metrics_retrieved": "2026-12-30T01:22:36Z"
  },
  {
   "slug": "apex-rush",
@@ -2109,10 +2109,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/apex-rush.webp",
-  "likes": 55,
+  "likes": 57,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:10Z"
+  "metrics_retrieved": "2026-12-30T01:20:17Z"
  },
  {
   "slug": "apex-free-drive",
@@ -2132,10 +2132,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 59,
+  "likes": 62,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:06Z"
+  "metrics_retrieved": "2026-12-30T01:20:12Z"
  },
  {
   "slug": "asterwind-online",
@@ -2155,10 +2155,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 77,
+  "likes": 79,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:12Z"
+  "metrics_retrieved": "2026-12-30T01:20:20Z"
  },
  {
   "slug": "lanternwake",
@@ -2201,10 +2201,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 52,
+  "likes": 55,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:15Z"
+  "metrics_retrieved": "2026-12-30T01:21:27Z"
  },
  {
   "slug": "vibesail",
@@ -2224,10 +2224,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 22,
+  "likes": 23,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:31Z"
+  "metrics_retrieved": "2026-12-30T01:22:47Z"
  },
  {
   "slug": "sweep-sf",
@@ -2247,10 +2247,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 59,
+  "likes": 62,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:17Z"
+  "metrics_retrieved": "2026-12-30T01:22:31Z"
  },
  {
   "slug": "apex-palmer-racing-simulator",
@@ -2270,10 +2270,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 56,
+  "likes": 58,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:08Z"
+  "metrics_retrieved": "2026-12-30T01:20:15Z"
  },
  {
   "slug": "gta380",
@@ -2296,7 +2296,7 @@
   "likes": 5,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:05Z"
+  "metrics_retrieved": "2026-12-30T01:21:16Z"
  },
  {
   "slug": "tidefall-letters-from-haven",
@@ -2339,10 +2339,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 61,
+  "likes": 63,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:20Z"
+  "metrics_retrieved": "2026-12-30T01:21:32Z"
  },
  {
   "slug": "baycrush",
@@ -2362,10 +2362,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 78,
+  "likes": 79,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:15Z"
+  "metrics_retrieved": "2026-12-30T01:20:23Z"
  },
  {
   "slug": "roadster-stunt-arena",
@@ -2385,10 +2385,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 16,
+  "likes": 17,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:52Z"
+  "metrics_retrieved": "2026-12-30T01:22:06Z"
  },
  {
   "slug": "crowd-crush",
@@ -2408,10 +2408,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 52,
+  "likes": 54,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:31Z"
+  "metrics_retrieved": "2026-12-30T01:20:41Z"
  },
  {
   "slug": "reverb-hanging-orchard",
@@ -2431,10 +2431,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 78,
+  "likes": 80,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:48Z"
+  "metrics_retrieved": "2026-12-30T01:22:02Z"
  },
  {
   "slug": "tubegate",
@@ -2457,7 +2457,7 @@
   "likes": 40,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:26Z"
+  "metrics_retrieved": "2026-12-30T01:22:41Z"
  },
  {
   "slug": "fragbyte",
@@ -2480,7 +2480,7 @@
   "likes": 15,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:58Z"
+  "metrics_retrieved": "2026-12-30T01:21:10Z"
  },
  {
   "slug": "faceoff",
@@ -2503,7 +2503,7 @@
   "likes": 75,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:49Z"
+  "metrics_retrieved": "2026-12-30T01:21:00Z"
  },
  {
   "slug": "bayline",
@@ -2523,10 +2523,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 55,
+  "likes": 57,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:16Z"
+  "metrics_retrieved": "2026-12-30T01:20:24Z"
  },
  {
   "slug": "sunset-rush",
@@ -2549,7 +2549,7 @@
   "likes": 53,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:15Z"
+  "metrics_retrieved": "2026-12-30T01:22:29Z"
  },
  {
   "slug": "blackpool-after-dark",
@@ -2595,7 +2595,7 @@
   "likes": 20,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:35Z"
+  "metrics_retrieved": "2026-12-30T01:20:45Z"
  },
  {
   "slug": "skypunk",
@@ -2615,10 +2615,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/skypunk.webp",
-  "likes": 76,
+  "likes": 81,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:07Z"
+  "metrics_retrieved": "2026-12-30T01:22:21Z"
  },
  {
   "slug": "itih-sa",
@@ -2661,10 +2661,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 47,
+  "likes": 49,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:22Z"
+  "metrics_retrieved": "2026-12-30T01:21:35Z"
  },
  {
   "slug": "fps",
@@ -2684,10 +2684,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 82,
+  "likes": 86,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:57Z"
+  "metrics_retrieved": "2026-12-30T01:21:08Z"
  },
  {
   "slug": "rainwire-the-green-line",
@@ -2707,10 +2707,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 79,
+  "likes": 80,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:47Z"
+  "metrics_retrieved": "2026-12-30T01:22:00Z"
  },
  {
   "slug": "grand-startup-larper-san-francisco",
@@ -2756,7 +2756,7 @@
   "likes": 79,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:30Z"
+  "metrics_retrieved": "2026-12-30T01:20:39Z"
  },
  {
   "slug": "cat-home-simulator",
@@ -2779,7 +2779,7 @@
   "likes": 76,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:23Z"
+  "metrics_retrieved": "2026-12-30T01:20:32Z"
  },
  {
   "slug": "university-simulator",
@@ -2802,7 +2802,7 @@
   "likes": 31,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:39Z"
+  "metrics_retrieved": "2026-12-30T01:21:52Z"
  },
  {
   "slug": "itachi-shadow-of-the-leaf",
@@ -2845,10 +2845,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/yetirun-the-decoy.webp",
-  "likes": 62,
+  "likes": 65,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:37Z"
+  "metrics_retrieved": "2026-12-30T01:22:53Z"
  },
  {
   "slug": "wakefire",
@@ -2867,10 +2867,10 @@
   "schemaType": "VideoGame",
   "accessNote": "Early access. Tracks, riders and weapons may change.",
   "launchLabel": "Play now",
-  "likes": 64,
+  "likes": 65,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:34Z"
+  "metrics_retrieved": "2026-12-30T01:22:49Z"
  },
  {
   "slug": "ash-in-shibuya",
@@ -2914,9 +2914,9 @@
   "launchLabel": "Play now",
   "image": "previews/vesper-mechanical-beast-rider.webp",
   "likes": 651,
-  "views": 53141,
+  "views": 53223,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:39Z"
+  "metrics_retrieved": "2026-12-30T01:23:41Z"
  },
  {
   "slug": "final-boss",
@@ -2936,10 +2936,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/final-boss.webp",
-  "likes": 166,
+  "likes": 169,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:04:52Z"
+  "metrics_retrieved": "2026-12-30T01:21:03Z"
  },
  {
   "slug": "the-general-from-france",
@@ -2959,10 +2959,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 214,
+  "likes": 222,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:20Z"
+  "metrics_retrieved": "2026-12-30T01:22:34Z"
  },
  {
   "slug": "office-printer",
@@ -2982,10 +2982,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 213,
+  "likes": 223,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:05:34Z"
+  "metrics_retrieved": "2026-12-30T01:21:47Z"
  },
  {
   "slug": "until-the-sun-sets-twice",
@@ -3005,10 +3005,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/until-the-sun-sets-twice.webp",
-  "likes": 150,
+  "likes": 156,
   "views": null,
   "metrics_source": "yc",
-  "metrics_retrieved": "2026-12-29T02:06:28Z"
+  "metrics_retrieved": "2026-12-30T01:22:43Z"
  },
  {
   "slug": "strada-passo-sera",
@@ -3029,9 +3029,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 957,
-  "views": 69773,
+  "views": 69840,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:33Z"
+  "metrics_retrieved": "2026-12-30T01:21:23Z"
  },
  {
   "slug": "aftershock",
@@ -3051,10 +3051,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/aftershock.webp",
-  "likes": 822,
-  "views": 283417,
+  "likes": 821,
+  "views": 283500,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:10Z"
+  "metrics_retrieved": "2026-12-30T01:23:22Z"
  },
  {
   "slug": "whisker-bay",
@@ -3074,10 +3074,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 218,
-  "views": 17591,
+  "likes": 219,
+  "views": 17617,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:27Z"
+  "metrics_retrieved": "2026-12-30T01:20:22Z"
  },
  {
   "slug": "black-rain-requiem",
@@ -3097,10 +3097,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/black-rain-requiem.webp",
-  "likes": 8833,
-  "views": 2056774,
+  "likes": 8830,
+  "views": 2057676,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:17Z"
+  "metrics_retrieved": "2026-12-30T01:21:57Z"
  },
  {
   "slug": "sky-circuit",
@@ -3144,9 +3144,9 @@
   "launchLabel": "Play now",
   "image": "previews/jozi-rush.webp",
   "likes": 1,
-  "views": 142,
+  "views": 143,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:03Z"
+  "metrics_retrieved": "2026-12-30T01:24:01Z"
  },
  {
   "slug": "pixtown",
@@ -3167,9 +3167,9 @@
   "launchLabel": "Play now",
   "image": "previews/pixtown.webp",
   "likes": 9,
-  "views": 2872,
+  "views": 2873,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:52Z"
+  "metrics_retrieved": "2026-12-30T01:22:24Z"
  },
  {
   "slug": "hollow-wake-2-0",
@@ -3212,10 +3212,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/shuto-edenfall.webp",
-  "likes": 8309,
-  "views": 2145806,
+  "likes": 8305,
+  "views": 2147465,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:20Z"
+  "metrics_retrieved": "2026-12-30T01:21:59Z"
  },
  {
   "slug": "swing-city",
@@ -3235,10 +3235,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/swing-city.webp",
-  "likes": 5726,
-  "views": 4416704,
+  "likes": 5727,
+  "views": 4417589,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:17Z"
+  "metrics_retrieved": "2026-12-30T01:22:43Z"
  },
  {
   "slug": "veyra-the-singing-isles",
@@ -3261,7 +3261,7 @@
   "likes": 2,
   "views": 197,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:47Z"
+  "metrics_retrieved": "2026-12-30T01:23:46Z"
  },
  {
   "slug": "six-shot-sheriff",
@@ -3282,9 +3282,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 53,
-  "views": 4098,
+  "views": 4099,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:01Z"
+  "metrics_retrieved": "2026-12-30T01:22:31Z"
  },
  {
   "slug": "game",
@@ -3305,9 +3305,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 34,
-  "views": 4207,
+  "views": 4215,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:55Z"
+  "metrics_retrieved": "2026-12-30T01:21:40Z"
  },
  {
   "slug": "starcream",
@@ -3328,9 +3328,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 4,
-  "views": 212,
+  "views": 216,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:09Z"
+  "metrics_retrieved": "2026-12-30T01:22:37Z"
  },
  {
   "slug": "skytide-abyss",
@@ -3351,9 +3351,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 1,
-  "views": 123,
+  "views": 124,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:12Z"
+  "metrics_retrieved": "2026-12-30T01:20:11Z"
  },
  {
   "slug": "the-last-escape",
@@ -3374,9 +3374,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 19,
-  "views": 736,
+  "views": 743,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:54Z"
+  "metrics_retrieved": "2026-12-30T01:23:10Z"
  },
  {
   "slug": "windup-bay",
@@ -3397,9 +3397,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 226,
-  "views": 14677,
+  "views": 14681,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:01Z"
+  "metrics_retrieved": "2026-12-30T01:20:53Z"
  },
  {
   "slug": "shibuya-afterglow",
@@ -3420,9 +3420,9 @@
   "launchLabel": "Play now",
   "image": "previews/shibuya-afterglow.webp",
   "likes": 1285,
-  "views": 184244,
+  "views": 184820,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:11Z"
+  "metrics_retrieved": "2026-12-30T01:21:52Z"
  },
  {
   "slug": "baroviastra",
@@ -3442,10 +3442,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/baroviastra.webp",
-  "likes": 1720,
-  "views": 80354,
+  "likes": 1719,
+  "views": 80390,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:05Z"
+  "metrics_retrieved": "2026-12-30T01:24:03Z"
  },
  {
   "slug": "mecha-cloud-flight",
@@ -3465,10 +3465,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 1214,
-  "views": 215773,
+  "likes": 1215,
+  "views": 216007,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:33Z"
+  "metrics_retrieved": "2026-12-30T01:23:37Z"
  },
  {
   "slug": "slow-lane",
@@ -3489,9 +3489,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 15,
-  "views": 923,
+  "views": 928,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:40Z"
+  "metrics_retrieved": "2026-12-30T01:23:42Z"
  },
  {
   "slug": "gali-gali-market",
@@ -3514,7 +3514,7 @@
   "likes": 5,
   "views": 855,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:00Z"
+  "metrics_retrieved": "2026-12-30T01:20:52Z"
  },
  {
   "slug": "great-tomorrow-astrocade",
@@ -3535,9 +3535,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 26,
-  "views": 2026,
+  "views": 2032,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:27Z"
+  "metrics_retrieved": "2026-12-30T01:22:05Z"
  },
  {
   "slug": "bajamar",
@@ -3558,9 +3558,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 44,
-  "views": 12636,
+  "views": 12642,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:27Z"
+  "metrics_retrieved": "2026-12-30T01:21:19Z"
  },
  {
   "slug": "eclipse-tokyo-afterglow",
@@ -3581,9 +3581,9 @@
   "launchLabel": "Play now",
   "image": "previews/eclipse-tokyo-afterglow.webp",
   "likes": 13,
-  "views": 3318,
+  "views": 3329,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:55Z"
+  "metrics_retrieved": "2026-12-30T01:23:54Z"
  },
  {
   "slug": "oboro-town",
@@ -3604,9 +3604,9 @@
   "launchLabel": "Play now",
   "image": "previews/oboro-town.webp",
   "likes": 687,
-  "views": 124700,
+  "views": 124800,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:11Z"
+  "metrics_retrieved": "2026-12-30T01:21:03Z"
  },
  {
   "slug": "pixel-pop",
@@ -3629,7 +3629,7 @@
   "likes": 11,
   "views": 7619,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:27Z"
+  "metrics_retrieved": "2026-12-30T01:22:50Z"
  },
  {
   "slug": "still",
@@ -3650,9 +3650,9 @@
   "accessNote": "Windows download (about 970 MB). The creator used Claude Code for this release and Astra for a separate prototype.",
   "launchLabel": "View download",
   "likes": 9,
-  "views": 1095,
+  "views": 1101,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:03Z"
+  "metrics_retrieved": "2026-12-30T01:22:33Z"
  },
  {
   "slug": "riftfall-the-last-beacon",
@@ -3672,10 +3672,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 48,
-  "views": 2168,
+  "likes": 47,
+  "views": 2190,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:39Z"
+  "metrics_retrieved": "2026-12-30T01:21:28Z"
  },
  {
   "slug": "jacob-threads-of-promise",
@@ -3698,7 +3698,7 @@
   "likes": 0,
   "views": 85,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:00Z"
+  "metrics_retrieved": "2026-12-30T01:20:50Z"
  },
  {
   "slug": "dark-bullets",
@@ -3719,9 +3719,9 @@
   "launchLabel": "Play now",
   "image": "previews/dark-bullets.webp",
   "likes": 35,
-  "views": 893,
+  "views": 894,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:50Z"
+  "metrics_retrieved": "2026-12-30T01:22:23Z"
  },
  {
   "slug": "iron-harbor-city",
@@ -3742,9 +3742,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 68,
-  "views": 8448,
+  "views": 8455,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:26Z"
+  "metrics_retrieved": "2026-12-30T01:23:33Z"
  },
  {
   "slug": "second-sun",
@@ -3767,7 +3767,7 @@
   "likes": 9,
   "views": 6303,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:14Z"
+  "metrics_retrieved": "2026-12-30T01:21:55Z"
  },
  {
   "slug": "soft-landing",
@@ -3790,7 +3790,7 @@
   "likes": 0,
   "views": 54,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:29Z"
+  "metrics_retrieved": "2026-12-30T01:23:35Z"
  },
  {
   "slug": "vertical",
@@ -3811,9 +3811,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 93,
-  "views": 6457,
+  "views": 6466,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:51Z"
+  "metrics_retrieved": "2026-12-30T01:23:50Z"
  },
  {
   "slug": "pocket-atlas",
@@ -3834,9 +3834,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 267,
-  "views": 21738,
+  "views": 21745,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:11Z"
+  "metrics_retrieved": "2026-12-30T01:24:08Z"
  },
  {
   "slug": "spider-verse-beat-brawl",
@@ -3857,9 +3857,9 @@
   "launchLabel": "Play now",
   "image": "previews/spider-verse-beat-brawl.webp",
   "likes": 28,
-  "views": 1197,
+  "views": 1207,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:15Z"
+  "metrics_retrieved": "2026-12-30T01:21:09Z"
  },
  {
   "slug": "dentaku-ninja-gaiden-souei-issen",
@@ -3882,7 +3882,7 @@
   "likes": 0,
   "views": 137,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:00Z"
+  "metrics_retrieved": "2026-12-30T01:23:58Z"
  },
  {
   "slug": "beautiful-lake",
@@ -3905,7 +3905,7 @@
   "likes": 37,
   "views": 1629,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:13Z"
+  "metrics_retrieved": "2026-12-30T01:21:54Z"
  },
  {
   "slug": "under-one-pane",
@@ -3926,9 +3926,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 14,
-  "views": 900,
+  "views": 907,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:36Z"
+  "metrics_retrieved": "2026-12-30T01:22:12Z"
  },
  {
   "slug": "rock-bottom",
@@ -3949,9 +3949,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 13,
-  "views": 606,
+  "views": 607,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:01Z"
+  "metrics_retrieved": "2026-12-30T01:21:44Z"
  },
  {
   "slug": "trader-life",
@@ -3972,9 +3972,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 24,
-  "views": 1881,
+  "views": 1882,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:30Z"
+  "metrics_retrieved": "2026-12-30T01:20:24Z"
  },
  {
   "slug": "kumba-and-the-sun-drum",
@@ -3997,7 +3997,7 @@
   "likes": 5,
   "views": 646,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:50Z"
+  "metrics_retrieved": "2026-12-30T01:23:07Z"
  },
  {
   "slug": "spanworks",
@@ -4020,7 +4020,7 @@
   "likes": 23,
   "views": 962,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:53Z"
+  "metrics_retrieved": "2026-12-30T01:22:26Z"
  },
  {
   "slug": "kowloon-afterimage",
@@ -4041,9 +4041,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 243,
-  "views": 38165,
+  "views": 38182,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:06Z"
+  "metrics_retrieved": "2026-12-30T01:20:09Z"
  },
  {
   "slug": "bonbon-rally",
@@ -4064,9 +4064,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 46,
-  "views": 5773,
+  "views": 5781,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:10Z"
+  "metrics_retrieved": "2026-12-30T01:20:11Z"
  },
  {
   "slug": "bonjour-high",
@@ -4086,10 +4086,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/bonjour-high.webp",
-  "likes": 877,
-  "views": 111802,
+  "likes": 876,
+  "views": 111823,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:32Z"
+  "metrics_retrieved": "2026-12-30T01:21:22Z"
  },
  {
   "slug": "voidbloom-echoes-of-the-end",
@@ -4110,9 +4110,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 87,
-  "views": 8606,
+  "views": 8620,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:38Z"
+  "metrics_retrieved": "2026-12-30T01:22:14Z"
  },
  {
   "slug": "fastlane-open-world-racing",
@@ -4133,9 +4133,9 @@
   "launchLabel": "Play now",
   "image": "previews/fastlane-open-world-racing.webp",
   "likes": 86,
-  "views": 46274,
+  "views": 46321,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:07Z"
+  "metrics_retrieved": "2026-12-30T01:21:49Z"
  },
  {
   "slug": "tree-toppers",
@@ -4155,10 +4155,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 1832,
-  "views": 205820,
+  "likes": 1829,
+  "views": 205885,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:26Z"
+  "metrics_retrieved": "2026-12-30T01:21:18Z"
  },
  {
   "slug": "lazy-man",
@@ -4181,7 +4181,7 @@
   "likes": 2,
   "views": 142,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:37Z"
+  "metrics_retrieved": "2026-12-30T01:23:40Z"
  },
  {
   "slug": "gems-cave-shooter",
@@ -4202,9 +4202,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 69,
-  "views": 1097,
+  "views": 1099,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:09Z"
+  "metrics_retrieved": "2026-12-30T01:21:02Z"
  },
  {
   "slug": "rexblade-prism-duel",
@@ -4227,7 +4227,7 @@
   "likes": 28,
   "views": 1452,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:32Z"
+  "metrics_retrieved": "2026-12-30T01:22:53Z"
  },
  {
   "slug": "vesperborn-the-sunken-choir",
@@ -4247,10 +4247,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/vesperborn-the-sunken-choir.webp",
-  "likes": 61,
-  "views": 4459,
+  "likes": 62,
+  "views": 4474,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:25Z"
+  "metrics_retrieved": "2026-12-30T01:20:21Z"
  },
  {
   "slug": "port-solana",
@@ -4271,9 +4271,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 369,
-  "views": 19962,
+  "views": 19982,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:04Z"
+  "metrics_retrieved": "2026-12-30T01:21:47Z"
  },
  {
   "slug": "interstellar-tars",
@@ -4294,9 +4294,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 146,
-  "views": 9785,
+  "views": 9791,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:03Z"
+  "metrics_retrieved": "2026-12-30T01:23:17Z"
  },
  {
   "slug": "volt-rush",
@@ -4316,10 +4316,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 225,
-  "views": 15876,
+  "likes": 226,
+  "views": 15881,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:05Z"
+  "metrics_retrieved": "2026-12-30T01:20:58Z"
  },
  {
   "slug": "skyrift-sky-city-racing",
@@ -4340,9 +4340,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 307,
-  "views": 61982,
+  "views": 62016,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:56Z"
+  "metrics_retrieved": "2026-12-30T01:21:41Z"
  },
  {
   "slug": "abyssal-the-last-transmission",
@@ -4365,7 +4365,7 @@
   "likes": 2,
   "views": 87,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:56Z"
+  "metrics_retrieved": "2026-12-30T01:23:54Z"
  },
  {
   "slug": "echo-bat-afterlight",
@@ -4388,7 +4388,7 @@
   "likes": 0,
   "views": 141,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:59Z"
+  "metrics_retrieved": "2026-12-30T01:23:14Z"
  },
  {
   "slug": "alpenrush",
@@ -4409,9 +4409,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 22,
-  "views": 1651,
+  "views": 1653,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:34Z"
+  "metrics_retrieved": "2026-12-30T01:22:11Z"
  },
  {
   "slug": "akiba-vacuum",
@@ -4432,9 +4432,9 @@
   "launchLabel": "Play now",
   "image": "previews/akiba-vacuum.webp",
   "likes": 66,
-  "views": 2680,
+  "views": 2689,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:36Z"
+  "metrics_retrieved": "2026-12-30T01:22:56Z"
  },
  {
   "slug": "og-warfare",
@@ -4455,9 +4455,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 40,
-  "views": 3747,
+  "views": 3755,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:04Z"
+  "metrics_retrieved": "2026-12-30T01:20:08Z"
  },
  {
   "slug": "halcyon-reach",
@@ -4478,9 +4478,9 @@
   "launchLabel": "Play now",
   "image": "previews/halcyon-reach.webp",
   "likes": 522,
-  "views": 57559,
+  "views": 57604,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:58Z"
+  "metrics_retrieved": "2026-12-30T01:21:42Z"
  },
  {
   "slug": "neko-rush",
@@ -4501,9 +4501,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 6,
-  "views": 919,
+  "views": 920,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:55Z"
+  "metrics_retrieved": "2026-12-30T01:23:53Z"
  },
  {
   "slug": "eternity-mart-night-shift",
@@ -4524,9 +4524,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 58,
-  "views": 2727,
+  "views": 2729,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:46Z"
+  "metrics_retrieved": "2026-12-30T01:22:20Z"
  },
  {
   "slug": "pocket-cat",
@@ -4547,9 +4547,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 15,
-  "views": 1654,
+  "views": 1660,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:53Z"
+  "metrics_retrieved": "2026-12-30T01:23:09Z"
  },
  {
   "slug": "skybound-2",
@@ -4570,9 +4570,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 16,
-  "views": 1438,
+  "views": 1441,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:31Z"
+  "metrics_retrieved": "2026-12-30T01:22:08Z"
  },
  {
   "slug": "race-my-city",
@@ -4593,9 +4593,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 348,
-  "views": 55300,
+  "views": 55359,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:33Z"
+  "metrics_retrieved": "2026-12-30T01:22:10Z"
  },
  {
   "slug": "kowloon-1989",
@@ -4616,9 +4616,9 @@
   "launchLabel": "Play now",
   "image": "previews/kowloon-1989.webp",
   "likes": 27,
-  "views": 6739,
+  "views": 6805,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:25Z"
+  "metrics_retrieved": "2026-12-30T01:22:04Z"
  },
  {
   "slug": "ashen-pass",
@@ -4639,9 +4639,9 @@
   "launchLabel": "Play now",
   "image": "previews/ashen-pass.webp",
   "likes": 51,
-  "views": 16444,
+  "views": 16475,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:06Z"
+  "metrics_retrieved": "2026-12-30T01:22:35Z"
  },
  {
   "slug": "paper-snow",
@@ -4662,9 +4662,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 53,
-  "views": 2661,
+  "views": 2663,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:57Z"
+  "metrics_retrieved": "2026-12-30T01:23:13Z"
  },
  {
   "slug": "game-2",
@@ -4685,9 +4685,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 33,
-  "views": 16513,
+  "views": 16519,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:23Z"
+  "metrics_retrieved": "2026-12-30T01:21:16Z"
  },
  {
   "slug": "apex-coast",
@@ -4708,9 +4708,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 58,
-  "views": 1610,
+  "views": 1616,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:10Z"
+  "metrics_retrieved": "2026-12-30T01:21:51Z"
  },
  {
   "slug": "solstice-lantern-drift",
@@ -4731,9 +4731,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 2,
-  "views": 395,
+  "views": 396,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:18Z"
+  "metrics_retrieved": "2026-12-30T01:21:11Z"
  },
  {
   "slug": "back-door",
@@ -4756,7 +4756,7 @@
   "likes": 30,
   "views": 1571,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:15Z"
+  "metrics_retrieved": "2026-12-30T01:20:13Z"
  },
  {
   "slug": "paris-metro-driver",
@@ -4777,9 +4777,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 81,
-  "views": 7201,
+  "views": 7208,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:30Z"
+  "metrics_retrieved": "2026-12-30T01:22:07Z"
  },
  {
   "slug": "headwind",
@@ -4800,9 +4800,9 @@
   "launchLabel": "Play now",
   "image": "previews/headwind.webp",
   "likes": 9,
-  "views": 1087,
+  "views": 1098,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:18Z"
+  "metrics_retrieved": "2026-12-30T01:23:28Z"
  },
  {
   "slug": "pelican-run",
@@ -4825,7 +4825,7 @@
   "likes": 36,
   "views": 924,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:41Z"
+  "metrics_retrieved": "2026-12-30T01:21:29Z"
  },
  {
   "slug": "ravenlight-spire",
@@ -4846,9 +4846,9 @@
   "launchLabel": "Play now",
   "image": "previews/ravenlight-spire.webp",
   "likes": 14,
-  "views": 1955,
+  "views": 1961,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:02Z"
+  "metrics_retrieved": "2026-12-30T01:21:45Z"
  },
  {
   "slug": "sunbreak-gt",
@@ -4869,9 +4869,9 @@
   "launchLabel": "Play now",
   "image": "previews/sunbreak-gt.webp",
   "likes": 21,
-  "views": 2117,
+  "views": 2120,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:07Z"
+  "metrics_retrieved": "2026-12-30T01:20:09Z"
  },
  {
   "slug": "vesper-the-saffron-line",
@@ -4894,7 +4894,7 @@
   "likes": 18,
   "views": 865,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:02Z"
+  "metrics_retrieved": "2026-12-30T01:24:00Z"
  },
  {
   "slug": "last-train",
@@ -4915,9 +4915,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 30,
-  "views": 5745,
+  "views": 5749,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:09Z"
+  "metrics_retrieved": "2026-12-30T01:20:10Z"
  },
  {
   "slug": "pelagos",
@@ -4938,9 +4938,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 7,
-  "views": 585,
+  "views": 590,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:15Z"
+  "metrics_retrieved": "2026-12-30T01:24:11Z"
  },
  {
   "slug": "astra63-3d-worlds",
@@ -4961,9 +4961,9 @@
   "launchLabel": "Open demo",
   "image": "previews/astra63-3d-worlds.webp",
   "likes": 39,
-  "views": 14051,
+  "views": 14060,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:12Z"
+  "metrics_retrieved": "2026-12-30T01:23:23Z"
  },
  {
   "slug": "shotmaker",
@@ -4984,9 +4984,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 87,
-  "views": 11556,
+  "views": 11561,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:02Z"
+  "metrics_retrieved": "2026-12-30T01:20:54Z"
  },
  {
   "slug": "apex-court",
@@ -5007,9 +5007,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 14,
-  "views": 1381,
+  "views": 1386,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:55Z"
+  "metrics_retrieved": "2026-12-30T01:22:27Z"
  },
  {
   "slug": "starglade",
@@ -5030,9 +5030,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 544,
-  "views": 37697,
+  "views": 37757,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:00Z"
+  "metrics_retrieved": "2026-12-30T01:23:15Z"
  },
  {
   "slug": "riff-riot",
@@ -5055,7 +5055,7 @@
   "likes": 0,
   "views": 75,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:16Z"
+  "metrics_retrieved": "2026-12-30T01:21:56Z"
  },
  {
   "slug": "the-toy-court",
@@ -5078,7 +5078,7 @@
   "likes": 1,
   "views": 258,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:13Z"
+  "metrics_retrieved": "2026-12-30T01:24:10Z"
  },
  {
   "slug": "low-sun",
@@ -5098,10 +5098,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 464,
-  "views": 104851,
+  "likes": 465,
+  "views": 104897,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:53Z"
+  "metrics_retrieved": "2026-12-30T01:21:39Z"
  },
  {
   "slug": "sea-worthy",
@@ -5124,7 +5124,7 @@
   "likes": 1,
   "views": 157,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:08Z"
+  "metrics_retrieved": "2026-12-30T01:21:00Z"
  },
  {
   "slug": "dead-signal",
@@ -5145,9 +5145,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 0,
-  "views": 87,
+  "views": 88,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:37Z"
+  "metrics_retrieved": "2026-12-30T01:21:26Z"
  },
  {
   "slug": "ix-1",
@@ -5167,10 +5167,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/ix-1.webp",
-  "likes": 22,
-  "views": 2076,
+  "likes": 23,
+  "views": 2077,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:19Z"
+  "metrics_retrieved": "2026-12-30T01:21:12Z"
  },
  {
   "slug": "anakkale-1915-son-telgraf",
@@ -5193,7 +5193,7 @@
   "likes": 11,
   "views": 954,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:33Z"
+  "metrics_retrieved": "2026-12-30T01:23:38Z"
  },
  {
   "slug": "overslop",
@@ -5214,9 +5214,9 @@
   "launchLabel": "Play now",
   "image": "previews/overslop.webp",
   "likes": 260,
-  "views": 17720,
+  "views": 17747,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:19Z"
+  "metrics_retrieved": "2026-12-30T01:23:29Z"
  },
  {
   "slug": "ridgeline",
@@ -5239,7 +5239,7 @@
   "likes": 72,
   "views": 4045,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:02Z"
+  "metrics_retrieved": "2026-12-30T01:23:16Z"
  },
  {
   "slug": "jamsimanyo",
@@ -5260,9 +5260,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 2,
-  "views": 128,
+  "views": 129,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:01Z"
+  "metrics_retrieved": "2026-12-30T01:23:59Z"
  },
  {
   "slug": "chronicle-of-conquest",
@@ -5283,9 +5283,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 11,
-  "views": 496,
+  "views": 500,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:16Z"
+  "metrics_retrieved": "2026-12-30T01:23:26Z"
  },
  {
   "slug": "sundive-2",
@@ -5306,9 +5306,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 19,
-  "views": 2042,
+  "views": 2047,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:16Z"
+  "metrics_retrieved": "2026-12-30T01:20:14Z"
  },
  {
   "slug": "parkour-with-guns",
@@ -5329,9 +5329,9 @@
   "launchLabel": "Play now",
   "image": "previews/parkour-with-guns.webp",
   "likes": 157,
-  "views": 151782,
+  "views": 151792,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:22Z"
+  "metrics_retrieved": "2026-12-30T01:20:19Z"
  },
  {
   "slug": "skyrift",
@@ -5354,7 +5354,7 @@
   "likes": 2,
   "views": 133,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:07Z"
+  "metrics_retrieved": "2026-12-30T01:20:59Z"
  },
  {
   "slug": "astra-vice",
@@ -5377,7 +5377,7 @@
   "likes": 1,
   "views": 171,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:07Z"
+  "metrics_retrieved": "2026-12-30T01:23:20Z"
  },
  {
   "slug": "rio-na-pista",
@@ -5398,9 +5398,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 0,
-  "views": 92,
+  "views": 93,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-28T01:29:13Z"
+  "metrics_retrieved": "2026-12-30T01:21:25Z"
  },
  {
   "slug": "miralan",
@@ -5423,7 +5423,7 @@
   "likes": 0,
   "views": 10,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:47Z"
+  "metrics_retrieved": "2026-12-30T01:21:34Z"
  },
  {
   "slug": "silk-chrome",
@@ -5446,7 +5446,7 @@
   "likes": 0,
   "views": 68,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:28Z"
+  "metrics_retrieved": "2026-12-30T01:22:06Z"
  },
  {
   "slug": "torq",
@@ -5467,9 +5467,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 44,
-  "views": 1323,
+  "views": 1327,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:06Z"
+  "metrics_retrieved": "2026-12-30T01:23:19Z"
  },
  {
   "slug": "duskward",
@@ -5489,10 +5489,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 12049,
-  "views": 376094,
+  "likes": 12040,
+  "views": 376171,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:49Z"
+  "metrics_retrieved": "2026-12-30T01:21:35Z"
  },
  {
   "slug": "tu-barrio-street-racing",
@@ -5513,9 +5513,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 1,
-  "views": 370,
+  "views": 372,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:11Z"
+  "metrics_retrieved": "2026-12-30T01:22:38Z"
  },
  {
   "slug": "loop-park",
@@ -5536,9 +5536,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 3,
-  "views": 91,
+  "views": 93,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:21Z"
+  "metrics_retrieved": "2026-12-30T01:23:31Z"
  },
  {
   "slug": "quarter-mile",
@@ -5561,7 +5561,7 @@
   "likes": 1,
   "views": 538,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:24Z"
+  "metrics_retrieved": "2026-12-30T01:23:33Z"
  },
  {
   "slug": "redline-gp",
@@ -5581,10 +5581,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 181,
-  "views": 23992,
+  "likes": 180,
+  "views": 24006,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:40Z"
+  "metrics_retrieved": "2026-12-30T01:22:15Z"
  },
  {
   "slug": "apex-san-francisco-2086",
@@ -5607,7 +5607,7 @@
   "likes": 0,
   "views": 49,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:44Z"
+  "metrics_retrieved": "2026-12-30T01:23:02Z"
  },
  {
   "slug": "slipstream-kestrel-pass",
@@ -5630,7 +5630,7 @@
   "likes": 107,
   "views": 1659,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:56Z"
+  "metrics_retrieved": "2026-12-30T01:23:11Z"
  },
  {
   "slug": "tidebound-the-sunshard-isles",
@@ -5653,7 +5653,7 @@
   "likes": 4,
   "views": 904,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:45Z"
+  "metrics_retrieved": "2026-12-30T01:23:45Z"
  },
  {
   "slug": "pond-tiles",
@@ -5676,7 +5676,7 @@
   "likes": 0,
   "views": 9,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:45Z"
+  "metrics_retrieved": "2026-12-30T01:20:35Z"
  },
  {
   "slug": "pond-pieces",
@@ -5699,7 +5699,7 @@
   "likes": 0,
   "views": 11,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:43Z"
+  "metrics_retrieved": "2026-12-30T01:20:34Z"
  },
  {
   "slug": "pond-pixels",
@@ -5722,7 +5722,7 @@
   "likes": 0,
   "views": 15,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:41Z"
+  "metrics_retrieved": "2026-12-30T01:20:33Z"
  },
  {
   "slug": "pond-words",
@@ -5745,7 +5745,7 @@
   "likes": 0,
   "views": 7,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:40Z"
+  "metrics_retrieved": "2026-12-30T01:20:32Z"
  },
  {
   "slug": "pond-archer",
@@ -5768,7 +5768,7 @@
   "likes": 0,
   "views": 8,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:38Z"
+  "metrics_retrieved": "2026-12-30T01:20:31Z"
  },
  {
   "slug": "pond-link",
@@ -5791,7 +5791,7 @@
   "likes": 0,
   "views": 9,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:37Z"
+  "metrics_retrieved": "2026-12-30T01:20:30Z"
  },
  {
   "slug": "pond-bridge",
@@ -5814,7 +5814,7 @@
   "likes": 0,
   "views": 8,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-28T01:28:28Z"
+  "metrics_retrieved": "2026-12-30T01:20:28Z"
  },
  {
   "slug": "pond-flap",
@@ -5835,9 +5835,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 0,
-  "views": 39,
+  "views": 42,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:34Z"
+  "metrics_retrieved": "2026-12-30T01:20:27Z"
  },
  {
   "slug": "rewind",
@@ -5860,7 +5860,7 @@
   "likes": 6,
   "views": 506,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:08Z"
+  "metrics_retrieved": "2026-12-30T01:24:05Z"
  },
  {
   "slug": "el-camino-de-brochero",
@@ -5883,7 +5883,7 @@
   "likes": 1,
   "views": 215,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:13Z"
+  "metrics_retrieved": "2026-12-30T01:21:07Z"
  },
  {
   "slug": "tiger-mountain-flight",
@@ -5906,7 +5906,7 @@
   "likes": 0,
   "views": 16,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:16Z"
+  "metrics_retrieved": "2026-12-30T01:24:12Z"
  },
  {
   "slug": "mandato",
@@ -5927,9 +5927,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 91,
-  "views": 26247,
+  "views": 26308,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:51Z"
+  "metrics_retrieved": "2026-12-30T01:23:08Z"
  },
  {
   "slug": "pocket-mumbai",
@@ -5952,7 +5952,7 @@
   "likes": 1,
   "views": 23,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:06Z"
+  "metrics_retrieved": "2026-12-30T01:24:04Z"
  },
  {
   "slug": "yuanhai",
@@ -5975,7 +5975,7 @@
   "likes": 0,
   "views": 28,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:07Z"
+  "metrics_retrieved": "2026-12-30T01:24:05Z"
  },
  {
   "slug": "pinevale",
@@ -5996,9 +5996,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 4,
-  "views": 159,
+  "views": 160,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:37Z"
+  "metrics_retrieved": "2026-12-30T01:22:13Z"
  },
  {
   "slug": "house-of-the-ninth-bell",
@@ -6021,7 +6021,7 @@
   "likes": 1,
   "views": 80,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:09Z"
+  "metrics_retrieved": "2026-12-30T01:24:06Z"
  },
  {
   "slug": "rooftop-rush",
@@ -6042,9 +6042,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 10,
-  "views": 498,
+  "views": 500,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:29Z"
+  "metrics_retrieved": "2026-12-30T01:22:51Z"
  },
  {
   "slug": "nitro-drift-arena-3d",
@@ -6065,9 +6065,9 @@
   "launchLabel": "Play now",
   "image": "previews/nitro-drift-arena-3d.webp",
   "likes": 2,
-  "views": 103,
+  "views": 104,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:13Z"
+  "metrics_retrieved": "2026-12-30T01:23:24Z"
  },
  {
   "slug": "baseline-tennis",
@@ -6088,9 +6088,9 @@
   "launchLabel": "Play now",
   "image": "previews/baseline-tennis.webp",
   "likes": 0,
-  "views": 173,
+  "views": 193,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:49Z"
+  "metrics_retrieved": "2026-12-30T01:23:48Z"
  },
  {
   "slug": "finn-chapter-one",
@@ -6110,10 +6110,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 279,
-  "views": 15333,
+  "likes": 278,
+  "views": 15398,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:52Z"
+  "metrics_retrieved": "2026-12-30T01:23:50Z"
  },
  {
   "slug": "game-3",
@@ -6134,9 +6134,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 0,
-  "views": 309,
+  "views": 315,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:30Z"
+  "metrics_retrieved": "2026-12-30T01:22:52Z"
  },
  {
   "slug": "soranagi-post",
@@ -6159,7 +6159,7 @@
   "likes": 0,
   "views": 195,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:18Z"
+  "metrics_retrieved": "2026-12-30T01:22:44Z"
  },
  {
   "slug": "coast-rush",
@@ -6182,7 +6182,7 @@
   "likes": 0,
   "views": 27,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:28Z"
+  "metrics_retrieved": "2026-12-30T01:20:24Z"
  },
  {
   "slug": "super-era-humanoid-weapon",
@@ -6205,7 +6205,7 @@
   "likes": 1,
   "views": 589,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:43Z"
+  "metrics_retrieved": "2026-12-30T01:23:43Z"
  },
  {
   "slug": "pond-five",
@@ -6225,10 +6225,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 0,
+  "likes": 1,
   "views": 9,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:54Z"
+  "metrics_retrieved": "2026-12-30T01:20:44Z"
  },
  {
   "slug": "lost-marbles-2",
@@ -6249,9 +6249,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 665,
-  "views": 118231,
+  "views": 118300,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:44Z"
+  "metrics_retrieved": "2026-12-30T01:21:32Z"
  },
  {
   "slug": "dark-agents",
@@ -6274,7 +6274,7 @@
   "likes": 0,
   "views": 30,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:30Z"
+  "metrics_retrieved": "2026-12-30T01:23:36Z"
  },
  {
   "slug": "afterglow-mumbai",
@@ -6295,9 +6295,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 3,
-  "views": 178,
+  "views": 188,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:10Z"
+  "metrics_retrieved": "2026-12-30T01:24:07Z"
  },
  {
   "slug": "pond-cross",
@@ -6320,7 +6320,7 @@
   "likes": 0,
   "views": 6,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:46Z"
+  "metrics_retrieved": "2026-12-30T01:20:36Z"
  },
  {
   "slug": "pond-pairs",
@@ -6343,7 +6343,7 @@
   "likes": 0,
   "views": 8,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:48Z"
+  "metrics_retrieved": "2026-12-30T01:20:37Z"
  },
  {
   "slug": "pond-slide",
@@ -6366,7 +6366,7 @@
   "likes": 0,
   "views": 6,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:49Z"
+  "metrics_retrieved": "2026-12-30T01:20:39Z"
  },
  {
   "slug": "pond-search",
@@ -6389,7 +6389,7 @@
   "likes": 0,
   "views": 6,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:51Z"
+  "metrics_retrieved": "2026-12-30T01:20:40Z"
  },
  {
   "slug": "pond-guess",
@@ -6412,7 +6412,7 @@
   "likes": 0,
   "views": 4,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:51Z"
+  "metrics_retrieved": "2026-12-30T01:20:41Z"
  },
  {
   "slug": "pond-four",
@@ -6435,7 +6435,7 @@
   "likes": 1,
   "views": 5,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:52Z"
+  "metrics_retrieved": "2026-12-30T01:20:42Z"
  },
  {
   "slug": "pond-flip",
@@ -6455,10 +6455,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 0,
+  "likes": 1,
   "views": 7,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:53Z"
+  "metrics_retrieved": "2026-12-30T01:20:43Z"
  },
  {
   "slug": "pond-xo",
@@ -6481,7 +6481,7 @@
   "likes": 1,
   "views": 12,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:55Z"
+  "metrics_retrieved": "2026-12-30T01:20:45Z"
  },
  {
   "slug": "pond-hop",
@@ -6504,7 +6504,7 @@
   "likes": 1,
   "views": 9,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:56Z"
+  "metrics_retrieved": "2026-12-30T01:20:46Z"
  },
  {
   "slug": "pond-plots",
@@ -6527,7 +6527,7 @@
   "likes": 1,
   "views": 22,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:57Z"
+  "metrics_retrieved": "2026-12-30T01:20:47Z"
  },
  {
   "slug": "nightline-coast-drive",
@@ -6548,9 +6548,9 @@
   "launchLabel": "Play now",
   "image": "previews/nightline-coast-drive.webp",
   "likes": 112,
-  "views": 7822,
+  "views": 7863,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:50Z"
+  "metrics_retrieved": "2026-12-30T01:21:36Z"
  },
  {
   "slug": "gift-drop",
@@ -6573,7 +6573,7 @@
   "likes": 0,
   "views": 68,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:42Z"
+  "metrics_retrieved": "2026-12-30T01:23:42Z"
  },
  {
   "slug": "windwing",
@@ -6593,10 +6593,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 328,
-  "views": 108644,
+  "likes": 327,
+  "views": 108677,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:53Z"
+  "metrics_retrieved": "2026-12-30T01:23:51Z"
  },
  {
   "slug": "zombie-fire-lane",
@@ -6619,7 +6619,7 @@
   "likes": 0,
   "views": 181,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:15Z"
+  "metrics_retrieved": "2026-12-30T01:22:42Z"
  },
  {
   "slug": "cold-signal",
@@ -6663,9 +6663,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 10,
-  "views": 889,
+  "views": 891,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:38Z"
+  "metrics_retrieved": "2026-12-30T01:23:40Z"
  },
  {
   "slug": "atlas",
@@ -6686,9 +6686,9 @@
   "launchLabel": "Play now",
   "image": "previews/atlas.webp",
   "likes": 209,
-  "views": 22962,
+  "views": 23047,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:01Z"
+  "metrics_retrieved": "2026-12-30T01:23:59Z"
  },
  {
   "slug": "remnants-07-south-bank-old-town",
@@ -6732,9 +6732,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 55,
-  "views": 3909,
+  "views": 3917,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:01Z"
+  "metrics_retrieved": "2026-12-30T01:20:06Z"
  },
  {
   "slug": "age-of-vibe-coders",
@@ -6755,9 +6755,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 74,
-  "views": 9613,
+  "views": 9675,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:35Z"
+  "metrics_retrieved": "2026-12-30T01:21:24Z"
  },
  {
   "slug": "aftertide",
@@ -6778,9 +6778,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 43,
-  "views": 2487,
+  "views": 2489,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:21Z"
+  "metrics_retrieved": "2026-12-30T01:21:13Z"
  },
  {
   "slug": "monsoon-night",
@@ -6801,9 +6801,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 2,
-  "views": 111,
+  "views": 113,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:08Z"
+  "metrics_retrieved": "2026-12-30T01:21:01Z"
  },
  {
   "slug": "fortsembly",
@@ -6824,9 +6824,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 87,
-  "views": 9008,
+  "views": 9017,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:21Z"
+  "metrics_retrieved": "2026-12-30T01:20:18Z"
  },
  {
   "slug": "mil-hojas",
@@ -6847,9 +6847,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 5,
-  "views": 294,
+  "views": 295,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:05Z"
+  "metrics_retrieved": "2026-12-30T01:23:18Z"
  },
  {
   "slug": "safa-tempo-kathmandu",
@@ -6872,7 +6872,7 @@
   "likes": 1,
   "views": 97,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:05Z"
+  "metrics_retrieved": "2026-12-30T01:24:03Z"
  },
  {
   "slug": "shinjuku-station-walk",
@@ -6895,7 +6895,7 @@
   "likes": 1,
   "views": 121,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:57Z"
+  "metrics_retrieved": "2026-12-30T01:23:55Z"
  },
  {
   "slug": "chromaburn",
@@ -6915,10 +6915,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 3767,
-  "views": 456130,
+  "likes": 3763,
+  "views": 456468,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:59Z"
+  "metrics_retrieved": "2026-12-30T01:21:43Z"
  },
  {
   "slug": "ashen-bell-iii",
@@ -6938,10 +6938,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/ashen-bell-iii.webp",
-  "likes": 1726,
-  "views": 108324,
+  "likes": 1725,
+  "views": 108532,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:22Z"
+  "metrics_retrieved": "2026-12-30T01:22:02Z"
  },
  {
   "slug": "leech-outbreak",
@@ -6964,7 +6964,7 @@
   "likes": 0,
   "views": 40,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:31Z"
+  "metrics_retrieved": "2026-12-30T01:20:25Z"
  },
  {
   "slug": "contested-order-europe",
@@ -6985,9 +6985,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 0,
-  "views": 196,
+  "views": 197,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:18Z"
+  "metrics_retrieved": "2026-12-30T01:20:16Z"
  },
  {
   "slug": "puff-hop",
@@ -7010,7 +7010,7 @@
   "likes": 1,
   "views": 55,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:23Z"
+  "metrics_retrieved": "2026-12-30T01:23:32Z"
  },
  {
   "slug": "tide-engine",
@@ -7031,9 +7031,9 @@
   "launchLabel": "Play now",
   "image": "previews/tide-engine.webp",
   "likes": 2,
-  "views": 787,
+  "views": 815,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:24Z"
+  "metrics_retrieved": "2026-12-30T01:20:20Z"
  },
  {
   "slug": "eat-everything",
@@ -7056,7 +7056,7 @@
   "likes": 3,
   "views": 112,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:42Z"
+  "metrics_retrieved": "2026-12-30T01:22:17Z"
  },
  {
   "slug": "powder-hound",
@@ -7077,9 +7077,9 @@
   "launchLabel": "Play now",
   "image": "previews/powder-hound.webp",
   "likes": 7,
-  "views": 2904,
+  "views": 2958,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:20Z"
+  "metrics_retrieved": "2026-12-30T01:22:45Z"
  },
  {
   "slug": "kestrel-open-skies",
@@ -7100,9 +7100,9 @@
   "launchLabel": "Play now",
   "image": "previews/kestrel-open-skies.webp",
   "likes": 73,
-  "views": 62728,
+  "views": 62760,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:13Z"
+  "metrics_retrieved": "2026-12-30T01:20:12Z"
  },
  {
   "slug": "pengcheng-floating-immortals",
@@ -7123,9 +7123,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 5,
-  "views": 436,
+  "views": 439,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:29Z"
+  "metrics_retrieved": "2026-12-30T01:21:20Z"
  },
  {
   "slug": "big-whale-hunter",
@@ -7146,9 +7146,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 7,
-  "views": 765,
+  "views": 768,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:46Z"
+  "metrics_retrieved": "2026-12-30T01:23:03Z"
  },
  {
   "slug": "aurora-atelier",
@@ -7169,9 +7169,9 @@
   "launchLabel": "Play now",
   "image": "previews/aurora-atelier.webp",
   "likes": 24,
-  "views": 4172,
+  "views": 4184,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:08Z"
+  "metrics_retrieved": "2026-12-30T01:21:50Z"
  },
  {
   "slug": "kenzu-neon-colossus",
@@ -7194,7 +7194,7 @@
   "likes": 6,
   "views": 415,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:33Z"
+  "metrics_retrieved": "2026-12-30T01:22:54Z"
  },
  {
   "slug": "exotherm",
@@ -7217,7 +7217,7 @@
   "likes": 2,
   "views": 201,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:16Z"
+  "metrics_retrieved": "2026-12-30T01:21:10Z"
  },
  {
   "slug": "afterburn",
@@ -7240,7 +7240,7 @@
   "likes": 1,
   "views": 124,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:04Z"
+  "metrics_retrieved": "2026-12-30T01:24:02Z"
  },
  {
   "slug": "lake-evolution",
@@ -7261,9 +7261,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 6,
-  "views": 1013,
+  "views": 1016,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:30Z"
+  "metrics_retrieved": "2026-12-30T01:21:21Z"
  },
  {
   "slug": "snow-castle",
@@ -7284,9 +7284,9 @@
   "launchLabel": "Play now",
   "image": "previews/snow-castle.webp",
   "likes": 6,
-  "views": 1013,
+  "views": 1016,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:30Z"
+  "metrics_retrieved": "2026-12-30T01:21:21Z"
  },
  {
   "slug": "retro-war",
@@ -7309,7 +7309,7 @@
   "likes": 6,
   "views": 519,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:48Z"
+  "metrics_retrieved": "2026-12-30T01:23:47Z"
  },
  {
   "slug": "driver-larry",
@@ -7330,9 +7330,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 78,
-  "views": 16027,
+  "views": 16031,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:35Z"
+  "metrics_retrieved": "2026-12-30T01:23:38Z"
  },
  {
   "slug": "school-run",
@@ -7355,7 +7355,7 @@
   "likes": 1,
   "views": 63,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:49Z"
+  "metrics_retrieved": "2026-12-30T01:22:22Z"
  },
  {
   "slug": "santas-north-pole-adventure",
@@ -7378,7 +7378,7 @@
   "likes": 1,
   "views": 104,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:44Z"
+  "metrics_retrieved": "2026-12-30T01:23:44Z"
  },
  {
   "slug": "infinite-blade-realm",
@@ -7399,9 +7399,9 @@
   "launchLabel": "Play now",
   "image": "previews/infinite-blade-realm.webp",
   "likes": 169,
-  "views": 16685,
+  "views": 16700,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:13Z"
+  "metrics_retrieved": "2026-12-30T01:21:06Z"
  },
  {
   "slug": "last-signal",
@@ -7424,7 +7424,7 @@
   "likes": 5,
   "views": 237,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:32Z"
+  "metrics_retrieved": "2026-12-30T01:23:37Z"
  },
  {
   "slug": "paperroute",
@@ -7444,10 +7444,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 6693,
-  "views": 3464625,
+  "likes": 6690,
+  "views": 3464697,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:58Z"
+  "metrics_retrieved": "2026-12-30T01:22:29Z"
  },
  {
   "slug": "orbital-duel",
@@ -7468,9 +7468,9 @@
   "launchLabel": "Play now",
   "image": "previews/orbital-duel.webp",
   "likes": 1867,
-  "views": 430994,
+  "views": 431005,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:41Z"
+  "metrics_retrieved": "2026-12-30T01:23:00Z"
  },
  {
   "slug": "runner",
@@ -7491,9 +7491,9 @@
   "launchLabel": "Play now",
   "image": "previews/runner.webp",
   "likes": 1201,
-  "views": 280380,
+  "views": 280389,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:43Z"
+  "metrics_retrieved": "2026-12-30T01:23:01Z"
  },
  {
   "slug": "zork-the-great-underground-empire",
@@ -7514,9 +7514,9 @@
   "launchLabel": "Play now",
   "image": "previews/zork-the-great-underground-empire.webp",
   "likes": 1796,
-  "views": 224044,
+  "views": 224062,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:23Z"
+  "metrics_retrieved": "2026-12-30T01:22:46Z"
  },
  {
   "slug": "jelly-baby",
@@ -7536,10 +7536,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/jelly-baby.webp",
-  "likes": 1059,
-  "views": 212702,
+  "likes": 1061,
+  "views": 212716,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:53Z"
+  "metrics_retrieved": "2026-12-30T01:23:52Z"
  },
  {
   "slug": "astral-war",
@@ -7559,10 +7559,10 @@
   "schemaType": "VideoGame",
   "accessNote": "",
   "launchLabel": "Play now",
-  "likes": 975,
-  "views": 136223,
+  "likes": 974,
+  "views": 136230,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:02Z"
+  "metrics_retrieved": "2026-12-30T01:20:07Z"
  },
  {
   "slug": "voidrunner",
@@ -7583,9 +7583,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 581,
-  "views": 69348,
+  "views": 69363,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:59Z"
+  "metrics_retrieved": "2026-12-30T01:23:57Z"
  },
  {
   "slug": "gogh-strike",
@@ -7608,7 +7608,7 @@
   "likes": 163,
   "views": 29993,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:36Z"
+  "metrics_retrieved": "2026-12-30T01:23:39Z"
  },
  {
   "slug": "voidbound-the-choir-of-ash",
@@ -7629,9 +7629,9 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "likes": 70,
-  "views": 7486,
+  "views": 7493,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:59Z"
+  "metrics_retrieved": "2026-12-30T01:23:57Z"
  },
  {
   "slug": "rink-life",
@@ -7654,7 +7654,7 @@
   "likes": 2,
   "views": 438,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:22Z"
+  "metrics_retrieved": "2026-12-30T01:21:15Z"
  },
  {
   "slug": "bubble-wrap-simulator",
@@ -7677,7 +7677,7 @@
   "likes": 7,
   "views": 1027,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:04Z"
+  "metrics_retrieved": "2026-12-30T01:22:34Z"
  },
  {
   "slug": "speedboard",
@@ -7697,10 +7697,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/speedboard.webp",
-  "likes": 364,
-  "views": 50832,
+  "likes": 366,
+  "views": 51280,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:35Z"
+  "metrics_retrieved": "2026-12-30T01:22:55Z"
  },
  {
   "slug": "belly-slide",
@@ -7721,9 +7721,9 @@
   "launchLabel": "Play now",
   "image": "previews/belly-slide.webp",
   "likes": 34,
-  "views": 12982,
+  "views": 12991,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:52Z"
+  "metrics_retrieved": "2026-12-30T01:21:37Z"
  },
  {
   "slug": "agi-racer",
@@ -7743,10 +7743,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/agi-racer.webp",
-  "likes": 520,
-  "views": 62594,
+  "likes": 522,
+  "views": 62973,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:19Z"
+  "metrics_retrieved": "2026-12-30T01:20:17Z"
  },
  {
   "slug": "wakebreak",
@@ -7767,9 +7767,9 @@
   "launchLabel": "Play now",
   "image": "previews/wakebreak.webp",
   "likes": 36,
-  "views": 3018,
+  "views": 3043,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:26Z"
+  "metrics_retrieved": "2026-12-30T01:22:48Z"
  },
  {
   "slug": "skywake-festival-run",
@@ -7790,9 +7790,9 @@
   "launchLabel": "Play now",
   "image": "previews/skywake-festival-run.webp",
   "likes": 43,
-  "views": 2111,
+  "views": 2149,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:47Z"
+  "metrics_retrieved": "2026-12-30T01:22:21Z"
  },
  {
   "slug": "the-submerged-sun",
@@ -7813,9 +7813,9 @@
   "launchLabel": "Play now",
   "image": "previews/the-submerged-sun.webp",
   "likes": 9,
-  "views": 1420,
+  "views": 1445,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:49Z"
+  "metrics_retrieved": "2026-12-30T01:23:48Z"
  },
  {
   "slug": "upstream-the-salmon-run",
@@ -7836,9 +7836,9 @@
   "launchLabel": "Play now",
   "image": "previews/upstream-the-salmon-run.webp",
   "likes": 6,
-  "views": 169,
+  "views": 176,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:33Z"
+  "metrics_retrieved": "2026-12-30T01:20:26Z"
  },
  {
   "slug": "fathom-atlas",
@@ -7858,10 +7858,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/fathom-atlas.webp",
-  "likes": 4,
-  "views": 402,
+  "likes": 5,
+  "views": 425,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:48Z"
+  "metrics_retrieved": "2026-12-30T01:23:06Z"
  },
  {
   "slug": "grand-tour-of-anatomy",
@@ -7882,9 +7882,9 @@
   "launchLabel": "Play now",
   "image": "previews/grand-tour-of-anatomy.webp",
   "likes": 3,
-  "views": 161,
+  "views": 164,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:12Z"
+  "metrics_retrieved": "2026-12-30T01:22:39Z"
  },
  {
   "slug": "ants-of-empire",
@@ -7904,10 +7904,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/ants-of-empire.webp",
-  "likes": 645,
-  "views": 82652,
+  "likes": 644,
+  "views": 83156,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:09Z"
+  "metrics_retrieved": "2026-12-30T01:23:21Z"
  },
  {
   "slug": "night-rounds",
@@ -7928,9 +7928,9 @@
   "launchLabel": "Play now",
   "image": "previews/night-rounds.webp",
   "likes": 233,
-  "views": 17912,
+  "views": 18056,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:24Z"
+  "metrics_retrieved": "2026-12-30T01:22:03Z"
  },
  {
   "slug": "kiso-quay",
@@ -7951,9 +7951,9 @@
   "launchLabel": "Play now",
   "image": "previews/kiso-quay.webp",
   "likes": 133,
-  "views": 5194,
+  "views": 5243,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:27Z"
+  "metrics_retrieved": "2026-12-30T01:23:35Z"
  },
  {
   "slug": "turf-war",
@@ -7974,9 +7974,9 @@
   "launchLabel": "Play now",
   "image": "previews/turf-war.webp",
   "likes": 12,
-  "views": 670,
+  "views": 682,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:59Z"
+  "metrics_retrieved": "2026-12-30T01:20:49Z"
  },
  {
   "slug": "hogwarts-black-lake",
@@ -7997,9 +7997,9 @@
   "launchLabel": "Play now",
   "image": "previews/hogwarts-black-lake.webp",
   "likes": 0,
-  "views": 69,
+  "views": 74,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:14Z"
+  "metrics_retrieved": "2026-12-30T01:22:40Z"
  },
  {
   "slug": "fuji-drift",
@@ -8020,9 +8020,9 @@
   "launchLabel": "Play now",
   "image": "previews/fuji-drift.webp",
   "likes": 168,
-  "views": 7888,
+  "views": 7986,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:40Z"
+  "metrics_retrieved": "2026-12-30T01:22:59Z"
  },
  {
   "slug": "fuji-afterglow",
@@ -8042,10 +8042,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/fuji-afterglow.webp",
-  "likes": 80,
-  "views": 4525,
+  "likes": 81,
+  "views": 4546,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:12Z"
+  "metrics_retrieved": "2026-12-30T01:21:04Z"
  },
  {
   "slug": "stay-ten-seconds",
@@ -8066,9 +8066,9 @@
   "launchLabel": "Play now",
   "image": "previews/stay-ten-seconds.webp",
   "likes": 4,
-  "views": 263,
+  "views": 273,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:14Z"
+  "metrics_retrieved": "2026-12-30T01:24:10Z"
  },
  {
   "slug": "christmas-wrap-dash",
@@ -8089,9 +8089,9 @@
   "launchLabel": "Play now",
   "image": "previews/christmas-wrap-dash.webp",
   "likes": 14,
-  "views": 653,
+  "views": 658,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:57Z"
+  "metrics_retrieved": "2026-12-30T01:22:28Z"
  },
  {
   "slug": "crystal-garden",
@@ -8112,9 +8112,9 @@
   "launchLabel": "Play now",
   "image": "previews/crystal-garden.webp",
   "likes": 28,
-  "views": 5558,
+  "views": 5621,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:38Z"
+  "metrics_retrieved": "2026-12-30T01:22:58Z"
  },
  {
   "slug": "ligne-morte-arcade",
@@ -8135,9 +8135,9 @@
   "launchLabel": "Play now",
   "image": "previews/ligne-morte-arcade.webp",
   "likes": 949,
-  "views": 97215,
+  "views": 97826,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:04Z"
+  "metrics_retrieved": "2026-12-30T01:20:56Z"
  },
  {
   "slug": "freefall-nyc",
@@ -8158,9 +8158,9 @@
   "launchLabel": "Play now",
   "image": "previews/freefall-nyc.webp",
   "likes": 25,
-  "views": 2707,
+  "views": 2736,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:24Z"
+  "metrics_retrieved": "2026-12-30T01:21:17Z"
  },
  {
   "slug": "lilybell-spring",
@@ -8181,9 +8181,9 @@
   "launchLabel": "Play now",
   "image": "previews/lilybell-spring.webp",
   "likes": 13,
-  "views": 936,
+  "views": 959,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:12Z"
+  "metrics_retrieved": "2026-12-30T01:24:08Z"
  },
  {
   "slug": "the-third-footprint",
@@ -8204,9 +8204,9 @@
   "launchLabel": "Play now",
   "image": "previews/the-third-footprint.webp",
   "likes": 3,
-  "views": 64,
+  "views": 65,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:50Z"
+  "metrics_retrieved": "2026-12-30T01:23:49Z"
  },
  {
   "slug": "piccolo-gp",
@@ -8229,7 +8229,7 @@
   "likes": 1,
   "views": 33,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:24Z"
+  "metrics_retrieved": "2026-12-30T01:22:47Z"
  },
  {
   "slug": "super-mario-realism",
@@ -8249,10 +8249,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/super-mario-realism.webp",
-  "likes": 3298,
-  "views": 3800417,
+  "likes": 3304,
+  "views": 3816707,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:07:00Z"
+  "metrics_retrieved": "2026-12-30T01:22:30Z"
  },
  {
   "slug": "folio-digital-editions",
@@ -8273,9 +8273,9 @@
   "launchLabel": "Play now",
   "image": "previews/folio-digital-editions.webp",
   "likes": 37,
-  "views": 3178,
+  "views": 3236,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:14Z"
+  "metrics_retrieved": "2026-12-30T01:21:08Z"
  },
  {
   "slug": "haifengban",
@@ -8295,10 +8295,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/haifengban.webp",
-  "likes": 229,
-  "views": 25941,
+  "likes": 235,
+  "views": 27219,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:43Z"
+  "metrics_retrieved": "2026-12-30T01:21:31Z"
  },
  {
   "slug": "offshore-tide",
@@ -8318,10 +8318,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/offshore-tide.webp",
-  "likes": 5,
-  "views": 109,
+  "likes": 6,
+  "views": 116,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:46Z"
+  "metrics_retrieved": "2026-12-30T01:23:45Z"
  },
  {
   "slug": "lantern-wake",
@@ -8342,9 +8342,9 @@
   "launchLabel": "Play now",
   "image": "previews/lantern-wake.webp",
   "likes": 0,
-  "views": 61,
+  "views": 64,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:58Z"
+  "metrics_retrieved": "2026-12-30T01:23:56Z"
  },
  {
   "slug": "sunwind-aurelia",
@@ -8364,10 +8364,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/sunwind-aurelia.webp",
-  "likes": 11104,
-  "views": 2448989,
+  "likes": 11103,
+  "views": 2450423,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:19Z"
+  "metrics_retrieved": "2026-12-30T01:21:58Z"
  },
  {
   "slug": "afterlight-piscine-des-ormes",
@@ -8387,10 +8387,10 @@
   "accessNote": "",
   "launchLabel": "Play now",
   "image": "previews/afterlight-piscine-des-ormes.webp",
-  "likes": 12762,
-  "views": 1544981,
+  "likes": 12763,
+  "views": 1548311,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:03Z"
+  "metrics_retrieved": "2026-12-30T01:20:55Z"
  },
  {
   "slug": "charlottesville-roam",
@@ -8411,9 +8411,9 @@
   "launchLabel": "Play now",
   "image": "previews/charlottesville-roam.webp",
   "likes": 98,
-  "views": 21718,
+  "views": 21964,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:14Z"
+  "metrics_retrieved": "2026-12-30T01:23:25Z"
  },
  {
   "slug": "hill-raisers-sf",
@@ -8433,10 +8433,10 @@
   "accessNote": "Requires a physical keyboard on a laptop or desktop.",
   "launchLabel": "Play now",
   "image": "previews/hill-raisers-sf.webp",
-  "likes": 14,
-  "views": 780,
+  "likes": 15,
+  "views": 807,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:05:46Z"
+  "metrics_retrieved": "2026-12-30T01:21:33Z"
  },
  {
   "slug": "monolith-the-eternal-duel",
@@ -8457,9 +8457,9 @@
   "launchLabel": "Play now",
   "image": "previews/monolith-the-eternal-duel.webp",
   "likes": 9,
-  "views": 381,
+  "views": 395,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:08:20Z"
+  "metrics_retrieved": "2026-12-30T01:23:30Z"
  },
  {
   "slug": "rosso-ice-pass",
@@ -8479,10 +8479,10 @@
   "accessNote": "Follow @andreysuperior on X, then confirm on the game page to start.",
   "launchLabel": "Play now",
   "image": "previews/rosso-ice-pass.webp",
-  "likes": 33,
-  "views": 1230,
+  "likes": 39,
+  "views": 1724,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:43Z"
+  "metrics_retrieved": "2026-12-30T01:22:18Z"
  },
  {
   "slug": "warfront-the-hollow-current",
@@ -8503,9 +8503,9 @@
   "launchLabel": "Play now",
   "image": "previews/warfront-the-hollow-current.webp",
   "likes": 9,
-  "views": 473,
+  "views": 538,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:05Z"
+  "metrics_retrieved": "2026-12-30T01:21:48Z"
  },
  {
   "slug": "dustline-sniper",
@@ -8526,9 +8526,9 @@
   "launchLabel": "Play now",
   "image": "previews/dustline-sniper.webp",
   "likes": 0,
-  "views": 208,
+  "views": 213,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:04:58Z"
+  "metrics_retrieved": "2026-12-30T01:20:48Z"
  },
  {
   "slug": "ride-to-nazare",
@@ -8549,9 +8549,9 @@
   "launchLabel": "Play now",
   "image": "previews/ride-to-nazare.webp",
   "likes": 1,
-  "views": 39,
+  "views": 46,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:06:45Z"
+  "metrics_retrieved": "2026-12-30T01:22:19Z"
  },
  {
   "slug": "borrowed-mountains",
@@ -8572,8 +8572,8 @@
   "launchLabel": "Play now",
   "image": "previews/borrowed-mountains.webp",
   "likes": 4,
-  "views": 80,
+  "views": 87,
   "metrics_source": "x",
-  "metrics_retrieved": "2026-12-29T02:09:13Z"
+  "metrics_retrieved": "2026-12-30T01:24:09Z"
  }
 ]
